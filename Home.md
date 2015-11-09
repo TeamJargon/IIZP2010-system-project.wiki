@@ -1,11 +1,6 @@
 Tervetuloa järjestelmäprojektikurssi IIZP2010 wikiin!
 
-
-Kurssi on ohi tältä keväältä!
-Palataan seuraavan kerran Keväällä 2016 
-
-tv: Narsu & Matti
-
+Tämä on kurssin Github-työympäristö
 
 | Aihe/Topic |  |  |
 |:--------|:----------:|-----:|
