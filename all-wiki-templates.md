@@ -1,6 +1,6 @@
 ###  Collection of Templates:
 
-[Project Plan - Projektisuunnitelma]
+[Project Plan - Projektisuunnitelma](tenplate-of-project-plan)
 
 
 
