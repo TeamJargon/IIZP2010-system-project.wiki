@@ -1,6 +1,6 @@
-Tervetuloa järjestelmäprojektikurssi IIZP2010 wikiin!
+Welcome to system project course IIZP2010 wiki!
 
-Tämä on kurssin Github-työympäristö
+This is a github-environment for the course
 
 | Aihe/Topic |  |  |
 |:--------|:----------:|-----:|
