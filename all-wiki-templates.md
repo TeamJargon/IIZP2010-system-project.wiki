@@ -1,9 +1,10 @@
 ###  Collection of Templates:
 
 
-### Service Desing
+### Service Design
 
-  * [
+  * [Customer Service Path - Asiakkaan palvelupolku](template-of-customer-service-path)
+  * [Service touch points- Palvelun tarttumapisteet](template-of-service-touch-points)
 
 
 ### Requirement Management (Vaatimustenhallinta)
