@@ -10,9 +10,9 @@
 
   * [Actor - Toimija](template-of-actor)
   * [Stakeholder map - Sidosryhmä kuvaus](template-of-stakeholder-map)
-  * Requirement - Vaatimus]
-  * [Use Case - Käyttötapaus]
-  * [Feature-Ominaisuus/Piire]
+  * [Requirement - Vaatimus](template-of-requirement)
+  * [Use Case - Käyttötapaus](template-of-use-case)
+  * [Feature-Ominaisuus/Piire](template-of-feature)
   * [Requirement Specification](template-of-requirement-specification)
 
 ### Agile working
