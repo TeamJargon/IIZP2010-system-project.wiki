@@ -14,6 +14,5 @@ This is a github-environment for the course
 | :information_source: [Room reservations 2015](about-project-room-reservations) |  | |
 | :scroll: [Example of project repository](https://github.com/N4SJAMK/IIZP2010G0/wiki) |  | | 
 | :scroll: [Templates for the project team](all-wiki-templates) |  | |
-
 | :scroll: [Our Customer](about-our-customer) |  | |
 | :information_source: [Information from the customer](about-draft-information-from-customer) | | |
