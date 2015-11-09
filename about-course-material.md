@@ -23,9 +23,6 @@
 [Kai Ruuska: Pidä projekti hallinnassa](http://janet.amkit.fi/cgi-bin/Pwebrecon.cgi?hd=1,1&SC=Author&SA=Ruuska%2C%20Kai&PID=iCU37XupFg7YZ20_o83akEn8ImC7&HIST=0&SEQ=20141231122104&SID=1)
     * [David Hole 1997, Quality Essentials](http://xxxxx)
 
-* [R. Murch: IT-projektinhallinta]
-
-
 #Sekalaisia aiheita
 
 # Projekti suunnittelu 
