@@ -12,12 +12,12 @@
   * [Stakeholder map - Sidosryhmä kuvaus](template-of-stakeholder-map)
   * [Requirement - Vaatimus](template-of-requirement)
   * [Use Case - Käyttötapaus](template-of-use-case)
-  * [Feature-Ominaisuus/Piire](template-of-feature)
-  * [Requirement Specification](template-of-requirement-specification)
+  * [Feature - Ominaisuus/Piire](template-of-feature)
+  * [Requirement Specification - Vaatimusmäärittely](template-of-requirement-specification)
 
 ### Agile working
 
-  * [User Story](
+  * [User Story](template-of-user-story)
 
 
 ### UML
