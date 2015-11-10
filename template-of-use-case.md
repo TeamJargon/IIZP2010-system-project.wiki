@@ -6,6 +6,11 @@ Use Case: Kirjautuminen Uutena käyttäjänä
 Actor1: Käyttäjä 
 Actor2: Ylläpitäjä
 
-Step1
-Step1
-Step1
+Skenaario:
+
+  * Step1
+  * Step2
+  * Step3
+  * Step4
+
+  * Huomiot testauksessa ?
