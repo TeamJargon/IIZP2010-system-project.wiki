@@ -9,7 +9,7 @@ Tervetuloa IIZP2010-kurssin wikiin!
 | [Aikataulu 2016](about-course-schedule-2015) | | |
 | [Kurssimateriaalit](https://drive.google.com/folderview?id=0B-hPgXTXfK9EczhuNklDYU50TFk&usp=sharing) | | |
 | [Linkkejä ja lähteitä](about-course-material) | | |
-|[Tehtäväanto 2016](exercise-task-list-2016) | |  |
+| [Tehtäväanto 2016](project-2016) | |  |
 | [Projektien tilannekatsaus](current-team-progress-2016) |  | |
 | [Arviointikriteerit](about-course-evaluation) |  | |
 | [Tilavaraukset 2016](about-project-room-reservations) |  | |
