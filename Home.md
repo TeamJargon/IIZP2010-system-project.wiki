@@ -7,6 +7,7 @@ This is a github-environment for the course
 |  [IIZP2010 Latest News](about-course-status-2015) | | |
 |[Rules of the Game](about-course-practicalities) | | |
 |  [Schedule 2016](about-course-schedule-2015) | | |
+| [Kurssimateriaalia google sharen muodossa](https://drive.google.com/folderview?id=0B-hPgXTXfK9EczhuNklDYU50TFk&usp=sharing) | | |
 |  [Course Material 2016](about-course-material) | | |
 |[Tasks of course 2016](exercise-task-list-2015) | |  |
 | [Project Status 2016](current-team-progress-2015) |  | |
