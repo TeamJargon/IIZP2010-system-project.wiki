@@ -13,7 +13,7 @@
 
 ## Tavoite:
 
-  * Ryhmän tehtävänä on projektin muodossa toteuttaa [tilaaja]()n tarpeesta peli jossa pelaajan tehtävänä on tunnistaa ja luokittella tärkeät/olennaiset lääkeaineet annetusta kauppalääkeestä.
+  * Ryhmän tehtävänä on projektin muodossa toteuttaa [tilaaja]()n tarpeesta oppimispeli, jossa tehtävänä on tunnistaa ja luokittaa olennaiset lääkeaineet annetusta kauppalääkeestä.
 
   * Pelin mekaniikka on vapaasti ryhmän päätettävissä. Tärkeää on käyttää virallisia lähteitä tiedon hakuun.
 
