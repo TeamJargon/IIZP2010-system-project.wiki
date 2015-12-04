@@ -7,7 +7,7 @@
 
 ## Lähteitä
 
-  * http://drugdata.ca
+  * http://drugbank.ca
   * http://Laakeinfo.fi
   * http://fimea.fi
 
