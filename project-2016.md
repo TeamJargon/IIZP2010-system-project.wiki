@@ -11,6 +11,14 @@
   * http://Laakeinfo.fi
   * http://fimea.fi
 
+## Tavoite:
+
+  * Ryhmän tehtävänä on projektin muodossa toteuttaa [tilaaja]()n tarpeesta peli jossa pelaajan tehtävänä on tunnistaa ja luokittella tärkeät/olennaiset lääkeaineet annetusta kauppalääkeestä.
+
+  * Pelin mekaniikka on vapaasti ryhmän päätettävissä. Tärkeää on käyttää virallisia lähteitä tiedon hakuun.
+
+
+
 Aikataulu:
 
 Aloitamme 11.1.2016
