@@ -4,7 +4,7 @@
 
   * Lääkeainetunnistus-peli
   * Työnimi "Scarabeus -pillerinpyörittäjä 1.0"
-  * [Mikä ihme Scarabeus?](https://fi.wikipedia.org/wiki/Mika_Waltari)
+  * [Mikä ihme Scarabeus?](https://fi.wikipedia.org/wiki/Sinuhe_egyptil%C3%A4inen)
 
 ## Lähteitä
 
