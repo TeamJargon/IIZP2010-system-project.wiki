@@ -13,3 +13,4 @@ Tervetuloa IIZP2010-kurssin wikiin!
 | [Projektien tilannekatsaus](current-team-progress-2016) |  | |
 | [Arviointikriteerit](about-course-evaluation) |  | |
 | [Tilavaraukset 2016](about-project-room-reservations) |  | |
+| [Työpohjia](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing) |  | |
