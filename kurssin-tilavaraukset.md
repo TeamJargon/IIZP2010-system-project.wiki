@@ -1,5 +1,16 @@
 ### Projektitilat
 
+Kurssin tunnit on organisoitu seuraavasti
+
+  * Maanantai aamupäivä on ryhmä S1
+  * Maanantai aamupäivä on ryhmä S2
+
+
+
+
+
+
+
 Maanantaisin kurssin käyttöön on varattu seuraavat projektitilat:
 
   * TILA A
