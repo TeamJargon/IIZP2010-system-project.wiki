@@ -2,7 +2,7 @@ Tervetuloa IIZP2010-kurssin wikiin!
 
 
 
-| Aihe/Topic |  |  |
+| Aihe |  |  |
 |:--------|:----------:|-----:|
 | [IIZP2010 Intro](https://drive.google.com/open?id=0B-hPgXTXfK9EV09jZEZiTjFUR0U) | | |
 | [Kurssin pelisäännöt](about-course-practicalities) | | |
