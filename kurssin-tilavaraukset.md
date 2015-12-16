@@ -4,8 +4,11 @@ Kurssin tunnit on organisoitu seuraavasti
 
   * Maanantai aamupäivä on ryhmän S1 projektityöskentely aikaa
   * Maanantai iltapäivä on ryhmän S2 projektityöskentely aikaa
+  * Maanantai päivän keskellä on luento-osuus jossa käydään läpi [seuraavaa materiaalia]
+(https://drive.google.com/folderview?id=0B-hPgXTXfK9EczhuNklDYU50TFk&usp=sharing)
 
-  * Maanantai päivän keskellä on luento-osuus jossa käydään läpi [seuraavaa materiaalia](https://drive.google.com/folderview?id=0B-hPgXTXfK9EczhuNklDYU50TFk&usp=sharing)
+  * Tiistai (S1) ja keskiviikko (S2) on projektin ohjauspäivät, joissa ryhmät saavat apua projektin tekemiseen.
+
 
 
 
