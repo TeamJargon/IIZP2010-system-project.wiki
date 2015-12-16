@@ -2,8 +2,8 @@
 
 Maanantaisin kurssin käyttöön on varattu seuraavat projektitilat:
 
-  * 3. krs P2_D322B
-  * 4. krs P2_D406 (ei pääty huoneisto)
+  * TILA A
+  * TILA B
 
 
 __Muista ! Jokainen ryhmä on vastuullinen noutamaan avaimen em. projektitiloihin 20€:n panttia vastaan vahtimestari Marko Niskaselta__
