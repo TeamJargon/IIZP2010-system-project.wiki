@@ -11,7 +11,7 @@ Ryhmänä:
 
 Yksilönä: 
  
-  * Tee belbin testi! ja etsiydy ryhmään!
+  * Tee [Tiimirooli testi](https://www.123test.com/team-roles-test/) ja hakeudu ryhmään jossa rooliasi ei ole!
   * Tee github tunnus ja kerro se ryhmän jäsenille
   * Opettele ensin käyttämään github wikiä!
   * Tee oma repositorio käyttäen omaa tunnustasi!
