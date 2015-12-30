@@ -18,5 +18,6 @@
 
 | Aihe |  |  |
 |:--------|:----------:|-----:|
-| [projektin-tarkistus-lista] | | |
+| [Projektiryhmä kohtainen tarkistuslista](projektin-tarkistuslista) | | |
+| [Projektin kotisivu](https://github.com/JAMK-IT/reference-product-line/wiki) | | |
 
