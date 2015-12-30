@@ -1,5 +1,7 @@
-# Tarkistuslista 16.2.2015
+# Tarkistuslista 2016
 ========================
+
+Tarkistakaa, että nämä alla mainitut kohdat on käsitelty ja kirjattu dokumentteihin! 
 
 
 ## Projektisuunnitelma
