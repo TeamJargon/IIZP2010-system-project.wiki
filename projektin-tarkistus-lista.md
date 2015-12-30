@@ -6,6 +6,8 @@ Tarkistakaa, että nämä alla mainitut kohdat on käsitelty ja kirjattu dokumen
 
 ## Projektisuunnitelma
 
+Dokumenttipohja löytyy täältä: https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing
+
 | Tarkistus kohde | OK/NOK | Mitkä korjataan | Kuka korjaa ? |
 |:----:|:----:|:----:|:----:| 
 | Aikataulu ? | :-1: | - | - |
@@ -22,6 +24,8 @@ Tarkistakaa, että nämä alla mainitut kohdat on käsitelty ja kirjattu dokumen
 
 ## Vaatimusmäärittely
 
+Dokumenttipohja löytyy täältä: https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing
+
 | Tarkistus kohde | OK/NOK | Mitkä korjataan | Kuka korjaa ? |
 |:----:|:----:|:----:|:----:| 
 | Vaatimusmäärittely löytyy ? | :-1: | - | - |
@@ -32,6 +36,9 @@ Tarkistakaa, että nämä alla mainitut kohdat on käsitelty ja kirjattu dokumen
 
 ## Projektisopimus 
 
+Dokumenttipohja löytyy täältä: https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing
+
+
 | Tarkistus kohde | OK/NOK | Mitkä korjataan | Kuka korjaa ? |
 |:----:|:----:|:----:|:----:| 
 | Projektisopimus löytyy ? | :-1: | - | - |
@@ -41,6 +48,8 @@ Tarkistakaa, että nämä alla mainitut kohdat on käsitelty ja kirjattu dokumen
 
 ## Kommunikaatiosuunnitelma
 
+Dokumenttipohja löytyy täältä: https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing
+
 | Tarkistus kohde | OK/NOK | Mitkä korjataan | Kuka korjaa ? |
 |:----:|:----:|:----:|:----:| 
 | Kommunikaatiosuunnitelma löytyy ? | :-1: | - | - |
@@ -49,6 +58,8 @@ Tarkistakaa, että nämä alla mainitut kohdat on käsitelty ja kirjattu dokumen
 | Roolien kuvaus, Kuka tekee ja mitä milloin ? | :-1: | - | - |
 
 ## Riskienhallinta suunnitelma
+
+Dokumenttipohja löytyy täältä: https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing
 
 | Tarkistus kohde | OK/NOK | Mitkä korjataan | Kuka korjaa ? |
 |:----:|:----:|:----:|:----:| 
