@@ -1,6 +1,8 @@
 ## Sprint 0
 
 Ryhmänä: 
+  
+  
   * Antakaa ryhmälle nimi
   * Sopikaa ryhmässä kuka avaa ja huolehtii projektiryhmä repositoriosta.
   * Antakaa linkki omaan projektiinne ohjaajille
@@ -9,7 +11,8 @@ Ryhmänä:
 
 Yksilönä: 
  
-  * Tee belbin testi! ja hakeudu ryhmään!
+  * Tee belbin testi! ja etsiydy ryhmään!
+  * Tee github tunnus ja kerro se ryhmän jäsenille
   * Opettele ensin käyttämään github wikiä!
   * Tee oma repositorio käyttäen omaa tunnustasi!
   * Aloita git perusteisiin perehtyminen!
