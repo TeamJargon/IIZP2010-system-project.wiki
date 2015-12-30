@@ -2,7 +2,7 @@
 
 | Aihe |  |  |
 |:--------|:----------:|-----:|
-| [IIZP2010 Intro](https://drive.google.com/open?id=0B-hPgXTXfK9EV09jZEZiTjFUR0U) | | |
+| [IIZP2010 Intro](https://docs.google.com/presentation/d/14cE75xAkBMGj6jKrYi7405gZzCBb7K9G0_7bEns-lmM/edit?usp=sharing) | | |
 | [Kurssin pelisäännöt](about-course-practicalities) | | |
 | [Aikataulu 2016](about-course-schedule-2015) | | |
 | [Mitä seuraavaksi ?](sprint-tavoitteet) | | |
