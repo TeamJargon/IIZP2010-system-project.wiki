@@ -1,6 +1,4 @@
-Tervetuloa IIZP2010-kurssin wikiin!
-
-
+## Tervetuloa IIZP2010-kurssin wikiin!
 
 | Aihe |  |  |
 |:--------|:----------:|-----:|
@@ -14,3 +12,11 @@ Tervetuloa IIZP2010-kurssin wikiin!
 | [Arviointikriteerit](about-course-evaluation) |  | |
 | [Tilavaraukset 2016](about-project-room-reservations) |  | |
 | [Työpohjia](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing) |  | |
+
+
+## Jokaiselta projektilta pitää löytyä nämä!
+
+| Aihe |  |  |
+|:--------|:----------:|-----:|
+| [projektin-tarkistus-lista] | | |
+
