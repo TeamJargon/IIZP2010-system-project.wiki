@@ -1,6 +1,6 @@
 | Viikko n:o / week | päivä/date | Muoto (Luento/Työpäivä) | Aiheet/Topics | Ajankäyttö/Timing | 
 |:--|--------------|:------------|:------------|:------------|:------------|
-| w3 | 12 Jan 2016 :+1:  | [Projektipäivä 1](about-project-day-1) | Opintojakson esittely erikseen S1 ja S2, Luento: Johdanto projektitoimintaan | 2 h + 1 h |
+| w3 | 11 Jan 2016 :+1:  | [Projektipäivä 1](about-project-day-1) | Opintojakson esittely erikseen S1 ja S2, Luento: Johdanto projektitoimintaan | 2 h + 1 h |
 | w3 | 15 Jan 2016 :+1:  | [Group Forming](about-group-forming) |  Ei opetusta! - Ryhmien muodostaminen. Pakollinen paikallaolo :exclamation:  | 2h | 
 | w4 | 19 Jan 2016 :+1:  | [ / Sprint 2](about-project-day-2) | Ryhmäytyminen, Käyntänteet, GitHub käyttö | 4 h |
 | w4 | 22 Jan 2016 :+1:  | [Ohjaus](about-topics-day-2) | Projektin käynnistys, projektin organisointi -luento | 2h |
