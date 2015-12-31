@@ -1,3 +1,8 @@
+# Alla oleva lista on sprint kohtainen tehtävälista.
+
+  * Katso ryhmäsi kohdalta, että seuraavat asiat ovat hoidossa [Tarkistuslista]()
+
+
 ## Sprint 0
 
 
@@ -7,21 +12,31 @@
 
 ## Sprint 1
 
-
-  * Projektin käynnistys, projektin organisointi -luento
-  * GitHub-käyntänteet, GitHub wikin käyttö Luento:
-  * Projektityöskentelyä
+  * Projektitilojen käyttöönotto
+  * Maanantain luennot: Johdanto projektitoimintaan + 
+  * GitHub-käyntänteet, GitHub wikin käyttö
+   * Projektityöskentelyä
 
 
 ## Sprint 2
 
+
   * Asiakkaan esittäytyminen
+  * Maanantain luento:  projektin käynnistys ja projektin organisointi
   * Git-versiohallinan peruskäyttö
+  * Projektipäällikön valinta!
+  * Dokumentointi käytänteisiin perehtyminen:  
+  * Projekti,riskienhallinta ja viestintäsuunnitelman laatiminen alkaa
+  * Vaatimusmäärittelyn laatiminen alkaa   
   * Projektityöskentelyä
 
 ## Sprint 3
 
+  * Maanantain luento: Työmäärien arviointi ja viestintä
   * Projektityöskentelyä
+  * Projekti,riskienhallinta ja viestintäsuunnitelman laatiminen alkaa
+  * Vaatimusmäärittelyn laatiminen alkaa
+  * 
 
 
 ## Sprint 4
@@ -80,7 +95,6 @@
 ## Sprint 15
 
   * Loppu!
-
 
 
 
