@@ -100,6 +100,8 @@ Voidaan sisällyttää projektisuunnitelmaan..
 ## Tekninen suunnitteludokumentaatio
 
 
+ks. esimerkki https://github.com/Opetushallitus/tor
+
 | Tarkistus kohde | OK/NOK | Mitkä korjataan | Kuka korjaa ? |
 |:----:|:----:|:----:|:----:| 
 | Teknlogia kuvaukset? | :-1: | - | - |
