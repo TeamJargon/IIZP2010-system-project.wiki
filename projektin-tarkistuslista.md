@@ -110,7 +110,14 @@ ks. esimerkki https://github.com/Opetushallitus/tor
 | Integraatiot muihin järjestelmiin? | :-1: | - | - |
 | Linkit tuotettuun lähdekoodiin ja sen tärkeimpiin komponentteihin? | :-1: | - | - |
 
+## Testaussuunnitelma
 
+| Tarkistus kohde | OK/NOK | Mitkä korjataan | Kuka korjaa ? |
+|:----:|:----:|:----:|:----:| 
+| Asiakkaan koekäyttö valmisteltu? ks. etapit | :-1: | - | - |
+| Tärkeimmät Käyttötapaukset tunnistettu ja ne voidaan suorittaa testeinä? | :-1: | - | - |
+| Testaus vastuutettu? Kuka tekee, mitä ja milloin ? | :-1: | - | - |
+| Olemassa olevia testitapauksia ?  | :-1: | - | - |
 
 ## Muuta tarkistettavaa
 
