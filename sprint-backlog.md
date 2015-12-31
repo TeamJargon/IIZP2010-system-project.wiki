@@ -1,6 +1,6 @@
 # Alla oleva lista on sprint kohtainen tehtävälista.
 
-  * Katso ryhmäsi kohdalta, että seuraavat asiat ovat hoidossa [Tarkistuslista]()
+  * Katso ryhmäsi kohdalta, että seuraavat asiat ovat hoidossa [Tarkistuslista](projektin-tarkistuslista)
 
 
 ## Sprint 0
