@@ -33,31 +33,31 @@
 
 ## Sprint 3
 
+  * Asiakkaan haastattelu :exclamation: 
   * Maanantain luento: Työmäärien arviointi ja viestintä
   * Projekti,riskienhallinta ja viestintäsuunnitelman laatiminen alkaa
   * Vaatimusmäärittelyn laatiminen jatkuu
   * Projektityöskentelyä 
 
-
 ## Sprint 4
 
+  * Vaatimusmäärittelyn, projektisuunnitelman ja projektisopimuksen esikatselmointi
   * Projektityöskentelyä
-
 
 ## Sprint 5
 
   * Projektityöskentelyä
 
-
 ## Sprint 6
 
+  * Sopimusten ja suunnitelmien hyväksyntä (Projektisopimuksen allekirjoitus asiakkaan kanssa)
+  * Tuotantovaihe alkaa virallisesti
   * Projektityöskentelyä
-
 
 ## Sprint 7
 
+  * Sopimuskorjaukset 
   * Projektityöskentelyä
-
 
 ## Sprint 8
 
@@ -67,16 +67,13 @@
 
   * Projektityöskentelyä
 
-
 ## Sprint 10
 
   * Projektityöskentelyä
 
-
 ## Sprint 11
 
   * Projektityöskentelyä
-
 
 ## Sprint 12
 
@@ -86,16 +83,12 @@
 
   * Projektityöskentelyä
 
-
 ## Sprint 14
 
   * Projektityöskentelyä
 
-
 ## Sprint 15
 
   * Loppu!
-
-
 
 
