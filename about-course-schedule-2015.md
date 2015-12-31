@@ -1,4 +1,4 @@
-![](https://drive.google.com/file/d/0B-hPgXTXfK9ERnR0R0Fzc2hzRGs/view?usp=sharing)
+![](https://drive.google.com/open?id=0B-hPgXTXfK9ERnR0R0Fzc2hzRGs)
 
 
 | Viikko n:o / week | päivä/date | Muoto (Luento/Työpäivä) | Aiheet/Topics | 
