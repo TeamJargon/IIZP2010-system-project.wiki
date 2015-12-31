@@ -36,6 +36,15 @@ Yksilönä:
   * GitHub-käyntänteet, GitHub wikin käyttö
   * Projektityöskentelyä
 
+Ryhmänä:
+
+  * Kopioikaa tarvittavat materiaalit omaan projekti wikiin: https://github.com/JAMK-IT/reference-product-line/wiki
+  * Ottakaa käyttöön CommonKeys palvelu
+  * Pystyttäkää Focus-ketjusta Trello palvelu
+  * Tutustukaa Trelloon ja luokaa "post-it"-laput ensimmäisistä tehtävistä!
+  * Tätä tehtävä listaa tullaan seuraamaan projektin aikana.
+
+
 
 ## Sprint 2
 
