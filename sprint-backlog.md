@@ -102,17 +102,17 @@ Ryhmänä:
 
 ## Sprint 11
 
-  *  
+  * Koekäytöt ja palautteen kerääminen!
   * Projektityöskentelyä
 
 ## Sprint 12
 
-  * Testauskäynnistyy...
+  * Korjauksia + testausta!
   * Projektityöskentelyä
 
 ## Sprint 13
 
-  * Korjauksia!
+  * Korjauksia + testausta!
   * Projektityöskentelyä
 
 ## Sprint 14
