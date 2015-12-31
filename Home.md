@@ -1,6 +1,6 @@
 ## Tervetuloa IIZP2010-kurssin wikiin!
 
-| Aihe |  |  |
+| Aihe | Kommentti | Muuta  |
 |:--------|:----------:|-----:|
 | [IIZP2010 Intro](https://docs.google.com/presentation/d/14cE75xAkBMGj6jKrYi7405gZzCBb7K9G0_7bEns-lmM/edit?usp=sharing) | | |
 | [Aikataulu 2016](course-schedule) | | |
