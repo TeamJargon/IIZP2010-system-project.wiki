@@ -79,6 +79,8 @@ Voidaan sisällyttää projektisuunnitelmaan...
 | Yhteystiedot asiakkaaseen ? | :-1: | - | - |
 | Roolien kuvaus, Kuka tekee ja mitä milloin ? | :-1: | - | - |
 
+
+
 ## Riskienhallinnan suunnitelma
 
 Dokumenttipohja löytyy täältä: https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing
@@ -92,6 +94,20 @@ Voidaan sisällyttää projektisuunnitelmaan..
 | Yhteystiedot asiakkaaseen ? | :-1: | - | - |
 | Prioirisoini ? | :-1: | - | - |
 | Jos riski ilmenee selviääkö kuka/mikä tekee, mitä ja milloin ? | :-1: | - | - |
+
+
+## Tekninen suunnitteludokumentaatio
+
+
+| Tarkistus kohde | OK/NOK | Mitkä korjataan | Kuka korjaa ? |
+|:----:|:----:|:----:|:----:| 
+| Teknlogia kuvaukset? | :-1: | - | - |
+| UML kaaviot? | :-1: | - | - |
+| ER-kaaviot tietokannoista? | :-1: | - | - |
+| Integraatiot muihin järjestelmiin? | :-1: | - | - |
+
+
+
 
 ## Muuta tarkistettavaa
  
