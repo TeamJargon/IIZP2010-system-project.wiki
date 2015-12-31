@@ -4,7 +4,7 @@
 |:--------|:----------:|-----:|
 | [IIZP2010 Intro](https://docs.google.com/presentation/d/14cE75xAkBMGj6jKrYi7405gZzCBb7K9G0_7bEns-lmM/edit?usp=sharing) | | |
 | [Aikataulu 2016](course-schedule) | | |
-| [Mitä seuraavaksi ?](course-schedule) | | |
+| [Backlog ?](sprint-backlog) | | |
 | [Kurssimateriaalit](https://drive.google.com/folderview?id=0B-hPgXTXfK9EczhuNklDYU50TFk&usp=sharing) | | |
 | [Linkkejä ja lähteitä](about-course-material) | | |
 | [Tehtäväanto 2016](project-2016) | |  |
