@@ -1,7 +1,7 @@
 # Tarkistuslista 2016
 ========================
 
-Tarkistakaa, että nämä alla mainitut kohdat on käsitelty ja kirjattu dokumentteihin! 
+Tarkistakaa, että nämä alla mainitut kohdat toteutuvat omassa projektissa! 
 
 
 ## Projektisuunnitelma
@@ -81,6 +81,7 @@ Voidaan sisällyttää projektisuunnitelmaan..
 | Tarkistus kohde | OK/NOK | Mitkä korjataan | Kuka korjaa ? |
 |:----:|:----:|:----:|:----:| 
 | Projektisuunnitelmasta löytyy linkit kaikkiin mahdollisiin dokumentteihin? | :-1: | - | - |
+| Käyttöohjeet löytyy? | :-1: | - | - |
 
 
 
