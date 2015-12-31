@@ -1,7 +1,7 @@
 ![](https://github.com/JAMK-IT/IIZP2010-system-project/blob/master/images/project-milestones/Slide2.PNG)
 
 
-| Viikko n:o / week | päivä/date | Muoto (Luento/Työpäivä) | Aiheet/Topics | 
+| Viikko n:o / week | päivä/date | Sprintin sisältö | Aiheet/Topics | 
 |:--|--------------|:------------|:------------|:------------|:------------|
 | w2 | 11.1.2016     | [Sprint 0](sprint-backlog)  | Opintojakson esittely erikseen S1 ja S2, Luento: Johdanto projektitoimintaan |
 | w2 | 13-14.1.2016  | [Sprint 0](about-group-forming) | Ryhmien muodostaminen. Pakollinen paikallaolo :exclamation:  |
