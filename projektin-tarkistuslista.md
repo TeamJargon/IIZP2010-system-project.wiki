@@ -34,7 +34,7 @@ Dokumenttipohja löytyy täältä: https://github.com/JAMK-IT/TT0S0100-software-
 | Roolitukset , toimijat sidosryhmät kuvattuna |  :-1: | - | - | 
 | Tärkeimmät toiminnot/ominaisuudet ? | :-1: | - | - |
 | Toimitusjärjestys / "Roadmap" ks. projektisuunnitelma | :-1: | - | - |
-| Käyttöliittymä esimerkit / demo | :-1: | - | - |
+| Käyttöliittymän esimerkit / demo ympäristö | :-1: | - | - |
 
 ## Projektisopimus 
 
