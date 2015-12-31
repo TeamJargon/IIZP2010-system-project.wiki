@@ -4,7 +4,9 @@
 ## Yleistä
 
 Kaikkien projektien on noudatettava seuraavaa [wiki-sivurunkoa](https://github.com/JAMK-IT/reference-product-line/wiki)
-Muokata saa, mutta ei liian paljon :)
+
+
+
 
 ## Tarvittavat dokumentit ?
 
@@ -104,12 +106,11 @@ Voidaan sisällyttää projektisuunnitelmaan..
 | UML kaaviot? | :-1: | - | - |
 | ER-kaaviot tietokannoista? | :-1: | - | - |
 | Integraatiot muihin järjestelmiin? | :-1: | - | - |
-
+| Linkit tuotettuun lähdekoodiin ja sen tärkeimpiin komponentteihin? | :-1: | - | - |
 
 
 
 ## Muuta tarkistettavaa
- 
 
 | Tarkistus kohde | OK/NOK | Mitkä korjataan | Kuka korjaa ? |
 |:----:|:----:|:----:|:----:| 
