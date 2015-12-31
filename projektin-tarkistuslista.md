@@ -21,8 +21,8 @@ Dokumenttipohja löytyy täältä: https://github.com/JAMK-IT/TT0S0100-software-
 | Yhteistiedot asiakkaasta ? | :-1: | - | - |
 | Tilaajan tarkka kuvaus ? | :-1: | - | - |
 | Onko ryhmällä esittää karkea kustannusarvio? | :-1: | - | - |
-| Riskienhallintasuunnitelma löytyy osana projektisuunnitelmaa | :-1: | - | - |
-| Viestintäsuunnitelma löytyy projektisuunnitelmasta | :-1: | - | - |
+| Riskienhallintasuunnitelma osio löytyy osana projektisuunnitelmaa | :-1: | - | - |
+| Viestintäsuunnitelma osio löytyy projektisuunnitelmasta | :-1: | - | - |
 
 ## Vaatimusmäärittely
 
@@ -48,20 +48,24 @@ Dokumenttipohja löytyy täältä: https://github.com/JAMK-IT/TT0S0100-software-
 | Muutokset kirjattu ? | :-1: | - | - |
 | Tulostettava versio olemassa ? | :-1: | - | - |
 
-## Kommunikaatiosuunnitelma
+## Viestintäsuunnitelma
 
 Dokumenttipohja löytyy täältä: https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing
+
+Voidaan sisällyttää projektisuunnitelmaan...
 
 | Tarkistus kohde | OK/NOK | Mitkä korjataan | Kuka korjaa ? |
 |:----:|:----:|:----:|:----:| 
 | Kommunikaatiosuunnitelma löytyy ? | :-1: | - | - |
-| Tärkeimpien kommunikaation tilanteiden esimäärittely ? ks. riskienhallinta| :-1: | - | - |
+| Tärkeimpien Viestintätilanteiden esimäärittely ? ks. riskienhallinta| :-1: | - | - |
 | Yhteystiedot asiakkaaseen ? | :-1: | - | - |
 | Roolien kuvaus, Kuka tekee ja mitä milloin ? | :-1: | - | - |
 
-## Riskienhallinta suunnitelma
+## Riskienhallinnan suunnitelma
 
 Dokumenttipohja löytyy täältä: https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing
+
+Voidaan sisällyttää projektisuunnitelmaan..
 
 | Tarkistus kohde | OK/NOK | Mitkä korjataan | Kuka korjaa ? |
 |:----:|:----:|:----:|:----:| 
