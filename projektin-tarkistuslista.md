@@ -9,6 +9,12 @@ Tarkistakaa, että nämä alla mainitut kohdat toteutuvat omassa projektissa!
 Kaikkien projektien on noudatettava seuraavaa [wiki-sivurunkoa](https://github.com/JAMK-IT/reference-product-line/wiki)
 
 
+## Tarvittavat dokumentit ?
+
+![](https://github.com/JAMK-IT/IIZP2010-system-project/blob/master/images/project-milestones/Slide3.PNG)
+
+
+
 
 ## Projektisuunnitelma
 
