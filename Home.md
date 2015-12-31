@@ -5,7 +5,7 @@
 | [IIZP2010 Intro](https://docs.google.com/presentation/d/14cE75xAkBMGj6jKrYi7405gZzCBb7K9G0_7bEns-lmM/edit?usp=sharing) | | |
 | [Kurssin pelisäännöt](about-course-practicalities) | | |
 | [Aikataulu 2016](about-course-schedule-2015) | | |
-| [Mitä seuraavaksi ?](sprint-tavoitteet) | | |
+| [Mitä seuraavaksi ?](course-schedule) | | |
 | [Kurssimateriaalit](https://drive.google.com/folderview?id=0B-hPgXTXfK9EczhuNklDYU50TFk&usp=sharing) | | |
 | [Linkkejä ja lähteitä](about-course-material) | | |
 | [Tehtäväanto 2016](project-2016) | |  |
