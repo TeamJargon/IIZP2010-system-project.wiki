@@ -69,6 +69,7 @@ Ryhmänä:
 
 ## Sprint 4
 
+  * Asiakkaan haastattelut jatkuvat tarpeen mukaan..
   * Vaatimusmäärittelyn, projektisuunnitelman ja projektisopimuksen esikatselmointi
   * Projektityöskentelyä
 
