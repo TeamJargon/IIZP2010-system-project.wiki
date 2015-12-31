@@ -60,11 +60,12 @@
   * Projektityöskentelyä
 
 ## Sprint 8
-
+  * Kokouskutsu johtoryhmäkokoukselle (lähetetään asiakkaalle)
   * Projektityöskentelyä
 
 ## Sprint 9
 
+  * Johtoryhmän kokoontumien asiakkaan kanssa
   * Projektityöskentelyä
 
 ## Sprint 10
