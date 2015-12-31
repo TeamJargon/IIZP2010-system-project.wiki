@@ -4,6 +4,12 @@
 Tarkistakaa, että nämä alla mainitut kohdat toteutuvat omassa projektissa! 
 
 
+## Yleistä
+
+Kaikkien projektien on noudatettava seuraavaa [wiki-sivurunkoa](https://github.com/JAMK-IT/reference-product-line/wiki)
+
+
+
 ## Projektisuunnitelma
 
 Dokumenttipohja löytyy täältä: https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing
