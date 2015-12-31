@@ -15,7 +15,8 @@
 
 ## Sprint 2
 
-  * Asiakkaan esittäytyminen, Git-versiohallinan peruskäyttö
+  * Asiakkaan esittäytyminen
+  * Git-versiohallinan peruskäyttö
   * Projektityöskentelyä
 
 ## Sprint 3
