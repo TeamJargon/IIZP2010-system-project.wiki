@@ -21,6 +21,8 @@ Dokumenttipohja löytyy täältä: https://github.com/JAMK-IT/TT0S0100-software-
 | Yhteistiedot asiakkaasta ? | :-1: | - | - |
 | Tilaajan tarkka kuvaus ? | :-1: | - | - |
 | Onko ryhmällä esittää karkea kustannusarvio? | :-1: | - | - |
+| Riskienhallintasuunnitelma löytyy osana projektisuunnitelmaa | :-1: | - | - |
+| Viestintäsuunnitelma löytyy projektisuunnitelmasta | :-1: | - | - |
 
 ## Vaatimusmäärittely
 
