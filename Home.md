@@ -3,7 +3,6 @@
 | Aihe |  |  |
 |:--------|:----------:|-----:|
 | [IIZP2010 Intro](https://docs.google.com/presentation/d/14cE75xAkBMGj6jKrYi7405gZzCBb7K9G0_7bEns-lmM/edit?usp=sharing) | | |
-| [Kurssin pelisäännöt](about-course-practicalities) | | |
 | [Aikataulu 2016](course-schedule) | | |
 | [Mitä seuraavaksi ?](course-schedule) | | |
 | [Kurssimateriaalit](https://drive.google.com/folderview?id=0B-hPgXTXfK9EczhuNklDYU50TFk&usp=sharing) | | |
@@ -12,6 +11,7 @@
 | [Projektien tilannekatsaus](current-team-progress-2016) |  | |
 | [Arviointikriteerit](about-course-evaluation) |  | |
 | [Tilavaraukset 2016](about-project-room-reservations) |  | |
+| [Kurssin pelisäännöt](about-course-practicalities) | | |
 | [Työpohjia](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing) |  | |
 
 
