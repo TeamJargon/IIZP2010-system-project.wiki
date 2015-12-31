@@ -1,3 +1,6 @@
+![](https://drive.google.com/file/d/0B-hPgXTXfK9ERnR0R0Fzc2hzRGs/view?usp=sharing)
+
+
 | Viikko n:o / week | päivä/date | Muoto (Luento/Työpäivä) | Aiheet/Topics | 
 |:--|--------------|:------------|:------------|:------------|:------------|
 | w2 | 11.1.2016   | [Sprint 0](sprint-backlog) | Opintojakson esittely erikseen S1 ja S2, Luento: Johdanto projektitoimintaan |
