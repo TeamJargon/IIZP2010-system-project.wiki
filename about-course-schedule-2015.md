@@ -1,17 +1,17 @@
 | Viikko n:o / week | päivä/date | Muoto (Luento/Työpäivä) | Aiheet/Topics | 
 |:--|--------------|:------------|:------------|:------------|:------------|
 | w2 | 11.1.2016   | [Sprint 0](sprint-0) | Opintojakson esittely erikseen S1 ja S2, Luento: Johdanto projektitoimintaan |
-| w2 | 13-14.1.2016   | [Sprint 0](about-group-forming) |  Ei opetusta! - Ryhmien muodostaminen. Pakollinen paikallaolo :exclamation:  |
-| w3 | 18.1.2016   | [Sprint 1](sprint-1) | Ryhmäytyminen, Käyntänteet, GitHub käyttö |
+| w2 | 13-14.1.2016   | [Sprint 0](about-group-forming) | Ryhmien muodostaminen. Pakollinen paikallaolo :exclamation:  |
+| w3 | 18.1.2016   | [Sprint 1](sprint-1) | GitHub-käyntänteet, GitHub wikin käyttö Luento: |
 | w3 | 20-21.1.2016   | [Sprint 1](sprint-1) | Projektin käynnistys, projektin organisointi -luento |
 | w4 | 25.1.12016   | [Sprint 2](sprint-2) | Asiakkaan esittäytyminen, Git-versiohallinan peruskäyttö |
-| w4 | 27-28.1.2016   | [Sprint 2](sprint-2) | Web pohjaiset UI-suunnittelutyökalut, Heli Sutinen N4S2JAMK, Projektin suunnittelu, Projektin dokumentointi -luento |
-| w5 | 1.2.2016  | [Sprint 3](sprint-3) | Moderni vaatimusten hallinta ? User Story, MockUp |
-| w5 | 3-4.2.2016  | [Sprint 3](sprint-3) |  ASIAKAS SAAPUU! Asiakasvaatimusten kartoitus, Projektin ositus, aikataulutus ja työmäärien arviointi -luento |
-| w6 | 8.2.2016  | [Sprint 4](sprint-4) | Asiakasvaatimusten dokumentointi, Projektin ositus, aikataulutus, Github issuet ? |
-| w6 | 10-11.2.2016  | [Sprint 4](sprint-4) | Aikataulutus ja työmäärien arviointi, laatu ja riskien hallinta -luento  |
-| w7 | 15.2.2016  | [Sprint 5](sprint-5) | Projektisopimusten ja dokumentaation esikatselmointi,  Sprintta |
-| w7 | 17-18.2.2016  | [Sprint 5](sprint-5) | Projektisopimusten allekirjoitus! Viestintä projekteissa, , Projektin ohjaus ja seuranta -luento  |
+| w4 | 27-28.1.2016   | [Sprint 2](sprint-2) | Projektityöskentelyä |
+| w5 | 1.2.2016  | [Sprint 3](sprint-3) | Projektityöskentelyä |
+| w5 | 3-4.2.2016  | [Sprint 3](sprint-3) | Projektityöskentelyä |
+| w6 | 8.2.2016  | [Sprint 4](sprint-4) | Projektityöskentelyä |
+| w6 | 10-11.2.2016  | [Sprint 4](sprint-4) | Projektityöskentelyä  |
+| w7 | 15.2.2016  | [Sprint 5](sprint-5) | Projektityöskentelyä |
+| w7 | 17-18.2.2016  | [Sprint 5](sprint-5) | Projektityöskentelyä  |
 | w8 | 22.2.2016 | remote week | remote week |
 | w8 | 24-25.2.2016 | remote week | remote week |
 | w9 | 29.2.2016 | [Sprint 6](sprint-6) | Projektityöskentelyä |
