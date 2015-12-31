@@ -102,18 +102,22 @@ Ryhmänä:
 
 ## Sprint 11
 
+  *  
   * Projektityöskentelyä
 
 ## Sprint 12
 
+  * Testauskäynnistyy...
   * Projektityöskentelyä
 
 ## Sprint 13
 
+  * Korjauksia!
   * Projektityöskentelyä
 
 ## Sprint 14
 
+  * Esittely ja luovutus
   * Projektityöskentelyä
 
 ## Sprint 15
