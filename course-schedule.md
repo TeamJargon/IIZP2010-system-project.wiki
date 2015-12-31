@@ -15,10 +15,10 @@
 | w6 | 10-11.2.2016  | [Sprint 4](sprint-backlog) | Projektityöskentelyä  |
 | w7 | 15.2.2016  | [Sprint 5](sprint-backlog) | Projektityöskentelyä |
 | w7 | 17-18.2.2016  | [Sprint 5](sprint-backlog) | Projektityöskentelyä  |
-| w8 | 22.2.2016 | remote week | remote week |
-| w8 | 24-25.2.2016 | remote week | remote week |
-| w9 | 29.2.2016 | [Sprint 6](sprint-backlog) | Projektityöskentelyä |
-| w9 | 2-3.3.2016 | [Sprint 6](sprint-backlog) | Projektityöskentelyä |
+| w8 | 22.2.2016 | [Sprint 6](sprint-backlog) | Projektityöskentelyä |
+| w8 | 24-25.2.2016 | [Sprint 6](sprint-backlog) | Projektityöskentelyä |
+| w9 | 29.2.2016 | remote week | remote week |
+| w9 | 2-3.3.2016 | | remote week | remote week |
 | w10 | 7.3.2016 | [Sprint 7](sprint-backlog) | Projektityöskentelyä |
 | w10 | 9-10.3.2016  | [Sprint 7](sprint-backlog) | Projektityöskentelyä |
 | w11 | 14.3.2016 | [Sprint 8](sprint-backlog) | Projektityöskentelyä |
