@@ -1,7 +1,4 @@
-# Tarkistuslista 2016
-========================
-
-Tarkistakaa, että nämä alla mainitut kohdat toteutuvat omassa projektissa! 
+# Tarkistakaa, että nämä alla mainitut kohdat toteutuvat omassa projektissa! 
 
 
 ## Yleistä
