@@ -14,6 +14,9 @@ Kaikkien projektien on noudatettava seuraavaa [wiki-sivurunkoa](https://github.c
 ![](https://github.com/JAMK-IT/IIZP2010-system-project/blob/master/images/project-milestones/Slide3.PNG)
 
 
+Projektiryhmä tuottaa projektin aikana ylläolevan kuvan mukaiset dokumentit. Jokaiseen dokumenttiin pitää löytyä linkki projektiryhmän omalta wiki-sivulta. Ks. [wiki-sivurunko](https://github.com/JAMK-IT/reference-product-line/wiki)
+
+
 
 
 ## Projektisuunnitelma
