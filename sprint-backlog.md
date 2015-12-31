@@ -15,7 +15,7 @@
   * Projektitilojen käyttöönotto
   * Maanantain luennot: Johdanto projektitoimintaan + 
   * GitHub-käyntänteet, GitHub wikin käyttö
-   * Projektityöskentelyä
+  * Projektityöskentelyä
 
 
 ## Sprint 2
@@ -23,20 +23,20 @@
 
   * Asiakkaan esittäytyminen
   * Maanantain luento:  projektin käynnistys ja projektin organisointi
-  * Git-versiohallinan peruskäyttö
-  * Projektipäällikön valinta!
-  * Dokumentointi käytänteisiin perehtyminen:  
-  * Projekti,riskienhallinta ja viestintäsuunnitelman laatiminen alkaa
-  * Vaatimusmäärittelyn laatiminen alkaa   
-  * Projektityöskentelyä
+  * Git-versiohallinan peruskäytön opiskelu jatkuu..
+  * Ryhmä valitsee projektipäällikön!
+  * Dokumentointi käytänteisiin perehtyminen (Projektin Dokumentointi materiaali)  
+   * Projekti,riskienhallinta ja viestintäsuunnitelman laatiminen alkaa
+   * Vaatimusmäärittelyn laatiminen alkaa   
+  
+* Projektityöskentelyä
 
 ## Sprint 3
 
   * Maanantain luento: Työmäärien arviointi ja viestintä
-  * Projektityöskentelyä
   * Projekti,riskienhallinta ja viestintäsuunnitelman laatiminen alkaa
-  * Vaatimusmäärittelyn laatiminen alkaa
-  * 
+  * Vaatimusmäärittelyn laatiminen jatkuu
+  * Projektityöskentelyä 
 
 
 ## Sprint 4
