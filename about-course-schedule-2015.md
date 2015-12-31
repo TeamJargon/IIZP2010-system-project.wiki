@@ -1,4 +1,4 @@
-![](https://drive.google.com/file/d/0B-hPgXTXfK9ERnR0R0Fzc2hzRGs/view?usp=sharing)
+![](https://github.com/JAMK-IT/IIZP2010-system-project/blob/master/images/project-milestones/Slide2.PNG)
 
 
 | Viikko n:o / week | päivä/date | Muoto (Luento/Työpäivä) | Aiheet/Topics | 
