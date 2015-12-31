@@ -16,6 +16,9 @@ Muokata saa, mutta ei liian paljon :)
 
 Projektiryhmä tuottaa projektin aikana ylläolevan kuvan mukaiset dokumentit. Jokaiseen dokumenttiin pitää löytyä linkki projektiryhmän omalta wiki-sivulta. Ks. [wiki-sivurunko](https://github.com/JAMK-IT/reference-product-line/wiki)
 
+## Milloin dokumenttien on oltava valmiina ?
+
+![](https://github.com/JAMK-IT/IIZP2010-system-project/blob/master/images/project-milestones/Slide4.PNG)
 
 
 
