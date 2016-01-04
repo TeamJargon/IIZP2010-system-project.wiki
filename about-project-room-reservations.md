@@ -3,12 +3,12 @@
 ## Kurssin käytössä ovat seuraavat tilat:
 
  
-Maanantait projektityöskentelyyn 
+Maanantai varattu projektityöskentelyyn 
 
-Maanantaisin aamusta 8:00-11:30 P2_D322B
-Maanantaina iltapäivästä 14:00-17:30 P2_D322B
+  * Maanantaisin aamusta 8:00-11:30 P2_D322B
+  * Maanantaina iltapäivästä 14:00-17:30 P2_D322B
 
-Keskiviikko & Torstai yleiseen dokumentointiin ja asiakaspalavereihin
+Keskiviikko & Torstai varattu dokumentointiin ja mahdollisiin asiakaspalavereihin
 
-Keskiviikko: 12:15 - 14:00 P2_D331
-Torstai: 12:15 - 14:00 P2_D327
+  * Keskiviikko: 12:15 - 14:00 P2_D331
+  * Torstai: 12:15 - 14:00 P2_D327
