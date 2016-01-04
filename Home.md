@@ -6,7 +6,7 @@
 | [Aikataulu 2016](course-schedule) | | |
 | [Backlog ?](sprint-backlog) | Katso mitä pitää saada seuraavaksi aikaan... | |
 | [Projektin tarkistuslista](projektin-tarkistuslista) | Pidä huolta, että nämä asiat ovat hoidossa.. | |
-| [Esimerkki projektin wikisivut](https://github.com/JAMK-IT/reference-product-line/wiki) | | |
+| [focus-projektin wikisivut](https://github.com/JAMK-IT/reference-product-line/wiki) | | |
 | [Kurssimateriaalit](https://drive.google.com/folderview?id=0B-hPgXTXfK9EczhuNklDYU50TFk&usp=sharing) | | |
 | [Linkkejä ja lähteitä](about-course-material) | | |
 | [Tehtäväanto 2016](project-2016) | Asiakkaamme tehtäväanto keväälle 2016 |  |
