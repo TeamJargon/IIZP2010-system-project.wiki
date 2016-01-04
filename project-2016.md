@@ -4,7 +4,8 @@
 
   * Lääkeainetunnistus-peli
   * Työnimi "Scarabeus -pillerinpyörittäjä 1.0"
-  * [Mikä ihmeen pillerinpyörittäjä ?](https://fi.wikipedia.org/wiki/Sinuhe_egyptil%C3%A4inen)
+  * [Mikä ihmeen pillerinpyörittäjä ?](https://fi.wikipedia.org/wiki/Pillerinpy%C3%B6ritt%C3%A4j%C3%A4)
+  * [Sinuhe ?](https://fi.wikipedia.org/wiki/Sinuhe_egyptil%C3%A4inen)
 
 ## Lähteitä
 
