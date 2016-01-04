@@ -1,6 +1,9 @@
 ![](https://github.com/JAMK-IT/IIZP2010-system-project/blob/master/images/project-milestones/Slide2.PNG)
 
 
+  * Etapit: [etappi E1](E1), [etappi E2](E2), [etappi E3](E3), [etappi E4](E4)
+
+
 | Viikko n:o / week | päivä/date | Sprintin sisältö | Aiheet/Topics | 
 |:--|--------------|:------------|:------------|:------------|:------------|
 | w2 | 11.1.2016     | [Sprint 0](sprint-backlog)  | Opintojakson esittely erikseen S1 ja S2, Luento: Johdanto projektitoimintaan |
