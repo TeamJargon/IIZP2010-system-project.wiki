@@ -4,7 +4,7 @@
 | Viikko n:o / week | päivä/date | Sprintin sisältö | Aiheet/Topics | 
 |:--|--------------|:------------|:------------|:------------|:------------|
 | w2 | 11.1.2016     | [Sprint 0](sprint-backlog)  | Opintojakson esittely erikseen S1 ja S2, Luento: Johdanto projektitoimintaan |
-| w2 | 13-14.1.2016  | [Sprint 0](about-group-forming) | Ryhmien muodostaminen. Pakollinen paikallaolo :exclamation:  |
+| w2 | 13-14.1.2016  | [Sprint 0](sprint-backlog) | Ryhmien muodostaminen. Pakollinen paikallaolo :exclamation:  |
 | w3 | 18.1.2016     | [Sprint 1](sprint-backlog)  | GitHub-käyntänteet, GitHub wikin käyttö Luento: |
 | w3 | 20-21.1.2016  | [Sprint 1](sprint-backlog)  | Projektin käynnistys, projektin organisointi -luento |
 | w4 | 25.1.12016    | [Sprint 2](sprint-backlog)  | Asiakkaan esittäytyminen, Git-versiohallinan peruskäyttö |
