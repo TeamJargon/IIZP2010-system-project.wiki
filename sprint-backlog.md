@@ -1,7 +1,7 @@
-# Alla oleva lista on sprint kohtainen tehtävälista.
+# Sprint kohtainen tehtävälista.
 
   * Katso ryhmäsi kohdalta, että seuraavat asiat ovat hoidossa [Tarkistuslista](projektin-tarkistuslista)
-
+  * Jos jotain on oudosti tarkista narsulta!
 
 ## Sprint 0 - Tästä kaikki alkaa!
 
