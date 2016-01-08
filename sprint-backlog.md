@@ -38,9 +38,10 @@ Yksilönä:
 
 Ryhmänä:
 
-  * Kopioikaa tarvittavat materiaalit omaan projekti wikiin: https://github.com/JAMK-IT/reference-product-line/wiki
-  * Ottakaa käyttöön CommonKeys palvelu
-  * Pystyttäkää Focus-ketjusta Trello palvelu
+  * Kopioikaa sivurunko & muu materiaalit omaan projekti wikiin täältä https://github.com/JAMK-IT/reference-product-line/wiki
+  * Aloitetaan Focus-Ketjun pystytys
+  * Ottakaa käyttöön CommonKeys palvelu (Sinne kerätään kaikki tarvittavat salasanat/tunnukset)
+  * Pystyttäkää Focus-ketjusta Trello palvelu [Mikä se on](https://www.youtube.com/watch?v=xWiunIolf4s)
   * Tutustukaa Trelloon ja luokaa "post-it"-laput ensimmäisistä tehtävistä!
   * Tätä tehtävä listaa tullaan seuraamaan projektin aikana.
 
