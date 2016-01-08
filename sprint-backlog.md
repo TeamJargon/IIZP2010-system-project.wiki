@@ -1,7 +1,7 @@
 # Sprint kohtainen tehtävälista.
 
-  * Katso ryhmäsi kohdalta, että seuraavat asiat ovat hoidossa [Tarkistuslista](projektin-tarkistuslista)
-  * Jos jotain on oudosti tarkista narsulta!
+  * [Tarkistuslista jokaiselle ryhmälle](projektin-tarkistuslista) Tarkistakaa ryhmän sisällä, että seuraavat asiat ovat hoidossa 
+  * Jos jotain on oudosti tarkista Narsulta!
 
 ## Sprint 0 - Tästä kaikki alkaa!
 
