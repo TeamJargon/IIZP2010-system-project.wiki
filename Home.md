@@ -15,4 +15,5 @@
 | [Tilavaraukset 2016](about-project-room-reservations) |   | |
 | [Kurssin pelisäännöt](about-course-practicalities) | | |
 | [Työpohjia](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing) | Täältä löytyvät tarvittavat wiki-sivu pohjat  | |
+| [Ohjaajien yhteystiedot](contacts-and-info)
 
