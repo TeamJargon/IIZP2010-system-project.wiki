@@ -8,9 +8,10 @@
 Yleistä:
 
 
-  * Opintojakson esittely erikseen S1 ja S2, Luento: Johdanto projektitoimintaan
-  * Tee [Tiimirooli testi](https://www.123test.com/team-roles-test/) ja hakeudu ryhmään jossa rooliasi ei ole!
-  * Ryhmien muodostaminen. Pakollinen paikallaolo
+  * Opintojakson esittely yhdessä S1 ja S2 ryhmille. Luento: Johdanto projektitoimintaan
+  * Jokainen kurssille osallistuja suorittaa [tiimirooli-testin](https://www.123test.com/team-roles-test/) 
+  * Testin tuloksen pohjalta muodostetaan ryhmät! 
+  * Ryhmien muodostaminen tapahtuu keskiviikon ja torstain aikana. Pakollinen paikallaolo
 
 Ryhmänä: 
   
