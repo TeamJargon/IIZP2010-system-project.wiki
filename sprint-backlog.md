@@ -9,6 +9,7 @@ Yleistä:
 
 
   * Opintojakson esittely erikseen S1 ja S2, Luento: Johdanto projektitoimintaan
+  * Tee [Tiimirooli testi](https://www.123test.com/team-roles-test/) ja hakeudu ryhmään jossa rooliasi ei ole!
   * Ryhmien muodostaminen. Pakollinen paikallaolo
 
 Ryhmänä: 
@@ -16,11 +17,12 @@ Ryhmänä:
   * Antakaa ryhmälle nimi
   * Sopikaa ryhmässä kuka avaa ja huolehtii projektiryhmä repositoriosta.
   * Antakaa linkki omaan projektiinne ohjaajille
-  * Kopioikaa tarvittavat materiaalit omaan projekti wikiin: https://github.com/JAMK-IT/reference-product-line/wiki
+  * Opetelkaa editoimaan github wikiä (google laulamaan)
+
 
 Yksilönä: 
  
-  * Tee [Tiimirooli testi](https://www.123test.com/team-roles-test/) ja hakeudu ryhmään jossa rooliasi ei ole!
+  
   * Tee github tunnus ja kerro se ryhmän jäsenille
   * Opettele ensin käyttämään github wikiä!
   * Tee oma repositorio käyttäen omaa tunnustasi!
@@ -44,11 +46,9 @@ Ryhmänä:
   * Pystyttäkää Focus-ketjusta Trello palvelu [Mikä se on](https://www.youtube.com/watch?v=xWiunIolf4s)
   * Tutustukaa Trelloon ja luokaa "post-it"-laput ensimmäisistä tehtävistä!
   * Tätä tehtävä listaa tullaan seuraamaan projektin aikana.
-
-
+  * Tutustutaan [projektin tarkistuslistaan!]() Jokaiselta ryhmältä täytyy löytyä seuraavat dokumentit wiki muodossa: Projektisuunnitelma, vaatimusmäärittelydokumentti, viestintäsuunnitelma, riskienhallintasuunnitelma, projektisopimus ja työaikakirjaukset
 
 ## Sprint 2
-
 
   * Asiakkaan esittäytyminen
   * Maanantain luento:  projektin käynnistys ja projektin organisointi
