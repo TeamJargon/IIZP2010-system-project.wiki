@@ -13,13 +13,11 @@ Yleistä:
   * Testin tuloksen pohjalta muodostetaan ryhmät! 
   * Ryhmien muodostaminen tapahtuu keskiviikon ja torstain aikana. Pakollinen paikallaolo
 
-Ryhmänä: 
+Ryhmänä keskiviikko/torstai: 
   
   * Antakaa ryhmälle nimi
   * Sopikaa ryhmässä kuka avaa ja huolehtii projektiryhmä repositoriosta.
-  * Antakaa linkki omaan projektiinne ohjaajille
   * Opetelkaa editoimaan github wikiä (google laulamaan)
-
 
 Yksilönä: 
  
@@ -37,7 +35,9 @@ Yksilönä:
   * Projektitilojen käyttöönotto
   * Maanantain luennot: Johdanto projektitoimintaan + 
   * GitHub-käyntänteet, GitHub wikin käyttö
+  * Antakaa linkki omaan projektiinne ohjaajille (Paavo & Narsu )
   * Projektityöskentelyä
+
 
 Ryhmänä:
 
@@ -126,5 +126,4 @@ Ryhmänä:
 ## Sprint 15
 
   * Loppu!
-
 
