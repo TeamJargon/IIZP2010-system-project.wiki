@@ -1,5 +1,7 @@
 ## Tervetuloa IIZP2010-kurssin wikiin!
 
+![](https://openclipart.org/image/300px/svg_to_png/223019/Two-Dragons-Engaged-In-Battle.png&disposition=attachment)
+
 | Aihe | Kommentti | Muuta  |
 |:--------|:----------:|-----:|
 | [IIZP2010 Intro](https://docs.google.com/presentation/d/14cE75xAkBMGj6jKrYi7405gZzCBb7K9G0_7bEns-lmM/edit?usp=sharing) | | |
