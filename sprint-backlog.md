@@ -3,7 +3,7 @@
   * Katso ryhmäsi kohdalta, että seuraavat asiat ovat hoidossa [Tarkistuslista](projektin-tarkistuslista)
 
 
-## Sprint 0
+## Sprint 0 - Tästä kaikki alkaa!
 
 Yleistä:
 
