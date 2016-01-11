@@ -13,7 +13,7 @@
 | w4 | 25.1.12016    | [Sprint 2](sprint-backlog)  | Asiakkaan esittäytyminen, Git-versiohallinan peruskäyttö |
 | w4 | 27-28.1.2016  | [Sprint 2](sprint-backlog)  | Projektityöskentelyä |
 | w5 | 1.2.2016      | [Sprint 3](sprint-backlog)  | Projektityöskentelyä |
-| w5 | 3-4.2.2016    | [Sprint 3](sprint-backlog)  | Projektityöskentelyä |
+| w5 | 3-4.2.2016    | [Sprint 3](sprint-backlog)  | Asiakashaastattelu, projektityöskentelyä |
 | w6 | 8.2.2016      | [Sprint 4](sprint-backlog)  | Projektityöskentelyä |
 | w6 | 10-11.2.2016  | [Sprint 4](sprint-backlog)  | Projektityöskentelyä  |
 | w7 | 15.2.2016     | [Sprint 5](sprint-backlog)  | Projektityöskentelyä |
