@@ -6,7 +6,7 @@
 |:--------|:----------:|-----:|
 | [IIZP2010 Intro](https://docs.google.com/presentation/d/14cE75xAkBMGj6jKrYi7405gZzCBb7K9G0_7bEns-lmM/edit?usp=sharing) | Kurssin yleinen sisältö | |
 | [Aikataulu 2016](course-schedule) | Kurssin aikataulu ja suunnitelma | |
-| [Backlog ?](sprint-backlog) | Katso mitä pitää saada seuraavaksi aikaan... | |
+| [Sprint backlog 2016](sprint-backlog) | Katso mitä pitää saada seuraavaksi aikaan... | |
 | [Projektin tarkistuslista](projektin-tarkistuslista) | Pidä huolta, että nämä asiat ovat hoidossa.. | |
 | [focus-projektin wikisivut](https://github.com/JAMK-IT/reference-product-line/wiki) | | |
 | [Kurssimateriaalit](https://drive.google.com/folderview?id=0B-hPgXTXfK9EczhuNklDYU50TFk&usp=sharing) | | |
