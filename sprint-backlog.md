@@ -74,13 +74,14 @@ Ryhmänä:
 ## Sprint 3
 
   * Asiakkaan haastattelu :exclamation: 
-  * Maanantain luento: Työmäärien arviointi ja viestintä
+  * Maanantain luento: Vaatimusmäärittely & 
   * Projekti,riskienhallinta ja viestintäsuunnitelman laatiminen alkaa
   * Vaatimusmäärittelyn laatiminen jatkuu
   * Projektityöskentelyä 
 
 ## Sprint 4
 
+  * Työmäärien arviointi ja viestintä
   * Asiakkaan haastattelut jatkuvat tarpeen mukaan..
   * Vaatimusmäärittelyn, projektisuunnitelman ja projektisopimuksen esikatselmointi
   * Projektityöskentelyä
@@ -136,4 +137,3 @@ Ryhmänä:
 ## Sprint 15
 
   * Loppu!
-
