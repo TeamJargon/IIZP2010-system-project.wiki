@@ -4,7 +4,7 @@
 
   * Etapit: [etappi E1](E1), [etappi E2](E2), [etappi E3](E3), [etappi E4](E4)
   * Sprint S0 - aloitusviikko
-  * Sprint S1-S15 projektin totetus jakso
+  * Sprint S1-S15 projektin totetusaika
 
 
 
