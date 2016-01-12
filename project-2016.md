@@ -19,7 +19,12 @@
 
   * Pelin mekaniikka on vapaasti ryhmän päätettävissä. Tärkeää on käyttää virallisia lähteitä tiedon hakuun.
 
+Tekniikkaa ja taustaa..
 
+
+  * Drugbank database export file: http://www.drugbank.ca/downloads
+  * tsv exporter https://gist.github.com/sgsfak/ed87e19a71f09c7517d2
+  * http://xmlgrid.net/
 
 Aikataulu:
 
