@@ -43,7 +43,7 @@ Yksilönä:
 ## Sprint 1
 
   * Projektitilojen käyttöönotto
-  * Maanantain luennot: Johdanto projektitoimintaan + 
+  * Maanantain luennot: Johdanto projektitoimintaan + viestintä/dokumentointi
   * GitHub-käyntänteet, GitHub wikin käyttö
   * Antakaa linkki omaan projektiinne ohjaajille (Paavo & Narsu )
   * Projektityöskentelyä
