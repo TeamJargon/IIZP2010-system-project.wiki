@@ -52,12 +52,12 @@ Yksilönä:
 Ryhmänä:
 
   * Kopioikaa sivurunko & muu materiaalit omaan projekti wikiin täältä https://github.com/JAMK-IT/reference-product-line/wiki
-  * Aloitetaan Focus-Ketjun pystytys
+  * Aloitetaan [Focus-työkaluketjun pystytys](https://github.com/JAMK-IT/reference-product-line)
   * Ottakaa käyttöön CommonKeys palvelu (Sinne kerätään kaikki tarvittavat salasanat/tunnukset)
   * Pystyttäkää Focus-ketjusta Trello palvelu [Mikä se on](https://www.youtube.com/watch?v=xWiunIolf4s)
   * Tutustukaa Trelloon ja luokaa "post-it"-laput ensimmäisistä tehtävistä!
-  * Tätä tehtävä listaa tullaan seuraamaan projektin aikana.
-  * Tutustutaan [projektin tarkistuslistaan!]() Jokaiselta ryhmältä täytyy löytyä seuraavat dokumentit wiki muodossa: Projektisuunnitelma, vaatimusmäärittelydokumentti, viestintäsuunnitelma, riskienhallintasuunnitelma, projektisopimus ja työaikakirjaukset
+  * Trello taulua tullaan seuraamaan projektin aikana.
+  * Tutustutaan [projektin tarkistuslistaan!](projektin-tarkistuslista) Jokaiselta ryhmältä täytyy löytyä seuraavat dokumentit wiki muodossa: Projektisuunnitelma, vaatimusmäärittelydokumentti, viestintäsuunnitelma, riskienhallintasuunnitelma, projektisopimus ja työaikakirjaukset
 
 ## Sprint 2
 
