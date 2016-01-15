@@ -18,7 +18,7 @@
 Yleistä:
 
 
-  * Opintojakson esittely yhdessä S1 ja S2 ryhmille. Luento: Johdanto projektitoimintaan
+  * Opintojakson esittely yhdessä S1 ja S2 ryhmille
   * Jokainen kurssille osallistuja suorittaa [tiimirooli-testin](https://www.123test.com/team-roles-test/) 
   * Testin tuloksen pohjalta muodostetaan ryhmät! 
   * Ryhmien muodostaminen tapahtuu keskiviikon ja torstain aikana. Pakollinen paikallaolo
@@ -43,7 +43,7 @@ Yksilönä:
 ## Sprint 1
 
   * Projektitilojen käyttöönotto
-  * Maanantain luennot: Johdanto projektitoimintaan + viestintä/dokumentointi
+  * Maanantain luennot: [Johdanto projektitoimintaan + viestintä/dokumentointi](https://drive.google.com/drive/folders/0B-hPgXTXfK9ERS1nMi1aVnZjZlU)
   * GitHub-käyntänteet, GitHub wikin käyttö
   * Antakaa linkki omaan projektiinne ohjaajille (Paavo & Narsu )
   * Projektityöskentelyä
