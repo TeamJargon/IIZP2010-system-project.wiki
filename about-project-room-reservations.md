@@ -5,13 +5,9 @@
  
 Maanantai varattu projektityöskentelyyn 
 
-  * Maanantaisin aamusta 8:00-11:30 P2_D322B Ryhmät A,B,C
-  * Maanantaisin aamusta 8:00-11:30 D405 Ryhmä D
+  * Maanantaisin aamusta 8:00-11:30 P2_D322B + D405 Ryhmät F,G,H,I,J
+  * Maanantaina iltapäivästä 14:00-17:30 P2_D322B + D405 Ryhmät A,B,C,D,E
  
-  * Maanantaina iltapäivästä 14:00-17:30 P2_D322B Ryhmät E,F,G
-  * Maanantaina iltapäivästä 14:00-17:30 D405 Ryhmät H
- 
-
 Keskiviikko & Torstai varattu dokumentointiin ja mahdollisiin asiakaspalavereihin
 
   * Keskiviikko: 12:15 - 14:00 P2_D331
