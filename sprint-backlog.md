@@ -66,14 +66,16 @@ Ryhmänä:
   * Git-versiohallinan peruskäytön opiskelu jatkuu..
   * Ryhmä valitsee projektipäällikön!
   * Dokumentointi käytänteisiin perehtyminen (Projektin Dokumentointi materiaali)  
-   * Projekti,riskienhallinta ja viestintäsuunnitelman laatiminen alkaa
-   * Vaatimusmäärittelyn laatiminen alkaa   
-  
+  * Projekti,riskienhallinta ja viestintäsuunnitelman laatiminen alkaa
+  * Vaatimusmäärittelyn laatiminen alkaa   
+  * Asiakashaastattelu keskiviikkona ja torstaina (jos onnistuu) 
+
+
+ 
 * Projektityöskentelyä
 
 ## Sprint 3
 
-  * Asiakkaan haastattelu :exclamation: 
   * Maanantain luento: Vaatimusmäärittely & 
   * Projekti,riskienhallinta ja viestintäsuunnitelman laatiminen alkaa
   * Vaatimusmäärittelyn laatiminen jatkuu
