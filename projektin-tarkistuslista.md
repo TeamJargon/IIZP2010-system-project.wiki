@@ -1,9 +1,4 @@
-# Tarkistakaa, että nämä alla mainitut kohdat toteutuvat omassa projektissa! 
 
-
-## Yleistä
-
-Kaikkien projektien on noudatettava seuraavaa [wiki-sivurunkoa](https://github.com/JAMK-IT/reference-product-line/wiki)
 
 
 
