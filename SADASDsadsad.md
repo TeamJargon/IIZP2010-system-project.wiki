@@ -1,1 +1,0 @@
-Täs hieno wiki
