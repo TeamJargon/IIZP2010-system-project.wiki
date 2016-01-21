@@ -1,6 +1,6 @@
 ## Tervetuloa IIZP2010-kurssin wikiin!
 
-![](https://openclipart.org/image/300px/svg_to_png/223019/Two-Dragons-Engaged-In-Battle.png&disposition=attachment)
+![](http://ceblog.s3.amazonaws.com/wp-content/uploads/2015/05/jargon.jpg&disposition=attachment)
 
 | Aihe | Kommentti | Muuta  |
 |:--------|:----------:|-----:|
