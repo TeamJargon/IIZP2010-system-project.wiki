@@ -1,6 +1,6 @@
 ## Tervetuloa IIZP2010-kurssin wikiin!
 
-![](http://ceblog.s3.amazonaws.com/wp-content/uploads/2015/05/jargon.jpg&disposition=attachment)
+![](http://ceblog.s3.amazonaws.com/wp-content/uploads/2015/05/jargon.jpg)
 
 | Aihe | Kommentti | Muuta  |
 |:--------|:----------:|-----:|
