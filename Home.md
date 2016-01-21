@@ -2,10 +2,10 @@
 
 ![](http://ceblog.s3.amazonaws.com/wp-content/uploads/2015/05/jargon.jpg)
 
-| Mitä | Kuka vastaa | Muuta | Huomiota | 
+| What| Who's responsible | Misc | Notes | 
 |:----:|:----:|:-----:|:-----:|:-----:|
-| [Aikataulut](projektin-aikataulu) | HessuHopo | | | |
-| [Projektin tilannekatsaus](projektin-status) | MikkiHiiri | Valmiina  | | |
+| [Timetable](project-timetable) | HessuHopo | | | |
+| [Project review](project-review) | MikkiHiiri | Valmiina  | | |
 | [Tyoajan seuranta](tyoajan-seuranta) | Rambo2 | | | |
 | [Projektiryhmän esittely](projektiryhman-esittely) | GaruWeikko | | | |
 | [Aikataulu & resurssointi](projektin aikataulu ja resurssointi) | HessuHopo | | | |
