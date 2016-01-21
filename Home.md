@@ -6,7 +6,7 @@
 |:----:|:----:|:-----:|:-----:|:-----:|
 | [Timetable](project-timetable) | HessuHopo | | | |
 | [Project status](project-status) | MikkiHiiri | Valmiina  | | |
-| [Tyoajan seuranta](tyoajan-seuranta) | Rambo2 | | | |
+| [Working hours](working-hours) | Rambo2 | | | |
 | [Projektiryhmän esittely](projektiryhman-esittely) | GaruWeikko | | | |
 | [Aikataulu & resurssointi](projektin aikataulu ja resurssointi) | HessuHopo | | | |
 | [Projektisuunnitelma](projektisuunnitelma) | GaruWeikko, MikkiHiiri | | | |
