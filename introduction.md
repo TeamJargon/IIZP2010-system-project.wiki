@@ -1,4 +1,4 @@
-* Janne Möttölä
+*Janne Möttölä
 *Aleksi Tommila
 *Aleksi Vuorela
 *Joonas Lähteinen
