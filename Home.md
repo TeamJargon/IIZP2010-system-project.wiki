@@ -1,4 +1,4 @@
-## Tervetuloa IIZP2010-kurssin wikiin!
+## Tervetuloa IIZP2010-kurssin wikiin!öööö
 
 ![](https://openclipart.org/image/300px/svg_to_png/223019/Two-Dragons-Engaged-In-Battle.png&disposition=attachment)
 
