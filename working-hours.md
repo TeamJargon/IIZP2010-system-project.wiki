@@ -1,0 +1,49 @@
+## Janne Möttölä
+
+| Name | Date | Time | Tasks |
+|:----:|:----:|:----:|:----:|
+| Janne Möttölä | 11.1.2016 | 3 h | course started |
+| Janne Möttölä | 14.1.2016 | 3 h | team organized |
+| Janne Möttölä | 18.1.2016 | 3 h | project started |
+| Janne Möttölä | 21.1.2016 | 3 h | setting up Wiki & Focus |
+| Total hours | =  | 12/90 h | Estimated total hours 90 h |
+
+## Aleksi Tommila
+
+| Name | Date | Time | Tasks |
+|:----:|:----:|:----:|:----:|
+| Aleksi Tommila | 11.1.2016 | 3 h | course started |
+| Aleksi Tommila | 14.1.2016 | 3 h | team organized |
+| Aleksi Tommila | 18.1.2016 | 3 h | project started |
+| Aleksi Tommila | 21.1.2016 | 3 h | setting up Wiki & Focus |
+| Total hours | =  | 12/90 h | Estimated total hours 90 h |
+
+## Aleksi Vuorela
+
+| Name | Date | Time | Tasks |
+|:----:|:----:|:----:|:----:|
+| Aleksi Vuorela | 11.1.2016 | 3 h | course started |
+| Aleksi Vuorela | 14.1.2016 | 3 h | team organized |
+| Aleksi Vuorela | 18.1.2016 | 3 h | project started |
+| Aleksi Vuorela | 21.1.2016 | 3 h | setting up Wiki & Focus |
+| Total hours | =  | 12/90 h | Estimated total hours 90 h |
+
+## Joonas Lähteinen
+
+| Name | Date | Time | Tasks |
+|:----:|:----:|:----:|:----:|
+| Joonas Lähteinen | 11.1.2016 | 3 h | course started |
+| Joonas Lähteinen | 14.1.2016 | 3 h | team organized |
+| Joonas Lähteinen | 18.1.2016 | 3 h | project started |
+| Joonas Lähteinen | 21.1.2016 | 3 h | setting up Wiki & Focus |
+| Total hours | =  | 12/90 h | Estimated total hours 90 h |
+
+## Sami Autio
+
+| Name | Date | Time | Tasks |
+|:----:|:----:|:----:|:----:|
+| Sami Autio | 11.1.2016 | 3 h | course started |
+| Sami Autio | 14.1.2016 | 3 h | team organized |
+| Sami Autio | 18.1.2016 | 3 h | project started |
+| Sami Autio | 21.1.2016 | 3 h | setting up Wiki & Focus |
+| Total hours | =  | 12/90 h | Estimated total hours 90 h |
