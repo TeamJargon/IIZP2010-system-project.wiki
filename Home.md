@@ -8,8 +8,8 @@
 | [Project status](project-status) | MikkiHiiri | Valmiina  | | |
 | [Working hours](working-hours) | Rambo2 | | | |
 | [Team introduction](introduction) | GaruWeikko | | | |
-| [Aikataulu & resurssointi](projektin aikataulu ja resurssointi) | HessuHopo | | | |
-| [Projektisuunnitelma](projektisuunnitelma) | GaruWeikko, MikkiHiiri | | | |
+| [Timetable & resources](project-timetable-and-resources) | HessuHopo | | | |
+| [Project plan](project-plan) | GaruWeikko, MikkiHiiri | | | |
 | [Viestintäsuunnitelma](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/viestintasuunnitelma.md) | | | | |
 | [Projektin riskit](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/riskihallintasuunnitelman-pohja.md) | | | | |
 | [Projektisopimus](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/projektisopimuksen-pohja.md) | | | | |
