@@ -5,7 +5,7 @@
 | What| Who's responsible | Misc | Notes | 
 |:----:|:----:|:-----:|:-----:|:-----:|
 | [Timetable](project-timetable) | HessuHopo | | | |
-| [Project review](project-review) | MikkiHiiri | Valmiina  | | |
+| [Project status](project-status) | MikkiHiiri | Valmiina  | | |
 | [Tyoajan seuranta](tyoajan-seuranta) | Rambo2 | | | |
 | [Projektiryhmän esittely](projektiryhman-esittely) | GaruWeikko | | | |
 | [Aikataulu & resurssointi](projektin aikataulu ja resurssointi) | HessuHopo | | | |
