@@ -1,5 +1,5 @@
-Janne Möttölä
-Aleksi Tommila
-Aleksi Vuorela
-Joonas Lähteinen
-Sami Autio
+* Janne Möttölä
+*Aleksi Tommila
+*Aleksi Vuorela
+*Joonas Lähteinen
+*Sami Autio
