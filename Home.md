@@ -14,7 +14,7 @@
 | [Team introduction](introduction) | Aleksi V| | | |
 | [Timetable & resources](project-timetable-and-resources) | Aleksi T | | | |
 | [Project plan](project-plan) | Janne M | | | |
-| [Communication plan](communication-plan) | ? | | | |
+| [Communication plan](communication-plan) | Joonas L | | | |
 | [Risk management plan](risk-management-plan) | ? | | | |
 | [Project contract](project-contract) | ? | | | |
 | [Requirements specification](requirements-specification) | ? | | | |
