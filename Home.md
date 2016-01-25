@@ -14,7 +14,7 @@
 | [Team introduction](introduction) | GaruWeikko | | | |
 | [Timetable & resources](project-timetable-and-resources) | HessuHopo | | | |
 | [Project plan](project-plan) | GaruWeikko, MikkiHiiri | | | |
-| [Communication plan](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/viestintasuunnitelma.md) | | | | |
+| [Communication plan](communication-plan) | | | | |
 | [Project risks](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/riskihallintasuunnitelman-pohja.md) | | | | |
 | [Project contract](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/projektisopimuksen-pohja.md) | | | | |
 | [Requirements specification](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/vaatimusmaarittelu-pohja.md) | | | | |
