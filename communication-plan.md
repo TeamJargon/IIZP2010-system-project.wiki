@@ -5,9 +5,10 @@ Alkuperäinen löytyy täältä! http://homes.jamk.fi/~huojo/opetus/IIZP2010/
 Tämä on wiki muotoinen viestintäsuunnitelman esimerkki..
 
 
-#	Johdanto
+#	Preface
 
-Tämä viestintäsuunnitelman tarkoituksena on määritellä X projektin yhteydessä käytetyt viestintämenetelmät ja  kanavat. Selkeällä ja yhdenmukaisella viestinnällä varmistetaan informaation kulku ja vaikutetaan projektin laatutavoitteiden toteutumiseen.
+Communication plan is meant to define used communication tools and channels what have used on project X. Clear and congruent communication is way to control information flow and have influence on realize this project quality objecttives.
+
 #	Projektin osapuolet
 
 ## Projektin osapuolet voidaan jakaa viestinnän näkökulmasta neljään eri ryhmään:
