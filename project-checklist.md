@@ -1,7 +1,4 @@
 
-# Project checklist
-
-
 ## General
 
 Project follows [the wiki layout](https://github.com/JAMK-IT/reference-product-line/wiki) :thumbsup:
