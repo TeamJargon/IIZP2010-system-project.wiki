@@ -20,25 +20,23 @@ In the picture above.
 | Team introduction | :-1: | Write it | Aleksi V |
 | Working hours accounting | :+1: | - | Aleksi V |
 
-## Projektisuunnitelma
+## Project plan
 
-Dokumenttipohja löytyy täältä: https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing
-
-| Tarkistus kohde | OK/NOK | Mitkä korjataan | Kuka korjaa ? |
+| Item | OK/NOK | What to fix? | Who fixes? |
 |:----:|:----:|:----:|:----:| 
-| Aikataulu ? | :-1: | - | - |
-| Etapit kirjattuna + GANTT ? | :-1: | - | - |
-| Resurssointi / tehtävien jako  ? | :-1: | - | - |
-| Työmääräarvio ? | :-1: | - | - |
-| Linkit muuhun dokumentaation/materiaaliin ? | :-1: | - | - |
-| Karkea toimitusaikataulu "roadmap" ? Linkitä vaatimusmäärittelyyn ? | :-1: | - | - |
-| Projektisuunnitelma löytyy ? | :-1: | - | - |
-| Alkuvaiheen priorisointi  ?| :-1: | - | - |
-| Yhteistiedot asiakkaasta ? | :-1: | - | - |
-| Tilaajan tarkka kuvaus ? | :-1: | - | - |
-| Onko ryhmällä esittää karkea kustannusarvio? | :-1: | - | - |
-| Riskienhallintasuunnitelma osio löytyy osana projektisuunnitelmaa | :-1: | - | - |
-| Viestintäsuunnitelma osio löytyy projektisuunnitelmasta | :-1: | - | - |
+| Timetable | :-1: | - | - |
+| Legs written down + GANTT | :-1: | - | - |
+| Resources/distribution of tasks | :-1: | - | - |
+| Workload estimate | :-1: | - | - |
+| Links to other documentation/material | :-1: | - | - |
+| Rough delivery schedule aka "roadmap" + Link it to the requirements specification | :-1: | - | - |
+| Project plan done | :-1: | - | - |
+| Initial prioritization | :-1: | - | - |
+| Contact information of the client | :-1: | - | - |
+| A detailed description of the client | :-1: | - | - |
+| Rough budget | :-1: | - | - |
+| Risk management plan included in the project plan? | :-1: | - | - |
+| Communication plan included in the project plan? | :-1: | - | - |
 
 ## Vaatimusmäärittely
 
