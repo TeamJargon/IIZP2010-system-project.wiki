@@ -20,7 +20,7 @@
 | [Requirements specification](requirements-specification) | ? | | | |
 | [Technical documentation](technical-documentation) | ? | | | |
 | [Instructions & documentation](installation-guide) | ? | | | |
-| [Project checklist](project-checklist) | ? | | | |
+| [Project checklist](project-checklist) | Aleksi V | | | |
 
 
 
