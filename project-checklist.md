@@ -1,10 +1,10 @@
 
-# Tarkistakaa, että nämä alla mainitut kohdat toteutuvat omassa projektissa! 
+# Project checklist
 
 
-## Yleistä
+## General
 
-Kaikkien projektien on noudatettava seuraavaa [wiki-sivurunkoa](https://github.com/JAMK-IT/reference-product-line/wiki)
+Project follows [wiki layout](https://github.com/JAMK-IT/reference-product-line/wiki)
 
 
 ## Tarvittavat dokumentit ?
