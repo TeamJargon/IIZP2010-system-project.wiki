@@ -9,9 +9,9 @@ Project page follows [the wiki layout](https://github.com/JAMK-IT/reference-prod
 ![](https://github.com/JAMK-IT/IIZP2010-system-project/blob/master/images/project-milestones/Slide3.PNG)
 
 
-Documents are in progress. Deadlines are shown in the picture above. :heavy_exclamation_mark:
+Documents are in progress. :heavy_exclamation_mark:
 
-## Milloin dokumenttien on oltava valmiina ?
+## Documents deadlines
 
 ![](https://github.com/JAMK-IT/IIZP2010-system-project/blob/master/images/project-milestones/Slide4.PNG)
 
