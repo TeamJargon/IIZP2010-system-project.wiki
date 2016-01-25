@@ -16,11 +16,11 @@
 | [Project plan](project-plan) | GaruWeikko, MikkiHiiri | | | |
 | [Communication plan](communication-plan) | | | | |
 | [Risk management plan](risk-management-plan) | | | | |
-| [Project contract](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/projektisopimuksen-pohja.md) | | | | |
-| [Requirements specification](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/vaatimusmaarittelu-pohja.md) | | | | |
-| [Technical documentation](suunnittelu-ja-toteutus) | | | | |
+| [Project contract](project-contract) | | | | |
+| [Requirements specification](requirements-specification) | | | | |
+| [Technical documentation](technical-documentation) | | | | |
 | [Instructions & documentation](installation-guide) | | | | |
-| [Project checklist](https://github.com/JAMK-IT/IIZP2010-system-project/wiki/projektin-tarkistuslista) | | | | |
+| [Project checklist](project-checklist) | | | | |
 
 
 
