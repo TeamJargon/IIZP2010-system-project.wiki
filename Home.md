@@ -1,5 +1,6 @@
 ## Welcome to Wiki!
 
+**Important links**
 * [Trello](trello.com/b/rC3XdDYg/jarjestelmaprojekti)
 * [Slack](team-jargon.slack.com/)
 
