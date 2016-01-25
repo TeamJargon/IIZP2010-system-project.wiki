@@ -11,7 +11,7 @@
 | RISXX | | | | |
 | RISXX | | | | |
 
-| Vakavuusluokka | kuvaus | Muuta |
+| Stability class | Description | Other |
 |:----:|:----:|:----:|
 | V1 | Vakava ongelma | | 
 | V2 | | | 
