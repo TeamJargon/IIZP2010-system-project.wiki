@@ -15,7 +15,7 @@
 | [Timetable & resources](project-timetable-and-resources) | Aleksi T | | | |
 | [Project plan](project-plan) | Janne M | | | |
 | [Communication plan](communication-plan) | Joonas L | | | |
-| [Risk management plan](risk-management-plan) | ? | | | |
+| [Risk management plan](risk-management-plan) | Sami A | | | |
 | [Project contract](project-contract) | ? | | | |
 | [Requirements specification](requirements-specification) | ? | | | |
 | [Technical documentation](technical-documentation) | Sami A | | | |
