@@ -4,7 +4,7 @@
 |:----:|:----:|:----:|:----:|
 | Janne Möttölä | 14.1.2016 | 2 h | team organized |
 | Janne Möttölä | 18.1.2016 | 2 h | project started |
-| Janne Möttölä | 21.1.2016 | 2 h | setting up Wiki & Focus |
+| Janne Möttölä | 21.1.2016 | 2 h | set up Wiki  & Focus |
 | Janne Möttölä | 25.1.2016 | 3 h | ... |
 | Janne Möttölä | 25.1.2016 | 2 h | ... |
 | Total hours | =  | 11/90 h | Estimated total hours 90 h |
@@ -15,7 +15,7 @@
 |:----:|:----:|:----:|:----:|
 | Aleksi Tommila | 14.1.2016 | 2 h | team organized |
 | Aleksi Tommila | 18.1.2016 | 2 h | project started |
-| Aleksi Tommila | 21.1.2016 | 2 h | setting up Wiki & Focus |
+| Aleksi Tommila | 21.1.2016 | 2 h | set up Wiki & Focus |
 | Janne Möttölä | 25.1.2016 | 3 h | ... |
 | Janne Möttölä | 25.1.2016 | 2 h | ... |
 | Total hours | =  | 11/90 h | Estimated total hours 90 h |
@@ -26,7 +26,7 @@
 |:----:|:----:|:----:|:----:|
 | Aleksi Vuorela | 14.1.2016 | 2 h | team organized |
 | Aleksi Vuorela | 18.1.2016 | 2 h | project started |
-| Aleksi Vuorela | 21.1.2016 | 2 h | setting up Wiki & Focus |
+| Aleksi Vuorela | 21.1.2016 | 2 h | set up Wiki & Focus |
 | Janne Möttölä | 25.1.2016 | 3 h | ... |
 | Janne Möttölä | 25.1.2016 | 2 h | ... |
 | Total hours | =  | 11/90 h | Estimated total hours 90 h |
@@ -37,7 +37,7 @@
 |:----:|:----:|:----:|:----:|
 | Joonas Lähteinen | 14.1.2016 | 2 h | team organized |
 | Joonas Lähteinen | 18.1.2016 | 2 h | project started |
-| Joonas Lähteinen | 21.1.2016 | 2 h | setting up Wiki & Focus |
+| Joonas Lähteinen | 21.1.2016 | 2 h | set up Wiki & Focus |
 | Janne Möttölä | 25.1.2016 | 3 h | ... |
 | Janne Möttölä | 25.1.2016 | 2 h | ... |
 | Total hours | =  | 11/90 h | Estimated total hours 90 h |
@@ -48,7 +48,7 @@
 |:----:|:----:|:----:|:----:|
 | Sami Autio | 14.1.2016 | 2 h | team organized |
 | Sami Autio | 18.1.2016 | 2 h | project started |
-| Sami Autio | 21.1.2016 | 2 h | setting up Wiki & Focus |
+| Sami Autio | 21.1.2016 | 2 h | set up Wiki & Focus |
 | Janne Möttölä | 25.1.2016 | 3 h | ... |
 | Janne Möttölä | 25.1.2016 | 2 h | ... |
 | Total hours | =  | 11/90 h | Estimated total hours 90 h |
