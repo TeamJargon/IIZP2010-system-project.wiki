@@ -38,29 +38,24 @@ In the picture above.
 | Risk management plan included in the project plan? | :-1: | - | - |
 | Communication plan included in the project plan? | :-1: | - | - |
 
-## Vaatimusmäärittely
+## Requirements specification
 
-Dokumenttipohja löytyy täältä: https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing
-
-| Tarkistus kohde | OK/NOK | Mitkä korjataan | Kuka korjaa ? |
+| Item | OK/NOK | What to fix? | Who fixes? |
 |:----:|:----:|:----:|:----:| 
-| Vaatimusmäärittely löytyy ? | :-1: | - | - |
-| Roolitukset , toimijat sidosryhmät kuvattuna |  :-1: | - | - | 
-| Tärkeimmät toiminnot/ominaisuudet ? | :-1: | - | - |
-| Toimitusjärjestys / "Roadmap" ks. projektisuunnitelma | :-1: | - | - |
-| Käyttöliittymän esimerkit / demo ympäristö | :-1: | - | - |
+| Requirements specification done | :-1: | - | - |
+| Roles, actors, stakeholders described |  :-1: | - | - | 
+| Main functions/features | :-1: | - | - |
+| Shipping order / "Roadmap" | :-1: | - | - |
+| UI examples / demo environment | :-1: | - | - |
 
-## Projektisopimus 
+## Project contract
 
-Dokumenttipohja löytyy täältä: https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing
-
-
-| Tarkistus kohde | OK/NOK | Mitkä korjataan | Kuka korjaa ? |
+| Item | OK/NOK | What to fix? | Who fixes? |
 |:----:|:----:|:----:|:----:| 
-| Projektisopimus löytyy ? | :-1: | - | - |
-| Sopimusmuutoksia ehdotettu ? | :-1: | - | - |
-| Muutokset kirjattu ? | :-1: | - | - |
-| Tulostettava versio olemassa ? | :-1: | - | - |
+| Project contract done | :-1: | - | - |
+| Contract changes proposed? | :-1: | - | - |
+| Changes written down? | :-1: | - | - |
+| Printable version exists? | :-1: | - | - |
 
 ## Viestintäsuunnitelma
 
