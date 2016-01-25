@@ -9,7 +9,7 @@ Tämä on wiki muotoinen viestintäsuunnitelman esimerkki..
 
 Communication plan is meant to define used communication tools and channels what have used on project X. Clear and congruent communication is way to control information flow and have influence on realize this project quality objecttives.
 
-#	Projektin osapuolet
+#	Project parties
 
 ## Projektin osapuolet voidaan jakaa viestinnän näkökulmasta neljään eri ryhmään:
   1.	Projektiryhmän jäsenet (nn, yy, zz, ym)
