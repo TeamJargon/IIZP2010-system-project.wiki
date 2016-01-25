@@ -17,7 +17,7 @@
 | S2 | | | 
 | S3 | | | 
 | S4 | | | 
-| S5 | No harm, but is monitored | | 
+| S5 | No harm but is monitored | | 
 
 ## Esimerkkejä todellisesta elämästä
 
