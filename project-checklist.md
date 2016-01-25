@@ -1,7 +1,7 @@
 
 ## General
 
-Project follows [the wiki layout](https://github.com/JAMK-IT/reference-product-line/wiki) :thumbsup:
+Project page follows [the wiki layout](https://github.com/JAMK-IT/reference-product-line/wiki). :thumbsup:
 
 
 ## Tarvittavat dokumentit ?
