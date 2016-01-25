@@ -1,5 +1,7 @@
 ## Welcome to Wiki!
 
+[Trello](https://trello.com/b/rC3XdDYg/jarjestelmaprojekti)
+
 ![](http://ceblog.s3.amazonaws.com/wp-content/uploads/2015/05/jargon.jpg)
 
 | Item | In charge | Misc | Notes | 
