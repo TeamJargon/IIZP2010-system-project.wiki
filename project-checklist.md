@@ -15,8 +15,9 @@ Documents are in progress. :heavy_exclamation_mark:
 
 ![](https://github.com/JAMK-IT/IIZP2010-system-project/blob/master/images/project-milestones/Slide4.PNG)
 
+In the picture above.
 
-# Tarvittavat dokumentit ja niihin liittyvät oleelliset asiat
+# Required documents and essential stuff related to the documents
 
 | Tarkistus kohde | OK/NOK | Mitkä korjataan | Kuka korjaa ? |
 |:----:|:----:|:----:|:----:| 
