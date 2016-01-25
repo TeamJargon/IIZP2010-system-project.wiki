@@ -8,6 +8,6 @@
 ## 25.1.2016
 
   * Done: Wiki layout done, most of the Focus tools have been set up
-  * Now: Continue setting up Focus tools, translate documents
+  * Now: continue setting up Focus tools, translate documents
   * Next: translate documents, get to know the client
   * Problems: none so far...
