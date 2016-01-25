@@ -1,9 +1,4 @@
 
-## General
-
-Project page follows [the wiki layout](https://github.com/JAMK-IT/reference-product-line/wiki). :thumbsup:
-
-
 ## Required documents
 
 ![](https://github.com/JAMK-IT/IIZP2010-system-project/blob/master/images/project-milestones/Slide3.PNG)
@@ -19,11 +14,11 @@ In the picture above.
 
 # Required documents and essential stuff related to the documents
 
-| Tarkistus kohde | OK/NOK | Mitkä korjataan | Kuka korjaa ? |
+| Item | OK/NOK | What to fix? | Who fixes? |
 |:----:|:----:|:----:|:----:| 
-| Projektin wiki etusivu [Focus-esimerkin](https://github.com/JAMK-IT/reference-product-line/wiki) mukainen | :-1: | - | - |
-| Ryhmä esittely | :-1: | - | - |
-| Tuntikirjaukset käytössä | :-1: | - | - |
+| Project Wiki page follows [the example layout](https://github.com/JAMK-IT/reference-product-line/wiki) | :+1: | - | - |
+| Team introduction | :-1: | Write it | Aleksi V |
+| Working hours accounting | :+1: | - | Aleksi V |
 
 ## Projektisuunnitelma
 
