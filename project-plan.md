@@ -1,42 +1,40 @@
 
-Projektisuunnitelman sisältö
+Contents of the project plan
 
-1. Toimeksianto
+1. Assignment
 
-tausta ja lähtökohdat, tavoitteet ja tehtävät, rajaus ja liittymät, tulos
+background and baselines, aims and tasks, definition and connections, result
 
-2. Projektiorganisaatio
+2. Project organization
 
-organisaation esittely, vastuut ja päätöksentekoprosessi
+Introduction of the organization, responsibilities and decisionmaking
 
-3. Projektin vaiheet ja taloudelliset tavoitteet
+3. Phases of the project and financial aims
 
-tehtäväkokonaisuudet, osittelu ja vaiheistus, välitulokset, aikataulut ja resurssissuunnitelmat, budjetti
+Each task in its entirety, segmenting and phasing, stretch results, timetables and resourceplanning, budget
 
-4. Laadun varmistus
+4. Quality control
 
-menetelmät, standardit, hyväksymismenettely, muutosten hallinta, dokumentointi, katselmoinnit, riskien hallinta, muut täydentävät suunnitelmat
+procedures, standards, methods of approval, modification control, documentation, reviews, risk control, other supplementing plans
 
-5. Tiedonvälitys ja projektin etenemisen seuranta
+5. Information mediation and reviewing the project progress
 
-projektin aloitus, työtilat ja viestintävälineet, palaverikäytäntö ja yhteydenpito, raportointi ja tiedotus, projektikansio
+project start, workspace and means of communication, meeting procedures and communication, reporting and announcement, project folder
 
-6. Projektin päättyminen
+6. Ending the project
 
-luovutus, käyttöönotto, ylläpito, projektin aineiston taltiointi, arkistointi, loppuraportti, projektin virallinen päättäminen
+Product delivery, upkeep, documentation, archiving, end report, official ending of the project
 
-## 1 Projektin ja lopputuotteen kuvaus
+## 1 Description of the project and end product
 
-”Tässä dokumentissa kuvataan X-projektin taustaa, tavoitteita, tehtäviä, vaihejakoa, resursseja ja organisaatiota. Vaihejaon yhteydessä on kuvattu jokainen vaihe erikseen lyhyesti.”
+"This document describes the aims, background, tasks, phases, resources and organization of the project. Each phase is described at segmentation."
 
-## 1.1 Tausta ja lähtökohdat
+## 1.1 Background and baselines
 
+The baseline of the project was to develop a product for X for students to improve their medicine recognition skills. The project is being done at the course, System Project IIZP2010, held by JAMK university of applied sciences information technology institute. The objective is often a greater concept than the actual assignment defined for the project.
 <Missä ja mitä on lähdetty kehittämään?>
-”Projektin lähtökohtana on Yritys Oy:n tarve kehittää” < kohdetta>… ”Projekti toteutetaan Jyväskylän ammattikorkeakoulun informaatioteknologian instituutin järjestämän <ZZPP0100 Työelämäosaajaksi kasvu> ‑opintojakson puitteissa. ”
-Kohde on usein laajempi käsite kuin varsinainen projektille määriteltävä tehtävä. Kohde kuvaa selkeällä tavalla, usein graafiseen esitykseen tukeutuen, millaisesta järjestelmäkokonaisuudesta tai toiminnasta on kyse, johon ollaan tekemässä nyt projektissa jotain osakokonaisuutta/täydennystä. 
-Tässä siis kuvataan nykyjärjestelmää ja asiakkaan nykyistä toimintatapaa.
 
-## 1.2 Tavoitteet ja tehtävät
+## 1.2 Aims and tasks
 
 Määritellään työn keskeisin sisältö tässä projektissa; projektin tehtävä liittyy projektin kohteessa kuvattuun kokonaisuuteen. 
 < Mitä aiotaan tehdä?> / < Mitä toimintaa aiotaan kehittää ja miten?>
@@ -44,43 +42,53 @@ Määritellään työn keskeisin sisältö tässä projektissa; projektin tehtä
 < Kenelle tulos tuotetaan?>
 ”Projektiryhmän tehtävänä on pitää eri tahot tietoisina projektin tilanteesta. Kunkin vaiheen päätyttyä laaditaan vaiheraportti, jonka avulla johtoryhmälle tiedotetaan projektin edistymisestä.”
 
-## 1.3 Rajaus ja liittymät
+## 1.3 Definition and connections
 
 Täsmennetään projektin tehtävää rajaamalla ulkopuolelle jäävät osat kohteena olevasta järjestelmästä tai kokonaishankkeesta. Erikseen on syytä kuvata myös tehtävän suorittamista merkittävästi rajoittavat ulkoiset tekijät.
 Tässä myös täsmennetään ne tehtäväkokonaisuudet, jotka nyt tehtävään osioon tulevat vielä todennäköisesti jossain vaiheessa liittymään, mutta joita ei tämän projektin puitteissa kuitenkaan tulla toteuttamaan. Tyypillisiä tällaisia tehtäviä voisivat olla mm. käyttöympäristön rakentaminen ja koulutus. Muina rajauksina voisi olla esim. ohjelmiston käyttöliittymässä käytettävä kieli.
 Huom.: Projektiopintojakson aikana toteutettavalla projektilla ei saisi olla tiukkoja aikataulullisia liittymiä muihin toimeksiantajan projekteihin
 
-## 1.4 Oikeudet
+## 1.4 Rights
 
 ”Eri osapuolten oikeudet on määritelty projektisopimuksessa.” Ellei erillisessä sopimuksessa ole kerrottu oikeuksista työn tuloksiin, tulee ne ilmaista esim. tässä projektisuunnitelmassa. 
 
-## 1.5 Termit ja määritelmät
+## 1.5 Terms and definitions
 
 Tässä kappaleessa esitellään projektisuunnitelmassa esiintyvät määritelmät, termit ja lyhenteet. Esimerkiksi eri projekteissa saattaa sanoilla "tarkastus" ja "katselmointi" olla eri merkitys ja tämä voi aiheuttaa väärinkäsityksiä. Joskus saattaa olla paikallaan sopia eri nimityksiä ryhmän tarkastuksille (oma sisäinen, asiakkaan kanssa, opintojakson suuntaan). Lyhenteet kannattaa avata alkuperäiskielelle ja lisätä lyhyt kuvaus suomeksi. Esimerkiksi CASE = Computer aided software engineering, tietokoneavusteinen systeemityö.
 
-# 2. Projektiorganisaatio
+# 2. The project organization
 
-## 2.1 Organisaation esittely
+## 2.1 Organization introduction
 
+The project organization includes five students from JAMK university of applied sciences information technology institute, course tutors and the representatives of the employer.
 ”Projektin organisaation kuuluu” <kolme> ”Jyväskylän ammattikorkeakoulun IT-instituutin opiskelijaa, projektiryhmän ohjaajat sekä toimeksiantajan edustajat. Organisaatiokaavio on esitetty liitteessä 1.”
-Projektiryhmä
+
+Project group
+
+Add contact information here!
+
+Manager, Executive, Janne Möttölä
+Expert, Sami Autio
+Completer, Aleksi Tommila
+Innovator, Joonas Lähteinen
+Analyst, Aleksi Vuorela
 
 Tässä kappaleessa esitellään varsinaisen projektiryhmän jäsenet ja yhteystiedot liitteenä (esimerkiksi sähköposti ja puhelinnumero) sekä projektipäällikön ja sihteerin toimikaudet.
 ”Projektiryhmä suorittaa johtoryhmän projektille asettamat tehtävät käytettävissä olevien resurssien puitteissa. Projektin aikana ryhmän päällikön ja sihteerin roolit kiertävät ryhmän sisällä siten, että jokainen ryhmän jäsen toimii kerran kummassakin roolissa.”
 
-Johtoryhmä
+Executive committee
 
 ”Johtoryhmän muodostavat siihen valitut projektiryhmän, ohjaajien ja toimeksiantajan edustajat. Johtoryhmän kokouksiin voidaan tarvittaessa kutsua myös muita henkilöitä, esim. asiantuntijoita. Johtoryhmän kokoonpano on esitelty projektisopimuksen liitteessä <X>.” 
 Tukiryhmä
 Tukiryhmän tehtävänä on antaa projektiryhmälle sisällöllistä opastusta tehtävän suorittamiseksi. Kappaleessa tulee esitellä projektin muut sidosryhmät (asiakas, ulkopuoliset konsultit, jne.) henkilötasolla. Asiakkaan mukana olevista henkilöistä tulee mainita ainakin nimi, yhteystiedot, toimenkuva sekä rooli projektissa.
 
-## 2.2 Vastuut ja päätöksentekoprosessi
+## 2.2 Responsibilities and decisionmaking process
 
 Tähän kirjataan kaikkien projektiorganisaatioon kuuluvien (esim. johtoryhmä, projektipäällikkö, sihteeri, ryhmä, ohjaajat) vastuut sekä päätöksentekoprosessi (esim. projektipäällikkö valmistelee ja esittää johtoryhmän päätettäväksi…).
 
 # 3. Projektin ajalliset tavoitteet	
 
-## 3.1 Osittaminen ja vaiheistus
+## 3.1 Segmentation and phasing
 
 Projektin osittamisella tarkoitetaan projektin jakamista selkeisiin osakokonaisuuksiin ja niitä vastaaviin toteutuskokonaisuuksiin (osaprojekteihin, vaiheisiin, tehtäväkokonaisuuksiin ja tehtäviin). Tutkimus- ja kehitysprojektien etenemiselle on tyypillistä lopputuloksen muodostuminen ja tavoitteen tarkentuminen vaihe vaiheelta. Projektin osituksen tulee perustua tähän lähtökohtaan (koskee myös IT-instituutin opiskelijaprojekteja). 
 Projektin elinkaari jaetaan erityyppisiin vaiheisiin. Kussakin vaiheessa tuotetaan määrätyt tuotteet, kuten selvitys, suunnitelmat, prototyyppi, laite jne. Kunkin vaiheen loppuun sovitaan arviointi, hyväksyntä tai katselmointi ennen seuraavaan vaiheeseen etenemistä.
@@ -97,7 +105,7 @@ Lopetus p.k.vvvv – p.k.vvvv (X h)
 ”Lopettamisvaihe sisältää projektin päättämiseen liittyvät toimenpiteet. Vaiheen aikana projektiryhmä laatii projektin loppuraportin ja esityksen johtoryhmälle. Vaiheen aikana luovutetaan projektin tulos toimeksiantajalle, pidetään viimeinen johtoryhmän kokous viikolla X sekä puretaan projektin organisaatio.”
 Lopettamisvaiheen tuloksena on projektin loppuraportti.”
 
-# 4. Laadunvarmistus
+# 4. Quality control
 
 Projektissa sovellettavat työmenetelmät, välineet, ohjeet ja standardit
 Tässä kappaleessa luetellaan kaikki käytettävät menetelmät, työkalut ja standardit versionumeroineen. Usein toimeksiantajalla on jokin menetelmä, jota projektiryhmän olisi syytä noudattaa. Toimeksiantaja voi määrittää myös noudatettavat dokumenttien ulkoasustandardit. Muussa tapauksessa projektiryhmä räätälöi IT-instituutin tarjoamista mallipohjista itselleen soveltuvan ja toimeksiantajan hyväksymän mallin.
