@@ -1,7 +1,7 @@
 ## Welcome to Wiki!
 
 **Important links**
-* [Trello](https://trello.com/b/rC3XdDYg/jarjestelmaprojekti)
+* [Trello](https://trello.com/b/MTkHQJlJ/clusterfuck)
 * [Slack](https://team-jargon.slack.com/)
 
 ![](http://ceblog.s3.amazonaws.com/wp-content/uploads/2015/05/jargon.jpg)
