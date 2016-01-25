@@ -1,6 +1,6 @@
 | RISK ID |	Description | Stability | Who Handles | How to proceed |
 |:----|:----|:----|:----|:----|:----|
-| RIS01 | Ryhmän jäsen sairastuu flunssaan |  V3 |  HessuHopo | Ilmoita tiiminvetäjälle ja tarvittaesssa asiakkaalle. Tarkista [Viestintäsuunnitelma]() |
+| RIS01 | A group member contracts the flu |  S3 |  HessuHopo | Ilmoita tiiminvetäjälle ja tarvittaesssa asiakkaalle. Tarkista [Viestintäsuunnitelma]() |
 | RISXX | | | | |
 | RISXX | | | | |
 | RISXX | | | | |
@@ -13,11 +13,11 @@
 
 | Stability class | Description | Other |
 |:----:|:----:|:----:|
-| V1 | Vakava ongelma | | 
-| V2 | | | 
-| V3 | | | 
-| V4 | | | 
-| V5 | Ei haittaa, mutta tarkkailaan | | 
+| S1 | Vakava ongelma | | 
+| S2 | | | 
+| S3 | | | 
+| S4 | | | 
+| S5 | Ei haittaa, mutta tarkkailaan | | 
 
 ## Esimerkkejä todellisesta elämästä
 
