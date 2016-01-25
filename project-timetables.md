@@ -1,4 +1,3 @@
 ## Important dates
 
-  * 1.2.2017 asdklfjalskdöjflsdjaf
-  * 17.2.2017 asdasdasdfasdfjflsdjaf
+  * **28.1.2016 Interview with the client, prepare questions!**
