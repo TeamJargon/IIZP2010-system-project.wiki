@@ -5,7 +5,7 @@ Tämä wiki-dokumentin runko pohjautuu seuraavaan lähteeseen. http://www.cs.tut
 Kiitokset alkuperäisen tekijöille!
 
 
-## 1.INTRODUCTION
+## 1.Introduction
 Luku antaa yleiskuvan suunnittelusta.
 ### 1.1		Tarkoitus ja kattavuus
 Esitetään dokumentin tarkoitus, miksi se on tehty ja mihin tarkoituk-seen ja kenelle se on tarkoitettu (oman firman toteutusporukka vai ali-hankkija vai kuka).
