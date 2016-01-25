@@ -8,19 +8,19 @@
 
 | Item | In charge | Misc | Notes | 
 |:----:|:----:|:-----:|:-----:|:-----:|
-| [Timetables](project-timetables) | HessuHopo | | | |
-| [Project status](project-status) | MikkiHiiri | Valmiina  | | |
-| [Working hours](working-hours) | Rambo2 | | | |
-| [Team introduction](introduction) | GaruWeikko | | | |
-| [Timetable & resources](project-timetable-and-resources) | HessuHopo | | | |
-| [Project plan](project-plan) | GaruWeikko, MikkiHiiri | | | |
-| [Communication plan](communication-plan) | | | | |
-| [Risk management plan](risk-management-plan) | | | | |
-| [Project contract](project-contract) | | | | |
-| [Requirements specification](requirements-specification) | | | | |
-| [Technical documentation](technical-documentation) | | | | |
-| [Instructions & documentation](installation-guide) | | | | |
-| [Project checklist](project-checklist) | | | | |
+| [Timetables](project-timetables) | Aleksi V | | | |
+| [Project status](project-status) | Aleksi V | | | |
+| [Working hours](working-hours) | Aleksi V | | | |
+| [Team introduction](introduction) | Aleksi V| | | |
+| [Timetable & resources](project-timetable-and-resources) | Aleksi T | | | |
+| [Project plan](project-plan) | ? | | | |
+| [Communication plan](communication-plan) | ? | | | |
+| [Risk management plan](risk-management-plan) | ? | | | |
+| [Project contract](project-contract) | ? | | | |
+| [Requirements specification](requirements-specification) | ? | | | |
+| [Technical documentation](technical-documentation) | ? | | | |
+| [Instructions & documentation](installation-guide) | ? | | | |
+| [Project checklist](project-checklist) | ? | | | |
 
 
 
