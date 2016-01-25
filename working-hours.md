@@ -5,7 +5,9 @@
 | Janne Möttölä | 14.1.2016 | 2 h | team organized |
 | Janne Möttölä | 18.1.2016 | 2 h | project started |
 | Janne Möttölä | 21.1.2016 | 2 h | setting up Wiki & Focus |
-| Total hours | =  | 6/90 h | Estimated total hours 90 h |
+| Janne Möttölä | 25.1.2016 | 3 h | ... |
+| Janne Möttölä | 25.1.2016 | 2 h | ... |
+| Total hours | =  | 11/90 h | Estimated total hours 90 h |
 
 ## Aleksi Tommila
 
@@ -14,7 +16,9 @@
 | Aleksi Tommila | 14.1.2016 | 2 h | team organized |
 | Aleksi Tommila | 18.1.2016 | 2 h | project started |
 | Aleksi Tommila | 21.1.2016 | 2 h | setting up Wiki & Focus |
-| Total hours | =  | 6/90 h | Estimated total hours 90 h |
+| Janne Möttölä | 25.1.2016 | 3 h | ... |
+| Janne Möttölä | 25.1.2016 | 2 h | ... |
+| Total hours | =  | 11/90 h | Estimated total hours 90 h |
 
 ## Aleksi Vuorela
 
@@ -23,7 +27,9 @@
 | Aleksi Vuorela | 14.1.2016 | 2 h | team organized |
 | Aleksi Vuorela | 18.1.2016 | 2 h | project started |
 | Aleksi Vuorela | 21.1.2016 | 2 h | setting up Wiki & Focus |
-| Total hours | =  | 6/90 h | Estimated total hours 90 h |
+| Janne Möttölä | 25.1.2016 | 3 h | ... |
+| Janne Möttölä | 25.1.2016 | 2 h | ... |
+| Total hours | =  | 11/90 h | Estimated total hours 90 h |
 
 ## Joonas Lähteinen
 
@@ -32,7 +38,9 @@
 | Joonas Lähteinen | 14.1.2016 | 2 h | team organized |
 | Joonas Lähteinen | 18.1.2016 | 2 h | project started |
 | Joonas Lähteinen | 21.1.2016 | 2 h | setting up Wiki & Focus |
-| Total hours | =  | 6/90 h | Estimated total hours 90 h |
+| Janne Möttölä | 25.1.2016 | 3 h | ... |
+| Janne Möttölä | 25.1.2016 | 2 h | ... |
+| Total hours | =  | 11/90 h | Estimated total hours 90 h |
 
 ## Sami Autio
 
@@ -41,4 +49,6 @@
 | Sami Autio | 14.1.2016 | 2 h | team organized |
 | Sami Autio | 18.1.2016 | 2 h | project started |
 | Sami Autio | 21.1.2016 | 2 h | setting up Wiki & Focus |
-| Total hours | =  | 6/90 h | Estimated total hours 90 h |
+| Janne Möttölä | 25.1.2016 | 3 h | ... |
+| Janne Möttölä | 25.1.2016 | 2 h | ... |
+| Total hours | =  | 11/90 h | Estimated total hours 90 h |
