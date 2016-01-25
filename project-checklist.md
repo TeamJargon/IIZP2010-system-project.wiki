@@ -4,12 +4,12 @@
 Project page follows [the wiki layout](https://github.com/JAMK-IT/reference-product-line/wiki). :thumbsup:
 
 
-## Tarvittavat dokumentit ?
+## Required documents ?
 
 ![](https://github.com/JAMK-IT/IIZP2010-system-project/blob/master/images/project-milestones/Slide3.PNG)
 
 
-Projektiryhmä tuottaa projektin aikana ylläolevan kuvan mukaiset dokumentit. Jokaiseen dokumenttiin pitää löytyä linkki projektiryhmän omalta wiki-sivulta. Ks. [wiki-sivurunko](https://github.com/JAMK-IT/reference-product-line/wiki)
+Documents are in progress. Deadlines are shown in the picture above. :heavy_exclamation_mark:
 
 ## Milloin dokumenttien on oltava valmiina ?
 
