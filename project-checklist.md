@@ -44,7 +44,7 @@ In the picture above.
 |:----:|:----:|:----:|:----:| 
 | Requirements specification done | :-1: | - | - |
 | Roles, actors, stakeholders described |  :-1: | - | - | 
-| Main functions/features | :-1: | - | - |
+| Main functions / features | :-1: | - | - |
 | Shipping order / "Roadmap" | :-1: | - | - |
 | UI examples / demo environment | :-1: | - | - |
 
@@ -53,22 +53,18 @@ In the picture above.
 | Item | OK/NOK | What to fix? | Who fixes? |
 |:----:|:----:|:----:|:----:| 
 | Project contract done | :-1: | - | - |
-| Contract changes proposed? | :-1: | - | - |
-| Changes written down? | :-1: | - | - |
-| Printable version exists? | :-1: | - | - |
+| Contract changes proposed | :-1: | - | - |
+| Changes written down | :-1: | - | - |
+| Printable version exists | :-1: | - | - |
 
-## Viestintäsuunnitelma
+## Communication plan
 
-Dokumenttipohja löytyy täältä: https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing
-
-Voidaan sisällyttää projektisuunnitelmaan...
-
-| Tarkistus kohde | OK/NOK | Mitkä korjataan | Kuka korjaa ? |
+| Item | OK/NOK | What to fix? | Who fixes? |
 |:----:|:----:|:----:|:----:| 
-| Kommunikaatiosuunnitelma löytyy ? | :-1: | - | - |
-| Tärkeimpien Viestintätilanteiden esimäärittely ? ks. riskienhallinta| :-1: | - | - |
-| Yhteystiedot asiakkaaseen ? | :-1: | - | - |
-| Roolien kuvaus, Kuka tekee ja mitä milloin ? | :-1: | - | - |
+| Communication plan done | :-1: | - | - |
+| Main communication situations predefined | :-1: | - | - |
+| Contact information of the client | :-1: | - | - |
+| Roles description, who does what and when? | :-1: | - | - |
 
 
 
