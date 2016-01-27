@@ -40,7 +40,8 @@
 | Joonas Lähteinen | 21.1.2016 | 2 h | set up Wiki & Focus |
 | Janne Möttölä | 25.1.2016 | 3 h | ... |
 | Janne Möttölä | 25.1.2016 | 2 h | ... |
-| Total hours | =  | 11/90 h | Estimated total hours 90 h |
+| Joonas Lähteinen | 27.1.2016 | 1 h | game designing |
+| Total hours | =  | 12/90 h | Estimated total hours 90 h |
 
 ## Sami Autio
 
@@ -51,4 +52,6 @@
 | Sami Autio | 21.1.2016 | 2 h | set up Wiki & Focus |
 | Janne Möttölä | 25.1.2016 | 3 h | ... |
 | Janne Möttölä | 25.1.2016 | 2 h | ... |
-| Total hours | =  | 11/90 h | Estimated total hours 90 h |
+| Sami Autio | 25.1.2016 | 4 h | set up focus product line (Github, Circle, Heroku)|
+| Sami Autio | 27.1.2016 | 1 h | game designing |
+| Total hours | =  | 16/90 h | Estimated total hours 90 h |
