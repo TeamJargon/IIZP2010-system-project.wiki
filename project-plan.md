@@ -112,33 +112,33 @@ Tässä kappaleessa luetellaan kaikki käytettävät menetelmät, työkalut ja s
 Opintojakso asettaa siis tietyt vaatimukset projektin seurantatyökaluille ja raportoinnille, jotka tulee ottaa huomioon. Opintojaksolla ei kuitenkaan pakoteta tiettyä tapaa käyttää työkaluja, joten niiden käytöstä on syytä tehdä suunnitelma tähän kohtaan.
 Projektin tiedon- ja versionhallinnan perusteet tulee selvittää, jotta kaikki projektin sidosryhmät tietävät dokumenttien uusimpien versioiden sijainnin. Projektisuunnitelmasta ja kaikista muistakin projektin keskeisistä dokumenteista tulee useita versioita, joihin pitää lisätä versiohistoria, jotta projektin kehityksen seuraaminen jälkikäteen on mahdollista. Mikäli jokin yksittäinen laite tai ohjelmisto nousee projektin toteutuksen kannalta kriittiseen asemaan, on tälle hyvä nimetä vastuuhenkilö, joka tuntee ko. laitteen tai ohjelmiston ryhmästä parhaiten. Ohessa on lista asioista, jotka kannattaa suunnitella ja dokumentoida: 
 
-## 4.1 Väli- ja lopputulosten hyväksymismenettely
+## 4.1 Acceptance methods of complete and incomplete products
 
 Tähän kirjataan se hyväksymismenettely, mikä projektissa on sovittu.
-## 4.2 Muutosten hallinta
+## 4.2 Change control
 
 Kuvataan muutosten hallintaproseduuri projektinkäytäntöihin tai projektin tuloksiin liittyvien muutosten osalta. 
 
-## 4.3 Dokumentointi
+## 4.3 Documentation
 
 Kirjataan minne dokumentit tallennetaan/arkistoidaan, miten ne jaetaan ja kuka on vastuussa eri dokumenteista.
 
-## 4.4 Riskien hallinta
+## 4.4 Risk control
 
 Listataan riskit, arvioidaan niiden vakavuus ja todennäköisyys ja koetetaan miettiä toimenpiteet kuinka vakavimmat/todennäköisimmät riskit voitaisiin ehkäistä jo ennalta. Lisäksi olisi hyvä olla suunnitelma kuinka toimitaan, jos riski toteutuu.
 
 Liitä seuraava osio tähän mukaan: [Riskienhallinta taulukko](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/riskihallintasuunnitelman-pohja.md)
 
 
-## 4.5 Katselmointikäytäntö
+## 4.5 Reviewing procedure
 
 Luetellaan ja alustavasti aikataulutetaan projektin tuloskatselmukset laaditun toteutussuunnitelman pohjalta. Esitetään luettelomaisesti, mitä katselmuksia pidetään, alustava ajankohta, käsiteltävät asiat, osallistujat sekä käytännöt katselmointimateriaalin toimittamisesta (mitä, milloin, miten).
 
-## 4.6 Projektisuunnitelmaa täydentävät suunnitelmat
+## 4.6 Plans suplementing the project plan
 
 Tässä kohdassa mainitaan, mitä täydentäviä suunnitelmia on käytettävissä tai aiotaan projektin kuluessa laatia (esim. viestintä-, riskienhallinta-, testaus- ja käyttöönottosuunnitelma).
 
-##4.7 Suunnitelmien tarkistus- ja päivitysajankohdat 
+##4.7 Review- and update dates for plans
 
 Projektisuunnitelman avulla reagoidaan poikkeamiin ja ympäristömuutoksiin, joten sitä päivitetään projektin aikana. Tähän kohtaan kirjataan ne ajankohdat, jolloin suunnitelman ajantasaisuus ainakin on tarkistettava.
 
@@ -146,29 +146,30 @@ Projektisuunnitelman avulla reagoidaan poikkeamiin ja ympäristömuutoksiin, jot
 
 Oikeaoppiseen projektisuunnitelmaan kuuluu myös projektin keskeyttämiskriteerit. Näitä ei kuitenkaan opiskelijaprojekteissa käytetä, koska projekteissa käytetään tietty tuntimäärä tuloksen tekoon ja tulos luovutetaan sellaisena, kun se opintojakson päättyessä on. Projektiryhmä tekee kuitenkin jatkokehityssuunnitelman, josta mahdollinen uusi projekti jatkaa.
 
-# 5. Tiedonvälitys ja projektin etenemisen seuranta (viestintäsuunnitelma)
+# 5. Information mediation, monitoring project progress and communication plan 
 
 Listaa projektissa sovitut työtilat ja viestintävälineet, palaverikäytäntö ja yhteydenpito, raportointi ja tiedotus.
-# 6. Projektin päättyminen
 
-## 6.1 Lopputuotteen luovutus, käyttöönotto
+# 6. Ending the project
+
+## 6.1 Delvery and deployment of endproduct
 
 Projektin lopputuote tulee myös dokumentoida järkevällä tasolla. Osana lopputuotetta saattaa olla asiakkaalle tarjottavaa käyttöönottokoulutusta ja mahdollisesti asennus- tai käyttöönotto­palvelua. Mikäli koulutuksen rooli projektin kannalta on huomattava (esimerkiksi ohjelmiston käyttäjät eivät ole olleet mukana projektissa ja eivät tiedä miten järjestelmä toimii) tulee projektisuunnitelmaan liittää suunnitelma asiakkaalle tarjottavasta koulutuksesta. Lisäksi jos on tarpeen, tulee projektisuunnitelmaan liittää myös asennussuunnitelma ja käyttöönottosuunnitelma.
 
-## 6.2 Projektin tuottaman aineiston taltiointi, arkistointi ja säilytysaika
+## 6.2 Archiving project documentation and preservation time
 
 ”Projektiryhmien dokumentaatiosta IT-instituutille jäävä osa tallennetaan Optimaan.” Toimeksiantajan tulee selkeästi määritellä, mitkä dokumentit voidaan jättää opiksi seuraaville projekteille. Tyypillisesti eri suunnitelmat ja loppuraportti ovat tällaisia dokumentteja. 
 
-## 6.3 Projektin virallinen päättäminen
+## 6.3 Official ending of the project
 
 On tärkeää määritellä milloin, mihin tai miten projekti päättyy. Projektin päätös voi olla tietty päivämäärä, tietty tuotteen valmiusaste, tietty työtuntimäärä, tietty kulutettu rahasumma, kun asiakas ottaa tuotteen käyttöön, takuuaika on umpeutunut tai kun asiakas hyväksyy tuotteen.
 ”Projekti päättyy p.k.vvv, jolloin projektisopimuksen voimassaoloaika päättyy.”
 
-## 6.4 Lopetustilaisuus
+## 6.4 Ending seminar
 
 Yleensä projektit päätetään yhteiseen päätösseminaariin. Tähän kirjataan osallistujat ja ajankohta. 
 
-## 6.5 Projektin loppuraportti
+## 6.5 Project endreport
 
 Projektin loppuraportti laaditaan viimeiseen johtoryhmän kokoukseen mennessä.
 Liitteet
