@@ -3,6 +3,7 @@
 **Important links**
 * [Trello](https://trello.com/b/MTkHQJlJ/clusterfuck)
 * [Slack](https://team-jargon.slack.com/)
+* [JargonApp](http://jargonapp.herokuapp.com/)
 
 ![](http://ceblog.s3.amazonaws.com/wp-content/uploads/2015/05/jargon.jpg)
 
