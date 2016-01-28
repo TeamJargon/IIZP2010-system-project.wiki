@@ -12,6 +12,8 @@
 
 ## Aleksi Tommila
 
+| Name | Date | Time | Tasks |
+|:----:|:----:|:----:|:----:|
 | Aleksi Tommila | 14.1.2016 | 2 h | organize the team |
 | Aleksi Tommila | 18.1.2016 | 2 h | start the project |
 | Aleksi Tommila | 21.1.2016 | 2 h | set up Wiki-page and Focus-tools |
@@ -22,6 +24,8 @@
 
 ## Aleksi Vuorela
 
+| Name | Date | Time | Tasks |
+|:----:|:----:|:----:|:----:|
 | Aleksi Vuorela | 14.1.2016 | 2 h | organize the team |
 | Aleksi Vuorela | 18.1.2016 | 2 h | start the project |
 | Aleksi Vuorela | 21.1.2016 | 2 h | set up Wiki-page and Focus-tools |
