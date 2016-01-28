@@ -66,51 +66,41 @@ In the picture above.
 | Contact information of the client | :-1: | - | - |
 | Roles description, who does what and when? | :-1: | - | - |
 
+## Risk management plan
 
-
-## Riskienhallinnan suunnitelma
-
-Dokumenttipohja löytyy täältä: https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing
-
-Voidaan sisällyttää projektisuunnitelmaan..
-
-| Tarkistus kohde | OK/NOK | Mitkä korjataan | Kuka korjaa ? |
+| Item | OK/NOK | What to fix? | Who fixes? |
 |:----:|:----:|:----:|:----:| 
-| Riskienhallinta löytyy ? | :-1: | - | - |
-| Tunnistettuja riskejä | :-1: | - | - |
-| Yhteystiedot asiakkaaseen ? | :-1: | - | - |
-| Prioirisoini ? | :-1: | - | - |
-| Jos riski ilmenee selviääkö kuka/mikä tekee, mitä ja milloin ? | :-1: | - | - |
+| Risk management plan done | :-1: | - | - |
+| Risks identified | :-1: | - | - |
+| Contact information of the client | :-1: | - | - |
+| Prioritize ? | :-1: | - | - |
+| If a risk appears, who does what and when? | :-1: | - | - |
 
+## Technical documentation
 
-## Tekninen suunnitteludokumentaatio
-
-
-ks. esimerkki https://github.com/Opetushallitus/tor
-
-| Tarkistus kohde | OK/NOK | Mitkä korjataan | Kuka korjaa ? |
+| Item | OK/NOK | What to fix? | Who fixes? |
 |:----:|:----:|:----:|:----:| 
-| Teknlogia kuvaukset? | :-1: | - | - |
-| UML kaaviot? | :-1: | - | - |
-| ER-kaaviot tietokannoista? | :-1: | - | - |
-| Integraatiot muihin järjestelmiin? | :-1: | - | - |
-| Linkit tuotettuun lähdekoodiin ja sen tärkeimpiin komponentteihin? | :-1: | - | - |
+| Technology descriptions | :-1: | - | - |
+| UML diagrams | :-1: | - | - |
+| Database ER diagrams | :-1: | - | - |
+| Integrations to other systems | :-1: | - | - |
+| Links to the source code and it's most important components | :-1: | - | - |
 
-## Testaussuunnitelma
+## Test plan
 
-| Tarkistus kohde | OK/NOK | Mitkä korjataan | Kuka korjaa ? |
+| Item | OK/NOK | What to fix? | Who fixes? |
 |:----:|:----:|:----:|:----:| 
-| Asiakkaan koekäyttö valmisteltu? ks. etapit | :-1: | - | - |
-| Tärkeimmät Käyttötapaukset tunnistettu ja ne voidaan suorittaa testeinä? | :-1: | - | - |
-| Testaus vastuutettu? Kuka tekee, mitä ja milloin ? | :-1: | - | - |
-| Olemassa olevia testitapauksia ?  | :-1: | - | - |
+| Client's test run prepared? | :-1: | - | - |
+| Main Use Cases identified and they can be performed as tests | :-1: | - | - |
+| Testing responsibility? Who does, what and when? | :-1: | - | - |
+| Existing test cases | :-1: | - | - |
 
-## Muuta tarkistettavaa
+## Other things to check
 
-| Tarkistus kohde | OK/NOK | Mitkä korjataan | Kuka korjaa ? |
+| Item | OK/NOK | What to fix? | Who fixes? |
 |:----:|:----:|:----:|:----:| 
-| Projektisuunnitelmasta löytyy linkit kaikkiin mahdollisiin dokumentteihin? | :-1: | - | - |
-| Käyttöohjeet löytyy? | :-1: | - | - |
+| Project plan has links to all other documents? | :-1: | - | - |
+| Instructions done | :-1: | - | - |
 
 
 
