@@ -73,7 +73,7 @@ In the picture above.
 | Risk management plan done | :-1: | - | - |
 | Risks identified | :-1: | - | - |
 | Contact information of the client | :-1: | - | - |
-| Prioritize ? | :-1: | - | - |
+| Prioritize? | :-1: | - | - |
 | If a risk appears, who does, what and when? | :-1: | - | - |
 
 ## Technical documentation
