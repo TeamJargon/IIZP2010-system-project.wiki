@@ -21,7 +21,7 @@
 | [Requirements specification](requirements-specification) | ? | | | |
 | [Technical documentation](technical-documentation) | Sami A | | | |
 | [Instructions & documentation](installation-guide) | ? | | | |
-| [Project checklist](project-checklist) | Aleksi V | | |Translated |
+| [Project checklist](project-checklist) | Aleksi V | | Translated | |
 
 
 
