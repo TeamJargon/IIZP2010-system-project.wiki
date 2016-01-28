@@ -1,13 +1,28 @@
-## 21.1.2016
 
-  * Done: project initialized
-  * Now: set up Wiki page, set up Focus tools
-  * Next: translate documents, get to know the client
-  * Problems: none so far...
+## 28.1.2016
+
+  * Done: questions for the client prepared, translation started
+  * Now: interview the client
+  * Next: translate more documents
+  * Problems: none so far
 
 ## 25.1.2016
 
-  * Done: Wiki layout done, most of the Focus tools have been set up
-  * Now: continue setting up Focus tools, translate documents
-  * Next: translate documents, get to know the client
-  * Problems: none so far...
+  * Done: Wiki layout done, most of the Focus-tools have been set up
+  * Now: continue setting up Focus-tools, translate documents
+  * Next: translate more documents, prepare questions for the client
+  * Problems: none so far
+
+## 21.1.2016
+
+  * Done: project started
+  * Now: set up Wiki-page and Focus-tools
+  * Next: translate documents
+  * Problems: none so far
+
+## 18.1.2016
+
+  * Done: team organized
+  * Now: start the project
+  * Next: set up Wiki-page and Focus-tools
+  * Problems: none so far
