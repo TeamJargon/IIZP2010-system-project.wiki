@@ -26,7 +26,7 @@ In the picture above.
 |:----:|:----:|:----:|:----:| 
 | Timetable | :-1: | - | - |
 | Legs written down + GANTT | :-1: | - | - |
-| Resources/distribution of tasks | :-1: | - | - |
+| Resourcing/distribution of tasks | :-1: | - | - |
 | Workload estimate | :-1: | - | - |
 | Links to other documentation/material | :-1: | - | - |
 | Rough delivery schedule aka "roadmap" + Link it to the requirements specification | :-1: | - | - |
