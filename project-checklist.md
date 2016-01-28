@@ -64,7 +64,7 @@ In the picture above.
 | Communication plan done | :-1: | - | - |
 | Main communication situations predefined | :-1: | - | - |
 | Contact information of the client | :-1: | - | - |
-| Roles description, who does what and when? | :-1: | - | - |
+| Roles description, who does, what and when? | :-1: | - | - |
 
 ## Risk management plan
 
@@ -74,7 +74,7 @@ In the picture above.
 | Risks identified | :-1: | - | - |
 | Contact information of the client | :-1: | - | - |
 | Prioritize ? | :-1: | - | - |
-| If a risk appears, who does what and when? | :-1: | - | - |
+| If a risk appears, who does, what and when? | :-1: | - | - |
 
 ## Technical documentation
 
@@ -90,7 +90,7 @@ In the picture above.
 
 | Item | OK/NOK | What to fix? | Who fixes? |
 |:----:|:----:|:----:|:----:| 
-| Client's test run prepared? | :-1: | - | - |
+| Client trial prepared? | :-1: | - | - |
 | Main Use Cases identified and they can be performed as tests | :-1: | - | - |
 | Testing responsibility? Who does, what and when? | :-1: | - | - |
 | Existing test cases | :-1: | - | - |
