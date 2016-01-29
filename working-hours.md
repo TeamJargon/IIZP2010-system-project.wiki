@@ -46,7 +46,8 @@
 | Joonas Lähteinen | 27.1.2016 | 1 h | game designing |
 | Joonas Lähteinen | 27.1.2016 | 1 h | mockup designing |
 | Joonas Lähteinen | 28.1.2016 | 2 h | interview with the client |
-| Total hours | =  | 15/90 h | Estimated total hours 90 h |
+| Joonas Lähteinen | 29.1.2016 | 3.5 h | Graphical design (sketching) |
+| Total hours | =  | 18.5/90 h | Estimated total hours 90 h |
 
 ## Sami Autio
 
