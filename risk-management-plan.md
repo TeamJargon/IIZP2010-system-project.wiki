@@ -6,7 +6,7 @@
 | RIS02 | Specifications do not meet the needs of users | S3 | | |
 | RIS03 | The inadequacy of human resources | S2 | | |
 | RIS04 | The inadequacy of skills | S3 | | |
-| RISXX | | | | |
+| RISXX | Delays in the necessary decisions | S3 | | |
 | RISXX | | | | |
 | RISXX | | | | |
 | RISXX | | | | |
