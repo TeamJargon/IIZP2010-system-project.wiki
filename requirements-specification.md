@@ -157,6 +157,10 @@ ohjelmiston osa-alueita/lohkoja?
 
   * Which drug to give to specific symptoms?
 
+### Works on all devices 
+
+  * Responsive design
+
 ## Use Cases
 
 ### Tärkeimmät käyttötapaukset kuvana
