@@ -33,28 +33,28 @@ The client is JAMK School of Health & Social Studies and Niilo Kuokkanen is our 
 
 ### Supplier
 
-The supplier is JAMK ICT Institute.
+The supplier is JAMK Institute of Information Technology.
 
 ### Timetable
 
 
 | Leg | Starts | Ends | | | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|
-| Profile Client Meetings | 1.2.2017 | 12.2.2017 |  | P3 |
-| Sidosryhmä tapaaminen | 13.2.2017 | |  | P4 |
-| Esi-katselmointi | 25.2.2017 | |  | P1 |
-| Vaatimusmäärittely luovutetaan | 28.2.2017 | 12.2.2017 |  | P1 |
+| Profile Client meetings | 1.2.2017 | 12.2.2017 |  | P3 |
+| Stakeholder meeting | 13.2.2017 | |  | P4 |
+| Pre-review | 25.2.2017 | |  | P1 |
+| Requirements specification handed over | 28.2.2017 | 12.2.2017 |  | P1 |
 
-## Palvelun/ohjelmiston tunnistetut sidosryhmät ja asiakkaat (Stakeholders and customers) 
+## Stakeholders and customers
 
 
-### Sidosryhmät (Stakeholders)
+### Stakeholders
 
 * https://en.wikipedia.org/wiki/Stakeholder_analysis
 * [Mikä ihmeen sidosryhmä?](https://fi.wikipedia.org/wiki/Sidosryhm%C3%A4)
 * Kuka on kiinnostunut tuotteesta tai kenellä on sanansa sanottavana liittyen tuotteen kehittämiseen ?
 
-Sidosryhmät (esimerkkejä)
+Stakeholders (esimerkkejä)
 
 * [Linkki sidosryhmän omaan sivuun]()
 * Mungo consulting Oy, Palvelun tarjoaja
@@ -66,9 +66,9 @@ Sidosryhmät (esimerkkejä)
 * Bad Man, kiusantekijä
 * Snake Consulting Oy, kilpailija
 
-Tunnistetut asiakasprofiilit 
+Identified Customer Profiles
 
-## Asiakasprofiilit (Customer Profiles)
+## Customer Profiles
 
 Esimerkkejä! korvatkaa
 
@@ -84,11 +84,11 @@ Voi olla toisaalta järkevää luoda oma sivu jokaiselle asiakasprofiileille..
   * [Linkki asiakasprofiiliin 3](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/asiakasprofiilien_esimerkit.md)
 
 
-## Sidosryhmäkartta (Stakeholder map)
+## Stakeholder map
 
 ![](https://www.lucidchart.com/publicSegments/view/afbaa205-0924-40f8-a0a1-96e281aafcf5/image.png)
 
-## Yleinen palvelun asiakaspolku (General Customer Journey)
+## General Customer Journey
 
 ![](https://camo.githubusercontent.com/1429ec848bc406a1bc7f38874188e4af03d3ee46/68747470733a2f2f7777772e64726f70626f782e636f6d2f732f6c6f7076357a6a6a337076676261392f757365725f6a6f75726e6579732d30322e706e673f646c3d31)
 
@@ -97,7 +97,7 @@ Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edusta
   *  [Mikä ihmeen palvelupolku](https://www.google.fi/search?q=palvelupolku&espv=2&biw=1626&bih=843&site=webhp&tbm=isch&tbo=u&source=univ&sa=X&ved=0ahUKEwjU3Kn22pnKAhWDWywKHWrDB-wQsAQIHA)
 
 
-## Palvelun osa-aluejako (Service Domain areas)
+## Service Domain areas
 
 Millaisiin osa-alueiseiin voidaan ohjelmisto/palvelu voidaan jakaa.
 
