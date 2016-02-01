@@ -138,15 +138,12 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Identify the active substance from the drug's name
   * There are several different commercial drug names that have the same active substance
-  * It is important for the students to identify the active substance from the drug's name
+  * **IMPORTANT**: identify the active substance from the drug's name :heavy_exclamation_mark:
   * UI example?
 
-### Ominaisuus 2
+### The amount of the active substance
 
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Testauksessa huomioitavaa
+  * **IMPORTANT**: identify the amount of the active substance in the drug :heavy_exclamation_mark:
 
 ### Ominaisuus 3
 
