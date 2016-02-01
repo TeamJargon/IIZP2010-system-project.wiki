@@ -51,7 +51,7 @@ The supplier is JAMK Institute of Information Technology.
 ### Stakeholders
 
 * JAMK, customer
-* Other groups, rival
+* Other groups, competitor
 
 ## Customer Profiles
 
