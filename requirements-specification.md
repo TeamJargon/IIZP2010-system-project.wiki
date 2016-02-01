@@ -73,14 +73,11 @@ Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edusta
 
 ## Service Domain areas
 
-Millaisiin osa-alueiseiin voidaan ohjelmisto/palvelu voidaan jakaa.
-
-Onko olemassa erilaisia tuoteversioita eri ympäristöihin, mitä?
-
 There is only one version of the product which works on all platforms because the game runs on web browser. The design of the web page is responsive so it works on all screen sizes.
 
 Different sections of the software:
 
+  * Game logic
   * UI
   * Database
 
