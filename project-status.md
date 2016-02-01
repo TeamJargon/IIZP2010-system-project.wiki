@@ -9,7 +9,7 @@
 
   * Done: questions for the client prepared, translation started
   * Now: interview the client
-  * Next: translate more documents
+  * Next: more documents...
   * Problems: none so far
 
 ## 25.1.2016
