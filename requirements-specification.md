@@ -149,13 +149,13 @@ ohjelmiston osa-alueita/lohkoja?
 
   * **IMPORTANT**: 100-200 most important drugs :heavy_exclamation_mark:
 
-### Ominaisuus 4
+### Drug administration
 
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Prototyyppi näkymä?
-  * Testauksessa huomioitavaa
+  * How the drug is administered?
+
+### Symptoms
+
+  * Which drug to give to specific symptoms?
 
 ## Use Cases
 
