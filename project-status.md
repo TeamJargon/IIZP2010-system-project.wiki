@@ -1,3 +1,9 @@
+## 1.2.2016
+
+  * Done: client interviewed
+  * Now: start requirements specification, create mockup, create GANTT
+  * Next: more documents...
+  * Problems: none so far
 
 ## 28.1.2016
 
