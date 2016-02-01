@@ -2,7 +2,7 @@
 
 | RISK ID |	Description | Stability | Who Handles | How to proceed |
 |:----|:----|:----|:----|:----|:----|
-| RIS01 | A team member contracts the flu |  S3 |  HessuHopo | Ilmoita tiiminvetäjälle ja tarvittaesssa asiakkaalle. Tarkista [Viestintäsuunnitelma]() |
+| RIS01 | A team member contracts the flu |  S3 | | Inform to project manager. |
 | RISXX | | | | |
 | RISXX | | | | |
 | RISXX | | | | |
@@ -18,7 +18,7 @@
 | S1 | Serious problem | | 
 | S2 | | | 
 | S3 | | | 
-| S4 | | | 
+| S4 | Small problem  | | 
 | S5 | No harm but is monitored | | 
 
 ## Esimerkkejä todellisesta elämästä
