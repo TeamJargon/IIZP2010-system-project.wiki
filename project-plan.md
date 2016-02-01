@@ -50,7 +50,7 @@ Määritellään työn keskeisin sisältö tässä projektissa; projektin tehtä
 
 ## 1.3 Definition and connections
 
-As the aim is to create a memory enhancing game, it would be advantageous to use many different avenues in terms of human senses. A combination of hearing and sight create more vivid memories than sight or hearing alone would. As the resources for this project are limited, the end product will very likely not include spoken names nor pictures of the drugs.
+As the aim is to create a memory enhancing game, it would be advantageous to use many different avenues in terms of human senses. A combination of hearing and sight create more vivid memories than sight or hearing alone would. As the resources for this project are limited, the end product will very likely not include pictures of the drugs.
 
 The used language will be English, so every student can access and use its merits.
 
@@ -111,13 +111,35 @@ Tukiryhmän tehtävänä on antaa projektiryhmälle sisällöllistä opastusta t
 
 ## 2.2 Responsibilities and decisionmaking process
 
+### Executive committee
+Updates the aims and resources of the project
+
 ### Manager
+Keeps the project group updated with their tasks and prepares presentations for the executive committee
+
+### Tutors
+Keep the project group updated with their available resources
 
 Tähän kirjataan kaikkien projektiorganisaatioon kuuluvien (esim. johtoryhmä, projektipäällikkö, sihteeri, ryhmä, ohjaajat) vastuut sekä päätöksentekoprosessi (esim. projektipäällikkö valmistelee ja esittää johtoryhmän päätettäväksi…).
 
-# 3. Projektin ajalliset tavoitteet	
+# 3. The timetable of the project
+
+The project is supposed to be finished during the IIZP2010 course.
 
 ## 3.1 Segmentation and phasing
+
+The project is divided into different segments, each with its own tasks like documentation, plans, prototype, product etc.
+At the end of each segment a meeting is arranged to preview or review the products of the segment before moving on to the next phase. The executive committee is also updated with the fruits and used resources of the project.
+
+The different segments are the founding, planning, implementation, deployment and ending. 
+
+### Founding
+The founding of the project includes building up the project group, appointing titles and building the focus chain.
+
+### Planning
+Planning includes a feasibility study, JATKA TÄSTÄ
+
+
 
 Projektin osittamisella tarkoitetaan projektin jakamista selkeisiin osakokonaisuuksiin ja niitä vastaaviin toteutuskokonaisuuksiin (osaprojekteihin, vaiheisiin, tehtäväkokonaisuuksiin ja tehtäviin). Tutkimus- ja kehitysprojektien etenemiselle on tyypillistä lopputuloksen muodostuminen ja tavoitteen tarkentuminen vaihe vaiheelta. Projektin osituksen tulee perustua tähän lähtökohtaan (koskee myös IT-instituutin opiskelijaprojekteja). 
 Projektin elinkaari jaetaan erityyppisiin vaiheisiin. Kussakin vaiheessa tuotetaan määrätyt tuotteet, kuten selvitys, suunnitelmat, prototyyppi, laite jne. Kunkin vaiheen loppuun sovitaan arviointi, hyväksyntä tai katselmointi ennen seuraavaan vaiheeseen etenemistä.
