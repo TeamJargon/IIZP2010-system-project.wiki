@@ -25,6 +25,7 @@ This document specifies the requirements of the game. This is a living document,
 ### Short product description / customer story
 
 The product is a learning game where you should be able to identify the active substance from the most important drugs.
+
 Customer story goes like this: Students of JAMK School of Health & Social Studies have to learn to identify the active substance from different drugs. However, it is difficult and boring to identify it from the long description so they wanted a learning game to make the studying process easier and more fun.
 
 ### Client
