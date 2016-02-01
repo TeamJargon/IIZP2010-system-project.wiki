@@ -161,6 +161,12 @@ ohjelmiston osa-alueita/lohkoja?
 
   * Responsive design
 
+### Difficulty
+
+  * All difficulty levels have the same functionality
+  * Easy difficulty level has only the most important drugs
+  * Hard difficulty level has wider amount of drugs that are not so common
+
 ## Use Cases
 
 ### Tärkeimmät käyttötapaukset kuvana
