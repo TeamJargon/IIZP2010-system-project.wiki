@@ -145,13 +145,9 @@ ohjelmiston osa-alueita/lohkoja?
 
   * **IMPORTANT**: identify the amount of the active substance in the drug :heavy_exclamation_mark:
 
-### Ominaisuus 3
+### Number of drugs in the database
 
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Prototyyppi näkymä?
-  * Testauksessa huomioitavaa
+  * **IMPORTANT**: 100-200 most important drugs :heavy_exclamation_mark:
 
 ### Ominaisuus 4
 
