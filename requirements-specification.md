@@ -22,10 +22,10 @@ Table of Contents coming soon...
 This document specifies the requirements of the game. This is a living document, meaning that it is continually edited and updated.
 
 
-### Lyhyt tuote/palvelukuvaus/asiakastarina
+### Short product description / customer story
 
-  * Mitä määritetyltä palvelulta odotetaan? lyhyesti
-  * Asiakastarina
+  * What is expected of the product? 
+  * Customer story...
 
 ### Tilaaja
 
