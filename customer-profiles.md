@@ -34,7 +34,7 @@ Potential customer, difficulty level 2
 
 ### Tools:
 
-Can do basic stuff on computer like write documents with Word. Has some experience with medical programs during her internship at the hospital.
+Can do basic stuff on computer like write documents with Word. Has some experience with medical software during her internship at the hospital.
 
 
 
@@ -54,4 +54,4 @@ Potential customer, difficulty level 3
 
 ### Tools:
 
-Can do basic stuff on computer like write documents with Word. Has lots of experience with medical programs at the hospital.
+Can do basic stuff on computer like write documents with Word. Has lots of experience with medical software at the hospital.
