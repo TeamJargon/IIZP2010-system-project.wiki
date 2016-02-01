@@ -33,7 +33,7 @@ The client is JAMK School of Health & Social Studies and Niilo Kuokkanen is our 
 
 ### Supplier
 
-The supplier is JAMK's IT Unit.
+The supplier is JAMK ICT Institute.
 
 ### Timetable
 
