@@ -3,7 +3,7 @@
 | RISK ID |	Description | Stability | Who Handles | How to proceed |
 |:----|:----|:----|:----|:----|:----|
 | RIS01 | A team member contracts the flu |  S3 | | Inform to project manager. |
-| RISXX | Specifications do not meet the needs of users | S3 | | |
+| RIS02 | Specifications do not meet the needs of users | S3 | | |
 | RISXX | | | | |
 | RISXX | | | | |
 | RISXX | | | | |
@@ -17,7 +17,7 @@
 |:----:|:----:|:----:|
 | S1 | Serious problem | | 
 | S2 | | | 
-| S3 | | | 
+| S3 | Medium problem | | 
 | S4 | Small problem  | | 
 | S5 | No harm but is monitored | | 
 
