@@ -29,12 +29,11 @@ Customer story...
 
 ### Client
 
-The client is JAMK's welfare unit and Niilo XXX is our contact from there.
+The client is JAMK's Welfare Unit and Niilo XXX is our contact from there.
 
-### Toimittaja
+### Supplier
 
-  * Kuka on toimittaja, yhteistiedot ?
-  * Jos tiedot on projektisuunnitelmassa, niin linkit tänne!
+The supplier is JAMK's IT Unit.
 
 ### Aikataulu
 
