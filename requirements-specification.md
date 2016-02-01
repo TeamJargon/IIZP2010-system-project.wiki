@@ -155,17 +155,17 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Symptoms
 
-  * Which drug to give to specific symptoms?
-
-### Works on all devices 
-
-  * Responsive design
+  * Which drug to prescribe to specific symptoms?
 
 ### Difficulty
 
   * All difficulty levels have the same functionality
   * Easy difficulty level has only the most important drugs
   * Hard difficulty level has wider amount of drugs that are not so common
+
+### Works on all devices 
+
+  * Responsive design
 
 ## Use Cases
 
