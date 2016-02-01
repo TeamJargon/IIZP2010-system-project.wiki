@@ -7,11 +7,11 @@ background and baselines, aims and tasks, definition and connections, result
 
 2. Project organization
 
-Introduction of the organization, responsibilities and decisionmaking
+Introduction of the organization, responsibilities and decision making
 
 3. Phases of the project and financial aims
 
-Each task in its entirety, segmenting and phasing, stretch results, timetables and resourceplanning, budget
+Each task in its entirety, segmenting and phasing, stretch results, timetables and resource planning, budget
 
 4. Quality control
 
@@ -27,22 +27,34 @@ Product delivery, upkeep, documentation, archiving, end report, official ending 
 
 ## 1 Description of the project and end product
 
-"This document describes the aims, background, tasks, phases, resources and organization of the project. Each phase is described at segmentation."
+The idea of the project is to create a proof of concept about a game for learning purposes. The fruits of the project will be used later in the creation of the actual game.
 
 ## 1.1 Background and baselines
 
-The baseline of the project was to develop a product for X for students to improve their medicine recognition skills. The project is being done at the course, System Project IIZP2010, held by JAMK university of applied sciences information technology institute. The objective is often a greater concept than the actual assignment defined for the project.
-<Missä ja mitä on lähdetty kehittämään?>
+The baseline of the project was to develop a proof of concept about a learning game, for the School of Health and Social Studies, for students to improve their medicine recognition skills. The project is being done at the course, System Project IIZP2010, held by JAMK university of applied sciences information technology institute.
 
 ## 1.2 Aims and tasks
 
-Määritellään työn keskeisin sisältö tässä projektissa; projektin tehtävä liittyy projektin kohteessa kuvattuun kokonaisuuteen. 
+The main aim of the project is to create a proof of concept about a game for learning purposes.
+The game will include varying amounts of medication, depending on set difficulty level. The agent of the medicine must be connected with the product name.
+LISÄÄ TEKSTIÄ TÄHÄN SISÄLLÖSTÄ 
+
+If the proof of concept is valid, it will be used in the creation of the actual game.
+The game is supposed to be 
+
+Määritellään työn keskeisin sisältö tässä projektissa; projektin tehtävä liittyy projektin kohteessa kuvattuun kokonaisuuteen.
 < Mitä aiotaan tehdä?> / < Mitä toimintaa aiotaan kehittää ja miten?>
 < Visio tulevasta tilasta> / < Mikä on tuotettava lopputulos (konkreettinen)?> / < Mitkä ovat osa- tai välitulokset?>
 < Kenelle tulos tuotetaan?>
 ”Projektiryhmän tehtävänä on pitää eri tahot tietoisina projektin tilanteesta. Kunkin vaiheen päätyttyä laaditaan vaiheraportti, jonka avulla johtoryhmälle tiedotetaan projektin edistymisestä.”
 
 ## 1.3 Definition and connections
+
+As the aim is to create a memory enhancing game, it would be advantageous to use many different avenues in terms of human senses. A combination of hearing and sight create more vivid memories than sight or hearing alone would. As the resources for this project are limited, the end product will very likely not include spoken names nor pictures of the drugs.
+
+The used language will be English, so every student can access and use its merits.
+
+
 
 Täsmennetään projektin tehtävää rajaamalla ulkopuolelle jäävät osat kohteena olevasta järjestelmästä tai kokonaishankkeesta. Erikseen on syytä kuvata myös tehtävän suorittamista merkittävästi rajoittavat ulkoiset tekijät.
 Tässä myös täsmennetään ne tehtäväkokonaisuudet, jotka nyt tehtävään osioon tulevat vielä todennäköisesti jossain vaiheessa liittymään, mutta joita ei tämän projektin puitteissa kuitenkaan tulla toteuttamaan. Tyypillisiä tällaisia tehtäviä voisivat olla mm. käyttöympäristön rakentaminen ja koulutus. Muina rajauksina voisi olla esim. ohjelmiston käyttöliittymässä käytettävä kieli.
@@ -54,9 +66,14 @@ Huom.: Projektiopintojakson aikana toteutettavalla projektilla ei saisi olla tiu
 
 ## 1.5 Terms and definitions
 
+Preview is a procedure for checking if the target is headed the right way. 
+Review is a procedure for checking out a supposedly complete product.  
+
 Tässä kappaleessa esitellään projektisuunnitelmassa esiintyvät määritelmät, termit ja lyhenteet. Esimerkiksi eri projekteissa saattaa sanoilla "tarkastus" ja "katselmointi" olla eri merkitys ja tämä voi aiheuttaa väärinkäsityksiä. Joskus saattaa olla paikallaan sopia eri nimityksiä ryhmän tarkastuksille (oma sisäinen, asiakkaan kanssa, opintojakson suuntaan). Lyhenteet kannattaa avata alkuperäiskielelle ja lisätä lyhyt kuvaus suomeksi. Esimerkiksi CASE = Computer aided software engineering, tietokoneavusteinen systeemityö.
 
 # 2. The project organization
+
+
 
 ## 2.1 Organization introduction
 
@@ -65,24 +82,36 @@ The project organization includes five students from JAMK university of applied 
 
 Project group
 
-Add contact information here!
+* Manager, Executive, Janne Möttölä, H8244@student.jamk.fi
+* Expert, Sami Autio, H8543@student.jamk.fi
+* Completer, Aleksi Tommila, H8951@student.jamk.fi
+* Innovator, Joonas Lähteinen, H8306@student.jamk.fi
+* Analyst, Aleksi Vuorela, H8346@student.jamk.fi
 
-Manager, Executive, Janne Möttölä
-Expert, Sami Autio
-Completer, Aleksi Tommila
-Innovator, Joonas Lähteinen
-Analyst, Aleksi Vuorela
+LIITE PROJEKTIRYHMÄN YHTEYSTIEDOISTA
 
 Tässä kappaleessa esitellään varsinaisen projektiryhmän jäsenet ja yhteystiedot liitteenä (esimerkiksi sähköposti ja puhelinnumero) sekä projektipäällikön ja sihteerin toimikaudet.
 ”Projektiryhmä suorittaa johtoryhmän projektille asettamat tehtävät käytettävissä olevien resurssien puitteissa. Projektin aikana ryhmän päällikön ja sihteerin roolit kiertävät ryhmän sisällä siten, että jokainen ryhmän jäsen toimii kerran kummassakin roolissa.”
 
 Executive committee
 
+The executive committee will include chosen members of the project organization, tutors and the employer. If need be, the commitee meetings may be included with other persons, like experts. 
+
+LIITE KOMITEAN HENKILÖISTÄ
+
+Support group
+
+The task of the purpose group is to guide the project group in their tasks.
+
+LIITE TUKIRYHMÄN HENKILÖISTÄ
+
 ”Johtoryhmän muodostavat siihen valitut projektiryhmän, ohjaajien ja toimeksiantajan edustajat. Johtoryhmän kokouksiin voidaan tarvittaessa kutsua myös muita henkilöitä, esim. asiantuntijoita. Johtoryhmän kokoonpano on esitelty projektisopimuksen liitteessä <X>.” 
 Tukiryhmä
 Tukiryhmän tehtävänä on antaa projektiryhmälle sisällöllistä opastusta tehtävän suorittamiseksi. Kappaleessa tulee esitellä projektin muut sidosryhmät (asiakas, ulkopuoliset konsultit, jne.) henkilötasolla. Asiakkaan mukana olevista henkilöistä tulee mainita ainakin nimi, yhteystiedot, toimenkuva sekä rooli projektissa.
 
 ## 2.2 Responsibilities and decisionmaking process
+
+### Manager
 
 Tähän kirjataan kaikkien projektiorganisaatioon kuuluvien (esim. johtoryhmä, projektipäällikkö, sihteeri, ryhmä, ohjaajat) vastuut sekä päätöksentekoprosessi (esim. projektipäällikkö valmistelee ja esittää johtoryhmän päätettäväksi…).
 
