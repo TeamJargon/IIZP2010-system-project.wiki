@@ -7,7 +7,7 @@
 
 ## 28.1.2016
 
-  * Done: questions for the client prepared, translation started
+  * Done: questions for the client prepared, translation started, all Focus-tools have been set up
   * Now: interview the client
   * Next: more documents...
   * Problems: none so far
