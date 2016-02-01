@@ -66,8 +66,6 @@ Stakeholders (esimerkkejä)
 * Bad Man, kiusantekijä
 * Snake Consulting Oy, kilpailija
 
-Identified Customer Profiles
-
 ## Customer Profiles
 
 Esimerkkejä! korvatkaa
