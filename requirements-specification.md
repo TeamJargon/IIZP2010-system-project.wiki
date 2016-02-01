@@ -1,6 +1,6 @@
 ## "Drug identification game" requirements specification
 
-Document version number 0.1
+Document version number 1.31
 
 ### Material classification
 
