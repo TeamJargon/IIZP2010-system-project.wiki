@@ -76,17 +76,13 @@ Millaisiin osa-alueiseiin voidaan ohjelmisto/palvelu voidaan jakaa.
 
 Onko olemassa erilaisia tuoteversioita eri ympäristöihin, mitä?
 
-  * Työpöytäversio ?
-  * Mobiiliversio ?
-  * Kenttäversio  
+There is only one version of the product which works on all platforms because the game runs on web browser. The design of the web page is responsive so it works on all screen sizes.
 
-ohjelmiston osa-alueita/lohkoja?
+Different sections of the software:
 
-  * Hallintapaneeli ?
-  * Tietokanta-palvelut ?
-  * Käyttöliittymät ?
-  * Autentikointi ?
-  * Laskutus ?
+  * UI
+  * Database
+
 
 ## Customer Journey Maps
 
