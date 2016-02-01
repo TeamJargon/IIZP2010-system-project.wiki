@@ -27,10 +27,9 @@ This document specifies the requirements of the game. This is a living document,
   * What is expected of the product? 
   * Customer story...
 
-### Tilaaja
+### Client
 
-  * Kuka on tilaaja, yhteistiedot ?
-  * Jos tiedot on projektisuunnitelmassa, niin linkit tänne!
+The client is JAMK's welfare unit and Niilo XXX is our contact from there.
 
 ### Toimittaja
 
