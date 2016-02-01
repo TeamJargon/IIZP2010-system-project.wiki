@@ -29,13 +29,13 @@ Customer story...
 
 ### Client
 
-The client is JAMK's Welfare Unit and Niilo XXX is our contact from there.
+The client is JAMK School of Health & Social Studies and Niilo Kuokkanen is our contact from there.
 
 ### Supplier
 
 The supplier is JAMK's IT Unit.
 
-### Aikataulu
+### Timetable
 
   * Mitä alustavasti tullaan tekemään ja milloin ?
   * Kannattaa viedä osaksi projektisuunnitelmaa ?
