@@ -37,12 +37,10 @@ The supplier is JAMK ICT Institute.
 
 ### Timetable
 
-  * Mitä alustavasti tullaan tekemään ja milloin ?
-  * Kannattaa viedä osaksi projektisuunnitelmaa ?
 
-| Etappi | Alkaa | Loppuu | | | 
+| Leg | Starts | Ends | | | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|
-| Profiiliasiakastapaamiset | 1.2.2017 | 12.2.2017 |  | P3 |
+| Profile Client Meetings | 1.2.2017 | 12.2.2017 |  | P3 |
 | Sidosryhmä tapaaminen | 13.2.2017 | |  | P4 |
 | Esi-katselmointi | 25.2.2017 | |  | P1 |
 | Vaatimusmäärittely luovutetaan | 28.2.2017 | 12.2.2017 |  | P1 |
