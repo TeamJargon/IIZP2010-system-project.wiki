@@ -24,8 +24,8 @@ This document specifies the requirements of the game. This is a living document,
 
 ### Short product description / customer story
 
-  * What is expected of the product? 
-  * Customer story...
+The product is a learning game where you should be able to indentify the most important drugs.
+Customer story...
 
 ### Client
 
