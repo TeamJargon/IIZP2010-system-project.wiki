@@ -323,17 +323,7 @@ Toiminnallisuudet ja toteuttamisjärjestys
 
 ### Prioritizing
 
-
-  * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
-
-
-## Standards and sources
-
-  * ISTQB
-  * IPMA
-  * etc..
-
-
+How to read the tables: P1 = Most important, P3 = Essential, P5 = Trivial
 
 ## Sources
 
