@@ -1,5 +1,4 @@
-## "Drug identification game"
-requirements specification
+## "Drug identification game" requirements specification
 
 Dokumentin versionumero X.Y
 
