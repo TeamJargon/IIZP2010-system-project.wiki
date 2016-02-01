@@ -1,28 +1,26 @@
 ## "Drug identification game" requirements specification
 
-Dokumentin versionumero X.Y
+Document version number 0.1
 
-### Materiaalin luokittelu
+### Material classification
 
-Salattu/Julkinen
+Public
 
-### Oikeudet
+### Rights
 
-Kuka omistaa dokumentin?
-
-
-
-## Sisältö
-
-Sisällysluettelo ?
+This document is owned by Team Jargon.
 
 
-## Johdatus
 
-  * Mikä on tämän dokumentin tehtävä? 
-  * Mihin se liittyy ? 
-  * Tärkeätä tietää
-  * Oleellista lukijalle ?
+## Contents
+
+Table of Contents coming soon...
+
+
+## Introduction
+
+This document specifies the requirements of the game. This is a living document, meaning that it is continually edited and updated.
+
 
 ### Lyhyt tuote/palvelukuvaus/asiakastarina
 
