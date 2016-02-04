@@ -62,14 +62,14 @@ Huom.: Projektiopintojakson aikana toteutettavalla projektilla ei saisi olla tiu
 
 ## 1.4 Rights
 
-”Eri osapuolten oikeudet on määritelty projektisopimuksessa.” Ellei erillisessä sopimuksessa ole kerrottu oikeuksista työn tuloksiin, tulee ne ilmaista esim. tässä projektisuunnitelmassa. 
+The rights are defined in the project contract.
 
 ## 1.5 Terms and definitions
 
-Preview is a procedure for checking if the target is headed the right way. 
-Review is a procedure for checking out a supposedly complete product.  
-
-Tässä kappaleessa esitellään projektisuunnitelmassa esiintyvät määritelmät, termit ja lyhenteet. Esimerkiksi eri projekteissa saattaa sanoilla "tarkastus" ja "katselmointi" olla eri merkitys ja tämä voi aiheuttaa väärinkäsityksiä. Joskus saattaa olla paikallaan sopia eri nimityksiä ryhmän tarkastuksille (oma sisäinen, asiakkaan kanssa, opintojakson suuntaan). Lyhenteet kannattaa avata alkuperäiskielelle ja lisätä lyhyt kuvaus suomeksi. Esimerkiksi CASE = Computer aided software engineering, tietokoneavusteinen systeemityö.
+A sprint is a weeks worth of work.
+A stage is a set of sprints. 
+A preview is a procedure for checking if the target is headed the right way. 
+A review is a procedure for checking out a supposedly completed part of the project, or the whole project.
 
 # 2. The project organization
 
@@ -78,7 +78,6 @@ Tässä kappaleessa esitellään projektisuunnitelmassa esiintyvät määritelm�
 ## 2.1 Organization introduction
 
 The project organization includes five students from JAMK university of applied sciences information technology institute, course tutors and the representatives of the employer.
-”Projektin organisaation kuuluu” <kolme> ”Jyväskylän ammattikorkeakoulun IT-instituutin opiskelijaa, projektiryhmän ohjaajat sekä toimeksiantajan edustajat. Organisaatiokaavio on esitetty liitteessä 1.”
 
 Project group
 
@@ -95,7 +94,13 @@ Tässä kappaleessa esitellään varsinaisen projektiryhmän jäsenet ja yhteyst
 
 Executive committee
 
-The executive committee will include chosen members of the project organization, tutors and the employer. If need be, the commitee meetings may be included with other persons, like experts. 
+The executive committee will include chosen members of the project organization, tutors and the employer. If need be, the commitee meetings may be included with other persons, like experts.
+
+* Janne Möttölä, Manager
+* Matti Mieskolainen, Tutor
+* Marko Rintamäki, Tutor
+* Pertti Anttinen, Tutor
+* Asiakas
 
 LIITE KOMITEAN HENKILÖISTÄ
 
@@ -106,8 +111,15 @@ The task of the purpose group is to guide the project group in their tasks.
 LIITE TUKIRYHMÄN HENKILÖISTÄ
 
 ”Johtoryhmän muodostavat siihen valitut projektiryhmän, ohjaajien ja toimeksiantajan edustajat. Johtoryhmän kokouksiin voidaan tarvittaessa kutsua myös muita henkilöitä, esim. asiantuntijoita. Johtoryhmän kokoonpano on esitelty projektisopimuksen liitteessä <X>.” 
-Tukiryhmä
-Tukiryhmän tehtävänä on antaa projektiryhmälle sisällöllistä opastusta tehtävän suorittamiseksi. Kappaleessa tulee esitellä projektin muut sidosryhmät (asiakas, ulkopuoliset konsultit, jne.) henkilötasolla. Asiakkaan mukana olevista henkilöistä tulee mainita ainakin nimi, yhteystiedot, toimenkuva sekä rooli projektissa.
+
+Support group
+
+The task of the support group is to give the project group advice to complete their tasks.
+
+* Matti Mieskolainen, Tutor
+* Marko Rintamäki, Tutor
+* Pertti Anttinen, Tutor/Expert
+* Asiakkaan edustajat
 
 ## 2.2 Responsibilities and decisionmaking process
 
@@ -118,27 +130,35 @@ Updates the aims and resources of the project
 Keeps the project group updated with their tasks and prepares presentations for the executive committee
 
 ### Tutors
-Keep the project group updated with their available resources
+Keep the project group updated with their available resources and answer project-related questions
 
-Tähän kirjataan kaikkien projektiorganisaatioon kuuluvien (esim. johtoryhmä, projektipäällikkö, sihteeri, ryhmä, ohjaajat) vastuut sekä päätöksentekoprosessi (esim. projektipäällikkö valmistelee ja esittää johtoryhmän päätettäväksi…).
+### Project group
+Produce a product.
 
 # 3. The timetable of the project
 
 The project is supposed to be finished during the IIZP2010 course.
 
-## 3.1 Segmentation and phasing
+## 3.1 Segmentation and phasing, sprints and stages
 
-The project is divided into different segments, each with its own tasks like documentation, plans, prototype, product etc.
-At the end of each segment a meeting is arranged to preview or review the products of the segment before moving on to the next phase. The executive committee is also updated with the fruits and used resources of the project.
+The project is divided into different stages and sprints, each with its own tasks like documentation, plans, prototype, product etc. At the end of each sprint a meeting is arranged to preview or review the products of the segment before moving on to the next sprint. The executive committee is also updated with the fruits and used resources of the project at the end of each stage.
 
-The different segments are the founding, planning, implementation, deployment and ending. 
+In each sprint the aims and/or the tasks may be updated depending on newly discovered methods or new requirements set by the employer. The different segments are the founding, planning, implementation, deployment and ending.
 
 ### Founding
-The founding of the project includes building up the project group, appointing titles and building the focus chain.
+Includes building up the project group, appointing titles and building the focus chain.
 
 ### Planning
-Planning includes a feasibility study, JATKA TÄSTÄ
+Includes researching baselines and resources, a feasibility study, collecting user stories, estimating timetables.
 
+### Implementation
+Includes coding, reworking, coding, reworking, coding...
+
+### Testing
+Includes deployment and reworking aspects that need polishing.
+
+### Ending
+Includes end documentation and product delivery.
 
 
 Projektin osittamisella tarkoitetaan projektin jakamista selkeisiin osakokonaisuuksiin ja niitä vastaaviin toteutuskokonaisuuksiin (osaprojekteihin, vaiheisiin, tehtäväkokonaisuuksiin ja tehtäviin). Tutkimus- ja kehitysprojektien etenemiselle on tyypillistä lopputuloksen muodostuminen ja tavoitteen tarkentuminen vaihe vaiheelta. Projektin osituksen tulee perustua tähän lähtökohtaan (koskee myös IT-instituutin opiskelijaprojekteja). 
@@ -157,6 +177,8 @@ Lopetus p.k.vvvv – p.k.vvvv (X h)
 Lopettamisvaiheen tuloksena on projektin loppuraportti.”
 
 # 4. Quality control
+
+The quality is controlled by weekly scrum meetings and  JATKA TÄSTÄ
 
 Projektissa sovellettavat työmenetelmät, välineet, ohjeet ja standardit
 Tässä kappaleessa luetellaan kaikki käytettävät menetelmät, työkalut ja standardit versionumeroineen. Usein toimeksiantajalla on jokin menetelmä, jota projektiryhmän olisi syytä noudattaa. Toimeksiantaja voi määrittää myös noudatettavat dokumenttien ulkoasustandardit. Muussa tapauksessa projektiryhmä räätälöi IT-instituutin tarjoamista mallipohjista itselleen soveltuvan ja toimeksiantajan hyväksymän mallin.
