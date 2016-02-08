@@ -215,10 +215,17 @@ Documents will be archived in the project wiki.
 ## 4.5 Reviewing procedure
 
 Luetellaan ja alustavasti aikataulutetaan projektin tuloskatselmukset laaditun toteutussuunnitelman pohjalta. Esitetään luettelomaisesti, mitä katselmuksia pidetään, alustava ajankohta, käsiteltävät asiat, osallistujat sekä käytännöt katselmointimateriaalin toimittamisesta (mitä, milloin, miten).
+MITÄ TÄHÄN
 
 ## 4.6 Plans suplementing the project plan
 
-Tässä kohdassa mainitaan, mitä täydentäviä suunnitelmia on käytettävissä tai aiotaan projektin kuluessa laatia (esim. viestintä-, riskienhallinta-, testaus- ja käyttöönottosuunnitelma).
+* Communication plan
+* Risk Management Plan
+* Project Contract
+* Requirement Specification
+* Test Plan
+* Technical Specification
+* User guide
 
 ##4.7 Review- and update dates for plans
 
