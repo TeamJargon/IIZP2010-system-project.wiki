@@ -1,6 +1,6 @@
 ## "Drug identification game" requirements specification
 
-Document version number 1.49
+Document version number 1.50
 
 ### Material classification
 
@@ -45,10 +45,10 @@ The supplier is JAMK Institute of Information Technology.
 
 | Leg | Starts | Ends | | | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|
-| Profile Client meetings | 1.2.2017 | 12.2.2017 |  | P3 |
-| Stakeholder meeting | 13.2.2017 | |  | P4 |
-| Pre-review | 25.2.2017 | |  | P1 |
-| Requirements specification handed over | 28.2.2017 | 12.2.2017 |  | P1 |
+| Profile Client meetings | 1.2.2017 | 12.2.2017 |
+| Stakeholder meeting | 13.2.2017 |
+| Pre-review | 25.2.2017 |
+| Requirements specification handed over | 28.2.2017 | 12.2.2017 |
 
 ## Stakeholders and customers
 
@@ -172,11 +172,6 @@ Features and order of implementation
   * **Game logic:** Difficulty levels (easy, medium, hard) - If there is time left
   * **UI:** Works on all devices and screen sizes - If there is time left
   * **UI:** Cool UI - If there is time left
-
-
-### Prioritizing
-
-How to read the tables: P1 = Most important, P3 = Essential, P5 = Trivial
 
 ## Sources
 
