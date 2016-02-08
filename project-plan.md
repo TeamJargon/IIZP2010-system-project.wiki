@@ -86,7 +86,7 @@ The executive committee will include chosen members of the project organization,
 * Matti Mieskolainen, Tutor
 * Marko Rintamäki, Tutor
 * Pertti Anttinen, Tutor
-* Asiakas
+* Niilo Kuokkanen, Employer
 
 LIITE KOMITEAN HENKILÖISTÄ
 
