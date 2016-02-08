@@ -141,9 +141,9 @@ The project is supposed to be finished during the IIZP2010 course.
 
 ## 3.1 Segmentation and phasing, sprints and stages
 
-The project is divided into different stages and sprints, each with its own tasks like documentation, plans, prototype, product etc. At the end of each sprint a meeting is arranged to preview or review the products of the segment before moving on to the next sprint. The executive committee is also updated with the fruits and used resources of the project at the end of each stage.
+The project is divided into different stages, that consist of week-long sprints, each with its own tasks like documentation, plans, prototype, finalization etc. At the end of each sprint a meeting is arranged to preview or review the products of the segment before moving on to the next sprint. The executive committee is also updated with the fruits and used resources of the project at the end of each stage.
 
-In each sprint the aims and/or the tasks may be updated depending on newly discovered methods or new requirements set by the employer. The different segments are the founding, planning, implementation, deployment and ending.
+In each sprint the aims and/or the tasks may be updated depending on newly discovered methods or new requirements set by the employer. The different segments are the founding, planning, implementation, deployment and ending. 
 
 ### Founding
 Includes building up the project group, appointing titles and building the focus chain.
@@ -161,42 +161,55 @@ Includes deployment and reworking aspects that need polishing.
 Includes end documentation and product delivery.
 
 
-Projektin osittamisella tarkoitetaan projektin jakamista selkeisiin osakokonaisuuksiin ja niitä vastaaviin toteutuskokonaisuuksiin (osaprojekteihin, vaiheisiin, tehtäväkokonaisuuksiin ja tehtäviin). Tutkimus- ja kehitysprojektien etenemiselle on tyypillistä lopputuloksen muodostuminen ja tavoitteen tarkentuminen vaihe vaiheelta. Projektin osituksen tulee perustua tähän lähtökohtaan (koskee myös IT-instituutin opiskelijaprojekteja). 
-Projektin elinkaari jaetaan erityyppisiin vaiheisiin. Kussakin vaiheessa tuotetaan määrätyt tuotteet, kuten selvitys, suunnitelmat, prototyyppi, laite jne. Kunkin vaiheen loppuun sovitaan arviointi, hyväksyntä tai katselmointi ennen seuraavaan vaiheeseen etenemistä.
-Projekti jaetaan vaiheisiin, joiden päättyessä johtoryhmälle raportoidaan vaiheen tulokset ja käytetyt resurssit. Tietojärjestelmäprojekti jakautuu tyypillisesti seitsemään vaiheeseen: perustaminen, esitutkimus, analyysi, suunnittelu, toteutus, testaus ja lopettaminen. Joskus esitutkimus on oma projektinsa, joskus analyysi sisällytetään suunnitteluun jne. Usein edetään inkrementaalisesti eli ensin suunnitellaan ja toteutetaan yksi asia kokonaisuudessaan ennen kuin edetään seuraavaan asiakokonaisuuteen. Ei ole yhtä ainutta ”oikeaa” vaihejakoa, mutta jos toimeksiantajalla on oma menetelmänsä (esim. OMT++) ja siihen liittyvät mallipohjat, niin opiskelijaprojekteissa käytetään ensisijaisesti niitä.
-< Mitä vaiheita projekti sisältää? (Lyhyt kuvaus kustakin) => Mitä tuloksia kustakin vaiheesta syntyy? >
-”Kaikista vaiheista tullaan laatimaan etukäteen vaihesuunnitelmat, joiden avulla tulevaan vaiheeseen pyritään valmistautumaan mahdollisimman hyvin. Kunkin vaiheen päätyttyä laaditaan vaiheraportti, jossa käydään läpi suunnitelmien toteutuminen ja vaiheen eteneminen.”
-Seuraavassa käydään jokainen vaihe, niiden vaatimat aikaresurssit ja tulokset läpi lyhyesti. Vaiheet ja niiden tehtävät kuvataan tarkemmin vaihesuunnitelmissa. Parhaillaan meneillään olevasta vaiheesta tulee olla tiedossa tarkasti kuka tekee ja kuinka paljon työtä tämän vaiheen tehtävien suorittamiseksi. Myöhempien vaiheiden työmääräarviot voidaan esittää alkuvaiheessa karkealla tasolla, jota sitten projektin edetessä tarkennetaan yksityiskohtaiselle tasolle. Tämä tapahtuu jokaisen vaiheen lopussa, jolloin suunnitellaan tarkemmin seuraava vaihe.
-Huom.: Seuraavassa on esitetty käynnistys- ja lopetusvaiheet. Kaikista projektin vaiheista, niiden kestoista ja työmääristä laaditaan myös nk. Gantt-kaavio (liitteenä), jossa näkyy myös vaiheiden väliset riippuvuudet ja tärkeimmät etapit (esim. johtoryhmän kokouspäivämäärät).
-Käynnistys p.k.vvvv – p.k.vvvv (X h)
-Projektin käynnistämiseen kuuluu olennaisesti projektisuunnittelu ja suunnitteludokumenttien laatiminen sekä yhteydenpitokäytänteiden luominen toimeksiantajayrityksen kanssa. Vaiheen aikana tehdään esim. ryhmän webbisivut, tutustutaan tarkemmin toimeksiantoon, aloitetaan kohdealueeseen perehtyminen ja laaditaan projektisuunnitelma yhteistyössä toimeksiantajan edustajien kanssa. Vaiheen aikana muodostetaan johtoryhmä, pidetään 1. johtoryhmän kokous sekä allekirjoitetaan projektisopimus.
-”Vaiheen tuloksia ovat ryhmän imagon (nimi, logo ym.) luominen, webbisivut tms. sekä projektisopimus liitteineen.”
-<Tähän oman projektinne vaiheet ja tehtävät>
-Lopetus p.k.vvvv – p.k.vvvv (X h)
-”Lopettamisvaihe sisältää projektin päättämiseen liittyvät toimenpiteet. Vaiheen aikana projektiryhmä laatii projektin loppuraportin ja esityksen johtoryhmälle. Vaiheen aikana luovutetaan projektin tulos toimeksiantajalle, pidetään viimeinen johtoryhmän kokous viikolla X sekä puretaan projektin organisaatio.”
-Lopettamisvaiheen tuloksena on projektin loppuraportti.”
-
 # 4. Quality control
 
-The quality is controlled by weekly scrum meetings and  JATKA TÄSTÄ
+The quality is controlled by weekly scrum meetings with the executive committee and project group.
+The following tools are used to keep the group focused and effective in their tasks.
 
-Projektissa sovellettavat työmenetelmät, välineet, ohjeet ja standardit
-Tässä kappaleessa luetellaan kaikki käytettävät menetelmät, työkalut ja standardit versionumeroineen. Usein toimeksiantajalla on jokin menetelmä, jota projektiryhmän olisi syytä noudattaa. Toimeksiantaja voi määrittää myös noudatettavat dokumenttien ulkoasustandardit. Muussa tapauksessa projektiryhmä räätälöi IT-instituutin tarjoamista mallipohjista itselleen soveltuvan ja toimeksiantajan hyväksymän mallin.
-Opintojakso asettaa siis tietyt vaatimukset projektin seurantatyökaluille ja raportoinnille, jotka tulee ottaa huomioon. Opintojaksolla ei kuitenkaan pakoteta tiettyä tapaa käyttää työkaluja, joten niiden käytöstä on syytä tehdä suunnitelma tähän kohtaan.
-Projektin tiedon- ja versionhallinnan perusteet tulee selvittää, jotta kaikki projektin sidosryhmät tietävät dokumenttien uusimpien versioiden sijainnin. Projektisuunnitelmasta ja kaikista muistakin projektin keskeisistä dokumenteista tulee useita versioita, joihin pitää lisätä versiohistoria, jotta projektin kehityksen seuraaminen jälkikäteen on mahdollista. Mikäli jokin yksittäinen laite tai ohjelmisto nousee projektin toteutuksen kannalta kriittiseen asemaan, on tälle hyvä nimetä vastuuhenkilö, joka tuntee ko. laitteen tai ohjelmiston ryhmästä parhaiten. Ohessa on lista asioista, jotka kannattaa suunnitella ja dokumentoida: 
+* Trello
+* Slack
+* Github
+* Doorbell.io
+* Circle.ci
+* Heroku
+* NinjaMock
+
 
 ## 4.1 Acceptance methods of complete and incomplete products
 
-Tähän kirjataan se hyväksymismenettely, mikä projektissa on sovittu.
+The executive committee and the project group review and preview the products before moving on.
+
 ## 4.2 Change control
 
-Kuvataan muutosten hallintaproseduuri projektinkäytäntöihin tai projektin tuloksiin liittyvien muutosten osalta. 
+If in an executive committee scrum meeting appears that the project is in need of a new direction, the executive manager will inform the project group. 
 
 ## 4.3 Documentation
 
-Kirjataan minne dokumentit tallennetaan/arkistoidaan, miten ne jaetaan ja kuka on vastuussa eri dokumenteista.
+The documentation responsibilities are divided as evenly as possible, depending on the workload of each person.
+Documents will be archived in the project wiki.
 
 ## 4.4 Risk control
+
+| RISKI ID |	Kuvaus | Vakavuus | Kuka hoitaa | Miten toimitaan |
+|:----|:----|:----|:----|:----|:----|
+| RIS01 | Ryhmän jäsen sairastuu flunssaan |  V3 |  HessuHopo | Ilmoita tiiminvetäjälle ja tarvittaesssa asiakkaalle. Tarkista [Viestintäsuunnitelma]() |
+| RISXX | | | | |
+| RISXX | | | | |
+| RISXX | | | | |
+| RISXX | | | | |
+| RISXX | | | | |
+| RISXX | | | | |
+| RISXX | | | | |
+| RISXX | | | | |
+| RISXX | | | | |
+
+| Vakavuusluokka | kuvaus | Muuta |
+|:----:|:----:|:----:|
+| V1 | Vakava ongelma | | 
+| V2 | | | 
+| V3 | | | 
+| V4 | | | 
+| V5 | Ei haittaa, mutta tarkkailaan | | 
 
 Listataan riskit, arvioidaan niiden vakavuus ja todennäköisyys ja koetetaan miettiä toimenpiteet kuinka vakavimmat/todennäköisimmät riskit voitaisiin ehkäistä jo ennalta. Lisäksi olisi hyvä olla suunnitelma kuinka toimitaan, jos riski toteutuu.
 
@@ -225,7 +238,7 @@ Listaa projektissa sovitut työtilat ja viestintävälineet, palaverikäytäntö
 
 # 6. Ending the project
 
-## 6.1 Delvery and deployment of endproduct
+## 6.1 Delivery and deployment of the endproduct
 
 Projektin lopputuote tulee myös dokumentoida järkevällä tasolla. Osana lopputuotetta saattaa olla asiakkaalle tarjottavaa käyttöönottokoulutusta ja mahdollisesti asennus- tai käyttöönotto­palvelua. Mikäli koulutuksen rooli projektin kannalta on huomattava (esimerkiksi ohjelmiston käyttäjät eivät ole olleet mukana projektissa ja eivät tiedä miten järjestelmä toimii) tulee projektisuunnitelmaan liittää suunnitelma asiakkaalle tarjottavasta koulutuksesta. Lisäksi jos on tarpeen, tulee projektisuunnitelmaan liittää myös asennussuunnitelma ja käyttöönottosuunnitelma.
 
