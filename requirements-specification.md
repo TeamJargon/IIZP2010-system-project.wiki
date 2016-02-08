@@ -14,9 +14,12 @@ This document is owned by Team Jargon.
 
 ## Contents
 
-Table of Contents
-1. [Introduction](#introduction)
-
+1. [Introduction](https://github.com/TeamJargon/IIZP2010-system-project/wiki/requirements-specification#introduction)
+2. [Stakeholders and customers](https://github.com/TeamJargon/IIZP2010-system-project/wiki/requirements-specification#stakeholders-and-customers)
+3. [Features](https://github.com/TeamJargon/IIZP2010-system-project/wiki/requirements-specification#features)
+4. [Use Cases](https://github.com/TeamJargon/IIZP2010-system-project/wiki/requirements-specification#use-cases)
+5. [UI Prototype](https://github.com/TeamJargon/IIZP2010-system-project/wiki/requirements-specification#ui-prototype)
+6. [Release plan](https://github.com/TeamJargon/IIZP2010-system-project/wiki/requirements-specification#release-plan-and-prioritizing)
 
 ## Introduction
 
@@ -61,16 +64,16 @@ The supplier is JAMK Institute of Information Technology.
 
 [Customer Profiles page](https://github.com/TeamJargon/IIZP2010-system-project/wiki/customer-profiles)
 
-## Stakeholder map
+### Stakeholder map
 
 ![](http://i.imgur.com/5mu8X4d.png)
 
-## General Customer Journey
+### General Customer Journey
 
 ![customer journey](http://i.imgur.com/XR9XBbo.png)
 
 
-## Customer Journey Maps
+### Customer Journey Maps
 
 
 ### Customer Journey deployment from different Customer Profiles perspectives
@@ -137,7 +140,7 @@ Different sections of the software:
   * Database
 
 
-# UI prototype
+## UI prototype
 
 
 [NinjaMock demo](http://student.labranet.jamk.fi/~H8346/projekti/)
