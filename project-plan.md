@@ -190,9 +190,9 @@ Documents will be archived in the project wiki.
 
 ## 4.4 Risk control
 
-| RISKI ID |	Kuvaus | Vakavuus | Kuka hoitaa | Miten toimitaan |
+| RISK ID |	Description | Seriousness | Who deals with | How to deal with |
 |:----|:----|:----|:----|:----|:----|
-| RIS01 | Ryhmän jäsen sairastuu flunssaan |  V3 |  HessuHopo | Ilmoita tiiminvetäjälle ja tarvittaesssa asiakkaalle. Tarkista [Viestintäsuunnitelma]() |
+| RIS01 | A group member gets sick |  V3 |  -  | Inform the project manager |
 | RISXX | | | | |
 | RISXX | | | | |
 | RISXX | | | | |
@@ -203,13 +203,13 @@ Documents will be archived in the project wiki.
 | RISXX | | | | |
 | RISXX | | | | |
 
-| Vakavuusluokka | kuvaus | Muuta |
+| Seriousness | Description | Other |
 |:----:|:----:|:----:|
-| V1 | Vakava ongelma | | 
-| V2 | | | 
-| V3 | | | 
-| V4 | | | 
-| V5 | Ei haittaa, mutta tarkkailaan | | 
+| V1 | Serious problem | | 
+| V2 | Large problem | | 
+| V3 | Problem | | 
+| V4 | Slight problem | | 
+| V5 | Not yet a problem, but will be kept an eye on | | 
 
 Listataan riskit, arvioidaan niiden vakavuus ja todennäköisyys ja koetetaan miettiä toimenpiteet kuinka vakavimmat/todennäköisimmät riskit voitaisiin ehkäistä jo ennalta. Lisäksi olisi hyvä olla suunnitelma kuinka toimitaan, jos riski toteutuu.
 
