@@ -13,6 +13,9 @@ Analyst, Aleksi Vuorela, H8346@student.jamk.fi
 #### Executive committee
 
 Employer, Niilo Kuokkanen, niilo.kuokkanen@jamk.fi
+
 Tutor, Marko Rintamäki, marko.rintamaki@jamk.fi
+
 Tutor, Matti Mieskolainen, matti.mieskolainen@jamk.fi
+
 Expert, Pertti Anttinen, pertti.anttinen@jamk.fi
