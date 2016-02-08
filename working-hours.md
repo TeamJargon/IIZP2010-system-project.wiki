@@ -38,7 +38,8 @@
 | Aleksi Vuorela | 28.1.2016 | 2 h | interview with the client |
 | Aleksi Vuorela | 1.2.2016 | 3 h | create requirements specification |
 | Aleksi Vuorela | 8.2.2016 | 3 h | create requirements specification |
-| Total hours | =  | 19/90 h | Estimated total hours 90 h |
+| Aleksi Vuorela | 8.2.2016 | 1 h | finish requirements specification |
+| Total hours | =  | 20/90 h | Estimated total hours 90 h |
 
 ## Joonas Lähteinen
 
