@@ -65,47 +65,20 @@ A review is a procedure for checking out a supposedly completed part of the proj
 
 The project organization includes five students from JAMK university of applied sciences information technology institute, course tutors and the representatives of the employer.
 
+[Project organization info](https://github.com/TeamJargon/IIZP2010-system-project/wiki/Project-organization-info)
+
 Project group
 
-* Manager, Executive, Janne Möttölä, H8244@student.jamk.fi
-* Expert, Sami Autio, H8543@student.jamk.fi
-* Completer, Aleksi Tommila, H8951@student.jamk.fi
-* Innovator, Joonas Lähteinen, H8306@student.jamk.fi
-* Analyst, Aleksi Vuorela, H8346@student.jamk.fi
-
-LIITE PROJEKTIRYHMÄN YHTEYSTIEDOISTA
-
-Tässä kappaleessa esitellään varsinaisen projektiryhmän jäsenet ja yhteystiedot liitteenä (esimerkiksi sähköposti ja puhelinnumero) sekä projektipäällikön ja sihteerin toimikaudet.
-”Projektiryhmä suorittaa johtoryhmän projektille asettamat tehtävät käytettävissä olevien resurssien puitteissa. Projektin aikana ryhmän päällikön ja sihteerin roolit kiertävät ryhmän sisällä siten, että jokainen ryhmän jäsen toimii kerran kummassakin roolissa.”
+The task of the project group is to work as the core of the project and build the game with the support of tutors and experts.
 
 Executive committee
 
 The executive committee will include chosen members of the project organization, tutors and the employer. If need be, the committee meetings may be included with other persons, like experts.
 
-* Janne Möttölä, Manager
-* Matti Mieskolainen, Tutor
-* Marko Rintamäki, Tutor
-* Pertti Anttinen, Tutor
-* Niilo Kuokkanen, Employer
-
-LIITE KOMITEAN HENKILÖISTÄ
-
 Support group
 
 The task of the purpose group is to guide the project group in their tasks.
 
-LIITE TUKIRYHMÄN HENKILÖISTÄ
-
-”Johtoryhmän muodostavat siihen valitut projektiryhmän, ohjaajien ja toimeksiantajan edustajat. Johtoryhmän kokouksiin voidaan tarvittaessa kutsua myös muita henkilöitä, esim. asiantuntijoita. Johtoryhmän kokoonpano on esitelty projektisopimuksen liitteessä <X>.” 
-
-Support group
-
-The task of the support group is to give the project group advice to complete their tasks.
-
-* Matti Mieskolainen, Tutor
-* Marko Rintamäki, Tutor
-* Pertti Anttinen, Tutor/Expert
-* Asiakkaan edustajat
 
 ## 2.2 Responsibilities and decisionmaking process
 
