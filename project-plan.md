@@ -67,17 +67,13 @@ The project organization includes five students from JAMK university of applied 
 
 [Project organization info](https://github.com/TeamJargon/IIZP2010-system-project/wiki/Project-organization-info)
 
-Project group
+####Project group
 
 The task of the project group is to work as the core of the project and build the game with the support of tutors and experts.
 
-Executive committee
+####Executive committee
 
 The executive committee will include chosen members of the project organization, tutors and the employer. If need be, the committee meetings may be included with other persons, like experts.
-
-Support group
-
-The task of the purpose group is to guide the project group in their tasks.
 
 
 ## 2.2 Responsibilities and decisionmaking process
@@ -196,7 +192,7 @@ Changes will be updated in every stage of the project, throughout the project, a
 
 ## 4.8 Project suspension criteria
 
-The project will be terminated regardless of the state of the project and the endproduct handed over to the client, when the course ends. Any usable endproducts or scraps may be used later by JAMK university of applied sciences in other courses, with the support of related product documentation.
+The project will be terminated regardless of the state of the project and the endproduct handed over to the client, when the IIZP2010 course ends. Any usable endproducts or scraps may be used later by JAMK university of applied sciences in other courses, with the support of related product documentation.
 
 # 5. Information mediation, monitoring project progress, project rooms and communication plan 
 
@@ -218,7 +214,7 @@ All plans and specifications will be archived. The employer must clearly define 
 
 ## 6.3 Official ending of the project
 
-The project will end when the period of validity ends. The last deadline is when the course ends, but the product may be finished before if the customer deems it finished.
+The project will end when the period of validity ends. The last deadline is when the IIZP2010 course ends, but the product may be finished before if the customer deems it finished.
 
 KURSSIN LOPPUMISEN PÄIVÄMÄÄRÄ TÄHÄN
 
