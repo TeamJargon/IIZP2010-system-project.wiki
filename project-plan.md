@@ -94,7 +94,7 @@ Tässä kappaleessa esitellään varsinaisen projektiryhmän jäsenet ja yhteyst
 
 Executive committee
 
-The executive committee will include chosen members of the project organization, tutors and the employer. If need be, the commitee meetings may be included with other persons, like experts.
+The executive committee will include chosen members of the project organization, tutors and the employer. If need be, the committee meetings may be included with other persons, like experts.
 
 * Janne Möttölä, Manager
 * Matti Mieskolainen, Tutor
@@ -190,11 +190,11 @@ Documents will be archived in the project wiki.
 
 ## 4.4 Risk control
 
-| RISK ID |	Description | Seriousness | Who deals with | How to deal with |
+| RISK ID | Description | Seriousness | Who deals with | How to deal with |
 |:----|:----|:----|:----|:----|:----|
 | RIS01 | A group member gets sick |  V3 |  -  | Inform the project manager |
-| RISXX | | | | |
-| RISXX | | | | |
+| RIS02 | A group member leaves the group | V5 | - | Inform the project manager |
+| RISXX |  | | | |
 | RISXX | | | | |
 | RISXX | | | | |
 | RISXX | | | | |
@@ -210,10 +210,6 @@ Documents will be archived in the project wiki.
 | V3 | Problem | | 
 | V4 | Slight problem | | 
 | V5 | Not yet a problem, but will be kept an eye on | | 
-
-Listataan riskit, arvioidaan niiden vakavuus ja todennäköisyys ja koetetaan miettiä toimenpiteet kuinka vakavimmat/todennäköisimmät riskit voitaisiin ehkäistä jo ennalta. Lisäksi olisi hyvä olla suunnitelma kuinka toimitaan, jos riski toteutuu.
-
-Liitä seuraava osio tähän mukaan: [Riskienhallinta taulukko](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/riskihallintasuunnitelman-pohja.md)
 
 
 ## 4.5 Reviewing procedure
