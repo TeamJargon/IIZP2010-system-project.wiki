@@ -139,10 +139,7 @@ Different sections of the software:
 # UI prototype
 
 
-### Prototype demonstration
-
-   * Linkit prototyyppi ympäristöön
-   * Tarvittavat tiedot prototyypin tarkasteluun
+[NinjaMock demo](http://student.labranet.jamk.fi/~H8346/projekti/)
 
 
 ## Software architecture
