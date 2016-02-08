@@ -4,6 +4,7 @@
 * [Trello](https://trello.com/b/MTkHQJlJ/clusterfuck)
 * [Slack](https://team-jargon.slack.com/)
 * [JargonApp](http://jargonapp.herokuapp.com/)
+* [UI Mockup](http://student.labranet.jamk.fi/~H8346/projekti/)
 
 ![](http://ceblog.s3.amazonaws.com/wp-content/uploads/2015/05/jargon.jpg)
 
@@ -18,7 +19,7 @@
 | [Communication plan](communication-plan) | Joonas L | | | |
 | [Risk management plan](risk-management-plan) | Sami A | | | |
 | [Project contract](project-contract) | Aleksi T | | | |
-| [Requirements specification](requirements-specification) | Aleksi V | | Nearly done | |
+| [Requirements specification](requirements-specification) | Aleksi V | | Done | |
 | [Technical documentation](technical-documentation) | Sami A | | | |
 | [Instructions & documentation](installation-guide) | ? | | | |
 | [Project checklist](project-checklist) | Aleksi V | | Done | |
