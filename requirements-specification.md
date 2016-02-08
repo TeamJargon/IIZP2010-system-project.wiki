@@ -89,17 +89,6 @@ Different sections of the software:
 * Hard for Customer Profile 3
 
 
-### Asiakaspolku tuotteen takuukorjaus [asiakasprofiili_2] näkökulmasta
-
-* lorem ipsum
-* Blue Print-kuva ?
-
-### Asiakaspolku tuotten uudelleenasennus [asiakasprofiili_3] näkökulmasta
-
-* lorem ipsum
-* Blue Print-kuva ?
-
-
 ## Features
 
 ### Identify the active substance from the drug's name
