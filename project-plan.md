@@ -190,6 +190,8 @@ Documents will be archived in the project wiki.
 
 ## 4.4 Risk control
 
+The risk management will be specified in the risk specifications.
+
 | RISK ID | Description | Seriousness | Who deals with | How to deal with |
 |:----|:----|:----|:----|:----|:----|
 | RIS01 | A group member gets sick |  V3 |  -  | Inform the project manager |
@@ -214,8 +216,9 @@ Documents will be archived in the project wiki.
 
 ## 4.5 Reviewing procedure
 
-Luetellaan ja alustavasti aikataulutetaan projektin tuloskatselmukset laaditun toteutussuunnitelman pohjalta. Esitetään luettelomaisesti, mitä katselmuksia pidetään, alustava ajankohta, käsiteltävät asiat, osallistujat sekä käytännöt katselmointimateriaalin toimittamisesta (mitä, milloin, miten).
-MITÄ TÄHÄN
+All the plans, contracts and specifications will be reviewed by the project group and the executive committee.
+The Project Contract will be reviewed by the executive committee before it is signed.
+
 
 ## 4.6 Plans suplementing the project plan
 
@@ -229,37 +232,45 @@ MITÄ TÄHÄN
 
 ##4.7 Review- and update dates for plans
 
-Projektisuunnitelman avulla reagoidaan poikkeamiin ja ympäristömuutoksiin, joten sitä päivitetään projektin aikana. Tähän kohtaan kirjataan ne ajankohdat, jolloin suunnitelman ajantasaisuus ainakin on tarkistettava.
+The project plan will include any changes and deviations, so it will be updated throughout the project.
+Changes will be updated in every stage of the project, throughout the project, at least.
 
-## 4.8 Projektin keskeyttämiskriteerit
+## 4.8 Project suspension criteria
 
-Oikeaoppiseen projektisuunnitelmaan kuuluu myös projektin keskeyttämiskriteerit. Näitä ei kuitenkaan opiskelijaprojekteissa käytetä, koska projekteissa käytetään tietty tuntimäärä tuloksen tekoon ja tulos luovutetaan sellaisena, kun se opintojakson päättyessä on. Projektiryhmä tekee kuitenkin jatkokehityssuunnitelman, josta mahdollinen uusi projekti jatkaa.
+The project will be terminated regardless of the state of the project and the endproduct handed over to the client, when the course ends. Any usable endproducts or scraps may be used later by JAMK university of applied sciences in other courses, with the support of related product documentation.
 
-# 5. Information mediation, monitoring project progress and communication plan 
+# 5. Information mediation, monitoring project progress, project rooms and communication plan 
 
-Listaa projektissa sovitut työtilat ja viestintävälineet, palaverikäytäntö ja yhteydenpito, raportointi ja tiedotus.
+Information will be mediated through Trello, Slack, Whatsapp, and personal meetings in the project rooms.
+Used project rooms will be mainly D422, DPROJEKTIHUONENUMERO, D431, but others may also be used if need be.
+The project will be monitored while it is moving on.
 
 # 6. Ending the project
 
+????
+
 ## 6.1 Delivery and deployment of the endproduct
 
-Projektin lopputuote tulee myös dokumentoida järkevällä tasolla. Osana lopputuotetta saattaa olla asiakkaalle tarjottavaa käyttöönottokoulutusta ja mahdollisesti asennus- tai käyttöönotto­palvelua. Mikäli koulutuksen rooli projektin kannalta on huomattava (esimerkiksi ohjelmiston käyttäjät eivät ole olleet mukana projektissa ja eivät tiedä miten järjestelmä toimii) tulee projektisuunnitelmaan liittää suunnitelma asiakkaalle tarjottavasta koulutuksesta. Lisäksi jos on tarpeen, tulee projektisuunnitelmaan liittää myös asennussuunnitelma ja käyttöönottosuunnitelma.
+The endproduct will be documented in the ending document. If the product needs instructions of use, they will be included in the documentation. 
 
 ## 6.2 Archiving project documentation and preservation time
 
-”Projektiryhmien dokumentaatiosta IT-instituutille jäävä osa tallennetaan Optimaan.” Toimeksiantajan tulee selkeästi määritellä, mitkä dokumentit voidaan jättää opiksi seuraaville projekteille. Tyypillisesti eri suunnitelmat ja loppuraportti ovat tällaisia dokumentteja. 
+All plans and specifications will be archived. The employer must clearly define which documents can be left as instructions for following projects.
 
 ## 6.3 Official ending of the project
 
-On tärkeää määritellä milloin, mihin tai miten projekti päättyy. Projektin päätös voi olla tietty päivämäärä, tietty tuotteen valmiusaste, tietty työtuntimäärä, tietty kulutettu rahasumma, kun asiakas ottaa tuotteen käyttöön, takuuaika on umpeutunut tai kun asiakas hyväksyy tuotteen.
-”Projekti päättyy p.k.vvv, jolloin projektisopimuksen voimassaoloaika päättyy.”
+The project will end when the period of validity ends. The last deadline is when the course ends, but the product may be finished before if the customer deems it finished.
+
+KURSSIN LOPPUMISEN PÄIVÄMÄÄRÄ TÄHÄN
 
 ## 6.4 Ending seminar
 
-Yleensä projektit päätetään yhteiseen päätösseminaariin. Tähän kirjataan osallistujat ja ajankohta. 
+The ending seminar will be held at XXXXXXXXXXXXXXXXX
 
 ## 6.5 Project endreport
 
-Projektin loppuraportti laaditaan viimeiseen johtoryhmän kokoukseen mennessä.
+The endreport will be finished before the last meeting of the executive committee.
+
+
 Liitteet
 Projektisuunnitelmaa täydentävät suunnitelmat esitetään liitteenä.
