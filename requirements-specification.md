@@ -51,7 +51,9 @@ The supplier is JAMK Institute of Information Technology.
 
 ### Stakeholders
 
-* JAMK, customer
+* Students of JAMK School of Health & Social Studies, users
+* JAMK Institute of Information Technology, supplier
+* JAMK School of Health & Social Studies, client
 * Other groups, competitor
 
 ## Customer Profiles
@@ -60,7 +62,7 @@ The supplier is JAMK Institute of Information Technology.
 
 ## Stakeholder map
 
-![](https://www.lucidchart.com/publicSegments/view/afbaa205-0924-40f8-a0a1-96e281aafcf5/image.png)
+![](http://i.imgur.com/5mu8X4d.png)
 
 ## General Customer Journey
 
