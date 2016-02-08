@@ -1,3 +1,10 @@
+## 8.2.2016
+
+  * Done: GANTT done, requirements specification and project plan started, mockup started
+  * Now: continue requirements specification, project plan and mockup, create project contract, create database
+  * Next: more documents...
+  * Problems: none so far
+
 ## 1.2.2016
 
   * Done: client interviewed, mockup designed
