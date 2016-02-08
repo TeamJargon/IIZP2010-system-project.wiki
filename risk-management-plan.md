@@ -16,7 +16,7 @@
 | Stability class | Description | Other |
 |:----:|:----:|:----:|
 | S1 | Serious problem | | 
-| S2 | | | 
+| S2 | Big problem | | 
 | S3 | Medium problem | | 
 | S4 | Small problem  | | 
 | S5 | No harm but is monitored | | 
