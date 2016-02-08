@@ -64,7 +64,7 @@ The supplier is JAMK Institute of Information Technology.
 
 ## General Customer Journey
 
-![customer journey](http://i.imgur.com/7ToXZsU.png)
+![customer journey](http://i.imgur.com/XR9XBbo.png)
 
 
 ## Service Domain areas
