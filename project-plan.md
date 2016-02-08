@@ -147,28 +147,6 @@ Documents will be archived in the project wiki.
 
 The risk management will be specified in the risk specifications.
 
-| RISK ID | Description | Seriousness | Who deals with | How to deal with |
-|:----|:----|:----|:----|:----|:----|
-| RIS01 | A group member gets sick |  V3 |  -  | Inform the project manager |
-| RIS02 | A group member leaves the group | V5 | - | Inform the project manager |
-| RISXX |  | | | |
-| RISXX | | | | |
-| RISXX | | | | |
-| RISXX | | | | |
-| RISXX | | | | |
-| RISXX | | | | |
-| RISXX | | | | |
-| RISXX | | | | |
-
-| Seriousness | Description | Other |
-|:----:|:----:|:----:|
-| V1 | Serious problem | | 
-| V2 | Large problem | | 
-| V3 | Problem | | 
-| V4 | Slight problem | | 
-| V5 | Not yet a problem, but will be kept an eye on | | 
-
-
 ## 4.5 Reviewing procedure
 
 All the plans, contracts and specifications will be reviewed by the project group and the executive committee.
