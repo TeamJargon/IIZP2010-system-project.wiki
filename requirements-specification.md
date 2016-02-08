@@ -44,7 +44,7 @@ The supplier is JAMK Institute of Information Technology.
 
 
 | Leg | Starts | Ends |
-|:-----:|:-----:|
+|:-----:|:-----:|:-----:|
 | Profile Client meetings | 1.2.2017 | 12.2.2017 |
 | Stakeholder meeting | 13.2.2017 |
 | Pre-review | 25.2.2017 |
