@@ -15,7 +15,7 @@
 | [Working hours](working-hours) | Aleksi V | | | |
 | [Team introduction](introduction) | Aleksi V| | | |
 | [Timetable & resources](project-timetable-and-resources) | Aleksi T | | | |
-| [Project plan](project-plan) | Janne M | | | |
+| [Project plan](project-plan) | Janne M | | Done | |
 | [Communication plan](communication-plan) | Joonas L | | | |
 | [Risk management plan](risk-management-plan) | Sami A | | | |
 | [Project contract](project-contract) | Aleksi T | | | |
