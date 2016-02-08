@@ -116,7 +116,7 @@ Different sections of the software:
 
 ### Number of drugs in the database
 
-  * **IMPORTANT**: 100-200 most important drugs :heavy_exclamation_mark:
+  * 100-200 most important drugs
 
 ### Drug administration
 
