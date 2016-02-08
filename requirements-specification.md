@@ -109,7 +109,7 @@ The supplier is JAMK Institute of Information Technology.
   * Easy difficulty level has only the most important drugs
   * Hard difficulty level has wider amount of drugs that are not so common
 
-### Works on all devices 
+### Works on all devices and screen sizes
 
   * Responsive design
 
@@ -159,23 +159,21 @@ Different sections of the software:
 ![](https://www.lucidchart.com/publicSegments/view/6f727a36-f880-4dca-b5ac-133f6f860697/image.png)
 
 
-## Risk-based pre-test plan
-
-### Identified risks and test targets
-
-  * Riski -> Testaustarve
-  * Vaatimus -> Testaustarve
-
-
 ##  Release plan and prioritizing
 
-Functionalities and order of implementation
+Features and order of implementation
 
-  * Feature 1 - 2016
-  * Feature 3 - 2016
-  * Feature 5 - 2016
-  * Feature 2 - 2016
-  *     
+  * **Technical:** Game core - February 2016
+  * **UI:** Very simple UI - February 2016
+  * **Database:** Core database (a couple of drugs only) - February 2016
+  * **Game logic:** Identify the active substance from the drug's name - March 2016
+  * **Game logic:** Identify the amount of the active substance in the drug - March 2016
+  * **Game logic:** Drug administration - If there is time left
+  * **Database:** Increase the amount of drugs in the database - If there is time left
+  * **Game logic:** Symptoms - If there is time left
+  * **Game logic:** Difficulty levels (easy, medium, hard) - If there is time left
+  * **UI:** Works on all devices and screen sizes - If there is time left
+  * **UI:** Cool UI - If there is time left
 
 
 ### Prioritizing
