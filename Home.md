@@ -17,7 +17,7 @@
 | [Project plan](project-plan) | Janne M | | | |
 | [Communication plan](communication-plan) | Joonas L | | | |
 | [Risk management plan](risk-management-plan) | Sami A | | | |
-| [Project contract](project-contract) | ? | | | |
+| [Project contract](project-contract) | Aleksi T | | | |
 | [Requirements specification](requirements-specification) | Aleksi V | | Nearly done | |
 | [Technical documentation](technical-documentation) | Sami A | | | |
 | [Instructions & documentation](installation-guide) | ? | | | |
