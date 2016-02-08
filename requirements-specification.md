@@ -14,7 +14,8 @@ This document is owned by Team Jargon.
 
 ## Contents
 
-Table of Contents coming soon...
+Table of Contents
+1. [Introduction](#introduction)
 
 
 ## Introduction
