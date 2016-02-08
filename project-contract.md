@@ -9,35 +9,35 @@ The present project agreement (hereafter Agreement) has been made between the Sc
 
 2 SUBJECT OF AGREEMENT
 
-The Agreement shall concern the development project also called the XX Project (hereafter Project). The Project shall aim to determine the educational and research activities and opportunities of wireless data transfer in Singapore: the survey shall cover education and research at polytechnics and universities, as well as the provision and activities of research institutes in the region. The opportunity to investigate the product range of wireless data transfer applications in the wellness technology companies of the region is also a benefit of the Project.
+The Agreement shall concern the development project also called the cluster of despair and woe (hereafter Project).The project will aim to produce a proof of concept educational game in the field of medicine. More specifically, the project aims to provide entertaining, easy to learn, easy to use tool for learning different kinds of medicine, with different affecting chemicals, different means of administration and different applications.  
 
 3 CONTRACTUAL OBLIGATIONS OF THE PARTIES
 
-3.1 School of Information Technology
+3.1 JAMK School of Information Technology
 
 The School of Information Technology shall be obliged to specify the details of the project plan together with the Group, to give the Group the materials and data it needs, and to provide the Group with guidance and training regarding content, in order to achieve project objectives. In addition, the School of Information Technology shall be obliged to provide the Project with work premises, existing hardware, software, and other tools and items reserved for the Project. The School of Information Technology shall also provide the Group with guidance and training, mainly in groups, supporting the implementation of the project process.
 
-3.3 The Group
+3.3 The Project Group
 
-The Group shall be obliged to implement the Project in compliance with the project plan (Attachment 1), the specifications made to it later by the Project Management Team, and other amendments potentially agreed upon. The project work load of each Group member shall be about ?? working hours.
+The Group shall be obliged to implement the Project in compliance with the project plan (Attachment 1), the specifications made to it later by the Project Management Team, and other amendments potentially agreed upon. The project work load of each Group member shall be about 90 working hours.
 
 4 CONTRACTUAL RIGHTS OF THE PARTIES
 
-4.1 School of Information Technology
+4.1 JAMK School of Information Technology
 
-The School of Information Technology shall reserve full rights, including the right to modify and forward, to the results specified in the project plan of the Project (Attachment 1). This also includes proprietary right to the reports, other documents and materials given by the Group to the School of Information Technology as results of the Project.
+JAMK School of Information Technology shall have the right to use the Project as a proof of concept and as reference material for the project of designing and producing the actual final product for the client. All documentation, art and possible innovations are owned by the project group and their use is by separate, unanimous permission from the project group only. Staff of School of Information Technology however, are allowed to review all materials, documents, art and the final product in the process of student evaluation.
 
-4.2 The Group
+4.2 The Project Group
 
-The students of the Group shall have the right to use the Project as their reference if they so wish.
+The project group shall reserve full rights to their work, including the right to modify and forward, to the results specified in the project plan of the Project (Attachment 1). This also includes any and all documentation, materials and art produced during the project process.
 
 5 INTANGIBLE RIGHTS
 
-Potential inventions, as well as works protected by copyrights and intangible rights protected by other intangible rights, produced in the Project, shall belong solely to the School of Information Technology. Should the Group produce relevant inventions during the Project, the School of Information Technology shall pay the Group members a reasonable compensation for them.
+Potential inventions, as well as works protected by copyrights and intangible rights protected by other intangible rights, produced in the Project, shall belong solely to the Project Group.
 
 6 RIGHT TO MATERIALS AND DATA
 
-After termination of the Project, the proprietary rights, copyrights and other rights to the materials and data of the Project shall be transferred to the School of Information Technology in the way specified in Section 4.
+After termination of the Project, the proprietary rights, copyrights and other rights to the materials and data of the Project shall remain the sole property of the Project Group, unless unanimously agreed upon separately by the project group with JAMK School of Information Technology. 
 
 7 AMENDMENTS TO THE AGREEMENT
 
