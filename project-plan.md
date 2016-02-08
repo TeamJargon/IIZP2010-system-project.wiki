@@ -170,7 +170,7 @@ Changes will be updated in every stage of the project, throughout the project, a
 
 ## 4.8 Project suspension criteria
 
-The project will be terminated regardless of the state of the project and the end product handed over to the client, when the IIZP2010 course ends. Any usable end products or scraps may be used later by JAMK university of applied sciences in other courses, with the support of related product documentation.
+When the IIZP2010 course ends, the project will be terminated regardless of the state of the project and the end product will be handed over to the client. Any usable end products or scraps may be used later by JAMK university of applied sciences in other courses, with the support of related product documentation.
 
 # 5. Information mediation, monitoring project progress, project rooms and communication plan 
 
