@@ -165,7 +165,7 @@ Features and order of implementation
 
   * **Technical:** Game core - February 2016
   * **UI:** Very simple UI - February 2016
-  * **Database:** Core database (a couple of drugs only) - February 2016
+  * **Database:** Database core (a couple of drugs only) - February 2016
   * **Game logic:** Identify the active substance from the drug's name - March 2016
   * **Game logic:** Identify the amount of the active substance in the drug - March 2016
   * **Game logic:** Drug administration - If there is time left
