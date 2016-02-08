@@ -8,9 +8,10 @@
 | Janne Möttölä | 25.1.2016 | 3 h | translate documents, set up Wiki-page and Focus-tools |
 | Janne Möttölä | 25.1.2016 | 2 h | translate documents, set up Wiki-page and Focus-tools |
 | Janne Möttölä | 28.1.2016 | 2 h | interview with the client |
-| Janne Möttölä | 1.2.2016 | 3 h | create project plan |
-| Janne Möttölä | 8.2.2016 | 3 h | create project plan |
-| Total hours | =  | 19/90 h | Estimated total hours 90 h |
+| Janne Möttölä | 4.2.2016  | 2 h | create and translate project plan |
+| Janne Möttölä | 1.2.2016 | 3 h | create and translate project plan |
+| Janne Möttölä | 8.2.2016 | 3 h | create and translate project plan |
+| Total hours | =  | 21/90 h | Estimated total hours 90 h |
 
 ## Aleksi Tommila
 
