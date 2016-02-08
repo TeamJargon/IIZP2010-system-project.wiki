@@ -1,8 +1,6 @@
 
 [Alkuperäinen lähde](https://drive.google.com/open?id=0B-hPgXTXfK9ENkJjRFFDa2N1NVU)
 
-|---------------------------------------------------------------------------------------------------------------|
-
 AGREEMENT ON STUDY PROJECT COOPERATION
 
 1 CONTRACTING PARTIES
