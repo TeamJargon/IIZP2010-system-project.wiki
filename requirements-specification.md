@@ -1,6 +1,6 @@
 ## "Drug identification game" requirements specification
 
-Document version number 1.31
+Document version number 1.49
 
 ### Material classification
 
@@ -126,7 +126,7 @@ The supplier is JAMK Institute of Information Technology.
 
 ## Risks
 
-   * [Risk management plan](https://github.com/TeamJargon/IIZP2010-system-project/wiki/risk-management-plan)
+[Risk management plan](https://github.com/TeamJargon/IIZP2010-system-project/wiki/risk-management-plan)
 
 
 ## Service Domain areas
