@@ -252,7 +252,7 @@ Tehtävä/titteli Tehtävä/titteli Projektipäällikkö
 
 Muut projektiryhmän jäsenet (nimen selvennöksineen):
 
-
+|---------------------------------------------------------------------------------------------------------------|
 
 AGREEMENT ON STUDY PROJECT COOPERATION
 
