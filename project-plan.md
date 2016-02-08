@@ -1,11 +1,11 @@
 
 Contents of the project plan
 
-### 1 Assignment
+##### 1 Assignment
 
 background and baselines, aims and tasks, definition and connections, result
 
-### 2 Project organization
+#### 2 Project organization
 
 Introduction of the organization, responsibilities and decision making
 
