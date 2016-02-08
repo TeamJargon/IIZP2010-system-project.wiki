@@ -35,30 +35,18 @@ The baseline of the project was to develop a proof of concept about a learning g
 
 ## 1.2 Aims and tasks
 
-The main aim of the project is to create a proof of concept about a game for learning purposes.
-The game will include varying amounts of medication, depending on set difficulty level. The agent of the medicine must be connected with the product name.
-LISÄÄ TEKSTIÄ TÄHÄN SISÄLLÖSTÄ 
+The main aim of the project is to first create a proof of concept about a game for learning purposes; if the proof of concept seems valid, it will be used in the creation of the actual game. 
 
-If the proof of concept is valid, it will be used in the creation of the actual game.
-The game is supposed to be 
+The game is supposed to include varying amounts of medication, depending on set difficulty level. The agent of the medicine will be connected with the medicine name, method of use and symptoms in a memory game.
 
-Määritellään työn keskeisin sisältö tässä projektissa; projektin tehtävä liittyy projektin kohteessa kuvattuun kokonaisuuteen.
-< Mitä aiotaan tehdä?> / < Mitä toimintaa aiotaan kehittää ja miten?>
-< Visio tulevasta tilasta> / < Mikä on tuotettava lopputulos (konkreettinen)?> / < Mitkä ovat osa- tai välitulokset?>
-< Kenelle tulos tuotetaan?>
-”Projektiryhmän tehtävänä on pitää eri tahot tietoisina projektin tilanteesta. Kunkin vaiheen päätyttyä laaditaan vaiheraportti, jonka avulla johtoryhmälle tiedotetaan projektin edistymisestä.”
+The product is being made for JAMK school of health and social studies.
+
 
 ## 1.3 Definition and connections
 
-As the aim is to create a memory enhancing game, it would be advantageous to use many different avenues in terms of human senses. A combination of hearing and sight create more vivid memories than sight or hearing alone would. As the resources for this project are limited, the end product will very likely not include pictures of the drugs.
+As the aim is to create a memory enhancing game, it would be advantageous to use many different avenues in terms of human senses. A combination of hearing and sight create more vivid memories than sight or hearing alone would, but as the resources for this project are very limited, the end product will not include pictures of the drugs and the used drug database will also be very small. The game is supposed to run in a webpage for optimal accessibility, so the used coding languages will be PHP and javascript.
 
-The used language will be English, so every student can access and use its merits.
-
-
-
-Täsmennetään projektin tehtävää rajaamalla ulkopuolelle jäävät osat kohteena olevasta järjestelmästä tai kokonaishankkeesta. Erikseen on syytä kuvata myös tehtävän suorittamista merkittävästi rajoittavat ulkoiset tekijät.
-Tässä myös täsmennetään ne tehtäväkokonaisuudet, jotka nyt tehtävään osioon tulevat vielä todennäköisesti jossain vaiheessa liittymään, mutta joita ei tämän projektin puitteissa kuitenkaan tulla toteuttamaan. Tyypillisiä tällaisia tehtäviä voisivat olla mm. käyttöympäristön rakentaminen ja koulutus. Muina rajauksina voisi olla esim. ohjelmiston käyttöliittymässä käytettävä kieli.
-Huom.: Projektiopintojakson aikana toteutettavalla projektilla ei saisi olla tiukkoja aikataulullisia liittymiä muihin toimeksiantajan projekteihin
+The spoken language will be English, so every student can access and use its merits.
 
 ## 1.4 Rights
 
@@ -72,8 +60,6 @@ A preview is a procedure for checking if the target is headed the right way.
 A review is a procedure for checking out a supposedly completed part of the project, or the whole project.
 
 # 2. The project organization
-
-
 
 ## 2.1 Organization introduction
 
