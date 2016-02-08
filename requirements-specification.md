@@ -1,6 +1,6 @@
 ## "Drug identification game" requirements specification
 
-Document version number 1.50
+Document version number 1.51
 
 ### Material classification
 
@@ -45,10 +45,10 @@ The supplier is JAMK Institute of Information Technology.
 
 | Leg | Starts | Ends |
 |:-----:|:-----:|:-----:|
-| Profile Client meetings | 1.2.2017 | 12.2.2017 |
-| Stakeholder meeting | 13.2.2017 |
-| Pre-review | 25.2.2017 |
-| Requirements specification handed over | 28.2.2017 | 12.2.2017 |
+| Mockup demo | 15.2.2016 | 15.2.2016 |
+| Stakeholder meeting | 28.1.2016 | 28.1.2016 |
+| Pre-review | week 7? | week 7? |
+| Requirements specification handed over | week 8? | week 8? |
 
 ## Stakeholders and customers
 
