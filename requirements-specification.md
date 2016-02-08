@@ -69,17 +69,6 @@ The supplier is JAMK Institute of Information Technology.
 ![customer journey](http://i.imgur.com/XR9XBbo.png)
 
 
-## Service Domain areas
-
-There is only one version of the product which works on all platforms because the game runs on web browser. The design of the web page is responsive so it works on all screen sizes.
-
-Different sections of the software:
-
-  * Game logic
-  * UI
-  * Database
-
-
 ## Customer Journey Maps
 
 
@@ -149,6 +138,18 @@ Different sections of the software:
 ## Risks
 
    * [Risk management plan](https://github.com/TeamJargon/IIZP2010-system-project/wiki/risk-management-plan)
+
+
+## Service Domain areas
+
+There is only one version of the product which works on all platforms because the game runs on web browser. The design of the web page is responsive so it works on all screen sizes.
+
+Different sections of the software:
+
+  * Game logic
+  * UI
+  * Database
+
 
 # UI prototype
 
