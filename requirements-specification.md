@@ -80,12 +80,13 @@ Different sections of the software:
 
 ## Customer Journey Maps
 
-  * Tarkennetaan kuvausta tehtävän mukaisesti ?
 
-### Asiakaspolku käytöönotto [asiakasprofiili_1] näkökulmasta
+### Customer Journey deployment from different Customer Profiles perspectives
 
-* lorem ipsum
-* Blue Print-kuva ?
+* The Customer Journey is otherwise exactly the same from different Customer Profiles perspectives except the difficulty level choice.
+* Easy difficulty level is meant for Customer Profile 1
+* Medium for Customer Profile 2
+* Hard for Customer Profile 3
 
 
 ### Asiakaspolku tuotteen takuukorjaus [asiakasprofiili_2] näkökulmasta
