@@ -17,8 +17,8 @@ In the picture above.
 | Item | OK/NOK | What to fix? | Who fixes? |
 |:----:|:----:|:----:|:----:| 
 | Project Wiki page follows [the example layout](https://github.com/JAMK-IT/reference-product-line/wiki) | :+1: | - | - |
-| Team introduction | :-1: | Write it | Aleksi V |
-| Working hours accounting | :+1: | - | Aleksi V |
+| Team introduction | :+1: | - | - |
+| Working hours accounting | :+1: | - | - |
 
 ## Project plan
 
