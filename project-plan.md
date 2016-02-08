@@ -192,7 +192,7 @@ Changes will be updated in every stage of the project, throughout the project, a
 
 ## 4.8 Project suspension criteria
 
-The project will be terminated regardless of the state of the project and the endproduct handed over to the client, when the IIZP2010 course ends. Any usable endproducts or scraps may be used later by JAMK university of applied sciences in other courses, with the support of related product documentation.
+The project will be terminated regardless of the state of the project and the end product handed over to the client, when the IIZP2010 course ends. Any usable end products or scraps may be used later by JAMK university of applied sciences in other courses, with the support of related product documentation.
 
 # 5. Information mediation, monitoring project progress, project rooms and communication plan 
 
@@ -204,9 +204,9 @@ The project will be monitored while it is moving on.
 
 ????
 
-## 6.1 Delivery and deployment of the endproduct
+## 6.1 Delivery and deployment of the end product
 
-The endproduct will be documented in the ending document. If the product needs instructions of use, they will be included in the documentation. 
+The end product will be documented in the ending document. If the product needs instructions of use, they will be included in the documentation. 
 
 ## 6.2 Archiving project documentation and preservation time
 
