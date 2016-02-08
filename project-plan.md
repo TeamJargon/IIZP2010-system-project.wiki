@@ -180,8 +180,6 @@ The project will be monitored while it is moving on.
 
 # 6. Ending the project
 
-????
-
 ## 6.1 Delivery and deployment of the end product
 
 The end product will be documented in the ending document. If the product needs instructions of use, they will be included in the documentation. 
