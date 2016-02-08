@@ -42,11 +42,11 @@ In the picture above.
 
 | Item | OK/NOK | What to fix? | Who fixes? |
 |:----:|:----:|:----:|:----:| 
-| Requirements specification done | :-1: | - | - |
+| Requirements specification done | :+1: | - | - |
 | Customers and stakeholders described |  :+1: | - | - | 
 | Main functions / features | :+1: | - | - |
-| Order of implementation / "Roadmap" | :-1: | - | - |
-| UI examples / demo environment | :-1: | - | - |
+| Order of implementation / "Roadmap" | :+1: | - | - |
+| UI examples / demo environment | :+1: | - | - |
 
 ## Project contract
 
