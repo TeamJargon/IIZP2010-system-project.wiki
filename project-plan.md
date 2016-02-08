@@ -1,27 +1,27 @@
 
 Contents of the project plan
 
-1. Assignment
+### 1 Assignment
 
 background and baselines, aims and tasks, definition and connections, result
 
-2. Project organization
+### 2 Project organization
 
 Introduction of the organization, responsibilities and decision making
 
-3. Phases of the project and financial aims
+### 3 Phases of the project and financial aims
 
 Each task in its entirety, segmenting and phasing, stretch results, timetables and resource planning, budget
 
-4. Quality control
+### 4 Quality control
 
 procedures, standards, methods of approval, modification control, documentation, reviews, risk control, other supplementing plans
 
-5. Information mediation and reviewing the project progress
+### 5 Information mediation and reviewing the project progress
 
 project start, workspace and means of communication, meeting procedures and communication, reporting and announcement, project folder
 
-6. Ending the project
+### 6 Ending the project
 
 Product delivery, upkeep, documentation, archiving, end report, official ending of the project
 
