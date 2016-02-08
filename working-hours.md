@@ -9,7 +9,8 @@
 | Janne Möttölä | 25.1.2016 | 2 h | translate documents, set up Wiki-page and Focus-tools |
 | Janne Möttölä | 28.1.2016 | 2 h | interview with the client |
 | Janne Möttölä | 1.2.2016 | 3 h | create project plan |
-| Total hours | =  | 16/90 h | Estimated total hours 90 h |
+| Janne Möttölä | 8.2.2016 | 3 h | create project plan |
+| Total hours | =  | 19/90 h | Estimated total hours 90 h |
 
 ## Aleksi Tommila
 
@@ -22,7 +23,8 @@
 | Aleksi Tommila | 25.1.2016 | 2 h | translate documents, set up Wiki-page and Focus-tools |
 | Aleksi Tommila | 28.1.2016 | 2 h | interview with the client |
 | Aleksi Tommila | 1.2.2016 | 3 h | create GANTT |
-| Total hours | =  | 16/90 h | Estimated total hours 90 h |
+| Aleksi Tommila | 8.2.2016 | 3 h | create project contract |
+| Total hours | =  | 19/90 h | Estimated total hours 90 h |
 
 ## Aleksi Vuorela
 
@@ -35,7 +37,8 @@
 | Aleksi Vuorela | 25.1.2016 | 2 h | translate documents, set up Wiki-page and Focus-tools |
 | Aleksi Vuorela | 28.1.2016 | 2 h | interview with the client |
 | Aleksi Vuorela | 1.2.2016 | 3 h | create requirements specification |
-| Total hours | =  | 16/90 h | Estimated total hours 90 h |
+| Aleksi Vuorela | 8.2.2016 | 3 h | create requirements specification |
+| Total hours | =  | 19/90 h | Estimated total hours 90 h |
 
 ## Joonas Lähteinen
 
@@ -51,7 +54,8 @@
 | Joonas Lähteinen | 28.1.2016 | 2 h | interview with the client |
 | Joonas Lähteinen | 29.1.2016 | 3.5 h | Graphical design (sketching) |
 | Joonas Lähteinen | 1.2.2016 | 3 h | create mockup |
-| Total hours | =  | 21.5/90 h | Estimated total hours 90 h |
+| Joonas Lähteinen | 8.2.2016 | 3 h | create mockup |
+| Total hours | =  | 24.5/90 h | Estimated total hours 90 h |
 
 ## Sami Autio
 
@@ -67,4 +71,5 @@
 | Sami Autio | 27.1.2016 | 1 h | mockup designing |
 | Sami Autio | 28.1.2016 | 2 h | interview with the client |
 | Sami Autio | 1.2.2016 | 3 h | create mockup |
-| Total hours | =  | 22/90 h | Estimated total hours 90 h |
+| Sami Autio | 8.2.2016 | 3 h | database stuff |
+| Total hours | =  | 25/90 h | Estimated total hours 90 h |
