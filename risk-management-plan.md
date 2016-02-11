@@ -2,15 +2,11 @@
 
 | RISK ID |	Description | Stability | Who Handles | How to proceed |
 |:----|:----|:----|:----|:----|:----|
-| RIS01 | A team member contracts the flu |  S3 | | Inform project manager. |
-| RIS02 | Specifications do not meet the needs of users | S3 | | |
-| RIS03 | The inadequacy of human resources | S2 | | |
-| RIS04 | The inadequacy of skills | S3 | | |
-| RIS05 | Delays in the necessary decisions | S3 | | |
-| RISXX | | | | |
-| RISXX | | | | |
-| RISXX | | | | |
-| RISXX | | | | |
+| RIS01 | A team member contracts the flu |  S3 | Everyone | Inform project manager. |
+| RIS02 | Specifications do not meet the needs of users | S3 | Project manager | |
+| RIS03 | The inadequacy of human resources | S2 | Everyone | |
+| RIS04 | The inadequacy of skills | S3 | Everyone | |
+| RIS05 | Delays in the necessary decisions | S3 | Project manager | |
 | RISXX | | | | |
 
 | Stability class | Description | Other |
