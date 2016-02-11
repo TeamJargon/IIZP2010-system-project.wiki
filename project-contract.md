@@ -5,17 +5,17 @@ AGREEMENT ON STUDY PROJECT COOPERATION
 
 1 CONTRACTING PARTIES
 
-The present project agreement (hereafter Agreement) has been made between the School of Information Technology of Jyväskylä University of Applied Sciences (hereafter School of Information Technology) and the XX Project Group (hereafter the Group). Each member of the Group shall be responsible for compliance with the obligations of the Agreement for her/his part.
+The present project agreement (hereafter Agreement) has been made between the School of Information Technology of Jyväskylä University of Applied Sciences (hereafter JAMK) and the XX Project Group (hereafter the Group). Each member of the Group shall be responsible for compliance with the obligations of the Agreement for her/his part.
 
 2 SUBJECT OF AGREEMENT
 
-The Agreement shall concern the development project also called the cluster of despair and woe (hereafter Project).The project will aim to produce a proof of concept educational game in the field of medicine. More specifically, the project aims to provide entertaining, easy to learn, easy to use tool for learning different kinds of medicine, with different affecting chemicals, different means of administration and different applications.  
+The Agreement shall concern the development project also called the cluster of despair and woe (hereafter Project).The project will aim to produce a proof of concept educational game in the field of medicine. More specifically, the project aims to provide entertaining, easy to learn, easy to use tool for learning and better remembering different kinds of medicine, with different affecting chemicals, different means of administration and different applications.  
 
 3 CONTRACTUAL OBLIGATIONS OF THE PARTIES
 
 3.1 JAMK School of Information Technology
 
-The School of Information Technology shall be obliged to specify the details of the project plan together with the Group, to give the Group the materials and data it needs, and to provide the Group with guidance and training regarding content, in order to achieve project objectives. In addition, the School of Information Technology shall be obliged to provide the Project with work premises, existing hardware, software, and other tools and items reserved for the Project. The School of Information Technology shall also provide the Group with guidance and training, mainly in groups, supporting the implementation of the project process.
+JAMK be obliged to specify the details of the project plan together with the Group, to give the Group the materials and data it needs, and to provide the Group with guidance and training regarding content, in order to achieve project objectives. In addition, the School of Information Technology shall be obliged to provide the Project with work premises, existing hardware, software, and other tools and items reserved for the Project. JAMK shall also provide the Group with guidance and training, mainly in groups, supporting the implementation of the project process.
 
 3.3 The Project Group
 
@@ -25,7 +25,7 @@ The Group shall be obliged to implement the Project in compliance with the proje
 
 4.1 JAMK School of Information Technology
 
-JAMK School of Information Technology shall have the right to use the Project as a proof of concept and as reference material for the project of designing and producing the actual final product for the client. All documentation, art and possible innovations are owned by the project group and their use is by separate, unanimous permission from the project group only. Staff of School of Information Technology however, are allowed to review all materials, documents, art and the final product in the process of student evaluation.
+JAMK shall have the right to use the Project as a proof of concept and as reference material for the project of designing and producing the actual final product. All documentation, art and possible innovations are owned by the project group and their use is by separate, unanimous permission from the project group only. JAMK however, is allowed to review all materials, documents, art and the final product in the process of student evaluation.
 
 4.2 The Project Group
 
@@ -45,29 +45,15 @@ The Agreement, excluding Attachment 1, may only be amended by a written agreemen
 
 8 REPORTING
 
-The Group shall report to the Project Management Team on the progress of the Project in compliance with the project plan (Attachment 1).
-
-9 PROJECT MANAGEMENT TEAM AND ITS DUTIES
-
-The composition of the Project Management Team is specified in Attachment 2.
-
-Based on prepared presentations, the Project Management Team shall supervise, accept and make the central choices regarding the content of the Project, as well as the resources which are at the disposal of the Group.
-
-By the unanimous decision of the Project Management Team, Attachment 1 may be amended, provided that the amendments do not affect the actual content of the Agreement (without the Attachments) and the content of the other Attachments. The amendments are to be documented as such in the minutes of the meeting of the Project Management Team, or in its attachment, which may also be a new version of the project plan (Attachment 1).
-
-The meeting of the Project Management Team shall be legal if the members of the Project Management Team have been provided notice of the meeting not later than one week prior to the meeting. The meeting shall have a quorum if one representative of the assigners, tutors and Group members is present. The representatives of the Contracting Parties have the right to invite experts to be heard at the meeting of the Project Management Team.
-
-10 PAYMENTS
-
-The assigner of the work shall pay the XX Project a total of a thousand (1,000) euros for expense compensation within 30 days of signing the Agreement. The final report shall also detail how the sum in question has been used for the expenses of the Project.
+The Group shall report to JAMK on the progress of the Project in compliance with the project plan (Attachment 1).
 
 11 GUARANTEE AND MAINTENANCE
 
-Due to the educational nature of the Project and the licensing clauses of the software, accepted for educational use, which the School of Information Technology shall provide to the Project, the results of the Project, as such, shall not be intended for operative or commercial use.
+Due to the educational nature of the Project and the licensing clauses of the software, accepted for educational use, which the School of Information Technology shall provide to the Project and the nature of the project as a study module producing a proof of concept result for student evaluation, the results of the Project does not warrant guarantee nor maintenance.
 
 12 COMPENSATION FOR DAMAGES, LIMITATION OF RISKS, RESOLUTION OF DISPUTES
 
-The School of Information Technology shall be responsible for the use of the results of the Project.
+JAMK shall be responsible for the use of the results of the Project.
 
 The Contracting Parties shall not be responsible to one another for any indirect damages.
 
@@ -81,8 +67,7 @@ The Contracting Parties shall be obliged to maintain secrecy in respect of confi
 
 14 GIVING STATEMENTS
 
-Because the subject of this Agreement is a course, the staff members of the School of Information Technology shall have no right to give statements to external parties, during or after the Project, regarding the work of an individual student or the Group in the Project,
-
+Because the subject of this Agreement is a course, the staff members of JAMK shall have no right to give statements to external parties, during or after the Project, regarding the work of an individual student or the Group in the Project,
 without a separate permission from the student. An exception to this shall be the individual grade of each student, entered in the record of credits in connection with the course assessment of the School of Information Technology.
 
 15 TRANSFER OF THE AGREEMENT
@@ -91,15 +76,13 @@ The Agreement may not be transferred without a prior written permission from the
 
 16 TERMINATION OF THE AGREEMENT
 
-The Agreement shall terminate when the project assignment, described in Attachment 1, has been stated as completed through the decision by the Project Management Team; or on 30 April 2007, at the latest. The Agreement may be dissolved earlier by the written agreement of the Contracting Parties, if continuing the Project proves to be inexpedient. In such a case, the Contracting Parties shall have no liability for damages to one another, and they shall have no repayment obligation for costs incurred.
+The Agreement shall terminate when the project assignment, described in Attachment 1, has been stated as completed through the decision by the Project Management Team; or on 31 December 2016, at the latest. The Agreement may be dissolved earlier by the written agreement of the Contracting Parties, if continuing the Project proves to be inexpedient. In such a case, the Contracting Parties shall have no liability for damages to one another, and they shall have no repayment obligation for costs incurred. Rights and ownership to the project materials and result remain the sole property of the project group as determined prior in the section: "contractual rights and obligations", after the termination of the agreement.
 
 17 ATTACHMENTS TO THE AGREEMENT AND ORDER OF PRIORITY
 
 The Agreement includes the following attachments:
 
 Attachment 1: Project Plan
-
-Attachment 2: Composition of the Project Management Team
 
 In the event of any conflict between the Agreement and its attachments, the present Agreement shall take precedence, followed by the attachments in numerical order, from smallest to largest number.
 
@@ -109,18 +92,14 @@ This Agreement shall become effective upon signing by both Contracting Parties. 
 
 Jyväskylä University of Applied Sciences
 
-School of Information Technology
+JAMK
 
 Jyväskylä _______________
 
-Matti Mieskolainen
-
-Manager of FLEX’s Programme
-
-XX Project
+Project Team Jargon
 
 Jyväskylä _______________
 
-Member 1 Member 2 Member 3
+Aleksi Tommila, Janne Möttölä, Aleksi Vuorela,
 
-Member 4 Member 5
+Sami Autio,  Joonas Lähteinen
