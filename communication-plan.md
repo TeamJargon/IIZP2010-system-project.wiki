@@ -18,7 +18,7 @@ Used communication tools on project x: Phone, E-mail, websites, trello, slack, w
 Internal communication in this case mean all communication which happens inside project team. Internal communication primary objective is transmit information to team members and support team collaboration. Internal communication is base of all external information.
 Project x used internal communication tools are formal- and informal channels. Project team gather on monday mornigns scrum meettings, where discuss upcoming week tasks and go through the previous week's events. Team leader prepare scrum meeting agenda and make week schedule, which will be added to trello. All project documentation are stored on team personal cloud or trello, which team members will actively keep track. Secretary will inform and makes notes of essential events and report team members by email.
 Used tools to support Internal- and external communication:
--Trello, 
+-	Trello, 
 Slack,
 WhatsApp,
 
