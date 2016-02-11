@@ -13,15 +13,14 @@ Communication plan is meant to define used communication tools and channels what
 
 Used communication tools on project x: Phone, E-mail, websites, trello, slack, whatsApp and scrum meettings.
 
-# Literary communicatinon schemas
-
-Projektiin liittyvässä kirjallisessa viestinnässä käytetään Yrityksen viestintä –kirjassa (Kortetniemi, 1997) esitettyjä asiakirjamalleja / JAMKin raportointiohjetta / jotain muuta (mitä?). Dokumenttien elektroninen tallennusmuoto määritellään tarkemmin erityisessä dokumentointisuunnitelmassa. 
-
 #	Internal communication
 
 Internal communication in this case mean all communication which happens inside project team. Internal communication primary objective is transmit information to team members and support team collaboration. Internal communication is base of all external information.
 Project x used internal communication tools are formal- and informal channels. Project team gather on monday mornigns scrum meettings, where discuss upcoming week tasks and go through the previous week's events. Team leader prepare scrum meeting agenda and make week schedule, which will be added to trello. All project documentation are stored on team personal cloud or trello, which team members will actively keep track. Secretary will inform and makes notes of essential events and report team members by email.
-
+Used tools to support Internal- and external communication:
+-Trello, 
+Slack,
+WhatsApp,
 
 Sekä sisäisen että ulkoisen viestinnän tukena käytetään lisäksi seuraavia apuvälineitä:
 -	[LN sovellus], johon sisällytetään tiedot muun dokumentaation ulkopuolisista kontakteista eri sidosryhmien kanssa (esim. puhelu toimeksiantajalle).  
