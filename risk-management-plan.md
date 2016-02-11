@@ -6,7 +6,7 @@
 | RIS02 | Specifications do not meet the needs of users | S3 | Project manager | Redefine specifications |
 | RIS03 | The inadequacy of human resources | S2 | Everyone | Distribute work load |
 | RIS04 | The inadequacy of skills | S3 | Everyone | Ask for help |
-| RIS05 | Delays in the necessary decisions | S3 | Project manager | |
+| RIS05 | Delays in the necessary decisions | S3 | Project manager | Make the decisions |
 | RISXX | | | | |
 
 | Stability class | Description | Other |
