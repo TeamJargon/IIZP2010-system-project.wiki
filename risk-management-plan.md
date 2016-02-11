@@ -4,8 +4,8 @@
 |:----|:----|:----|:----|:----|:----|
 | RIS01 | A team member contracts the flu |  S3 | Everyone | Inform project manager. |
 | RIS02 | Specifications do not meet the needs of users | S3 | Project manager | |
-| RIS03 | The inadequacy of human resources | S2 | Everyone | |
-| RIS04 | The inadequacy of skills | S3 | Everyone | |
+| RIS03 | The inadequacy of human resources | S2 | Everyone | Distribute work load |
+| RIS04 | The inadequacy of skills | S3 | Everyone | Ask for help |
 | RIS05 | Delays in the necessary decisions | S3 | Project manager | |
 | RISXX | | | | |
 
