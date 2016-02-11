@@ -73,5 +73,6 @@
 | Sami Autio | 27.1.2016 | 1 h | mockup designing |
 | Sami Autio | 28.1.2016 | 2 h | interview with the client |
 | Sami Autio | 1.2.2016 | 3 h | create mockup |
+| Sami Autio | 4.2.2016 | 2 h | translating documents |
 | Sami Autio | 8.2.2016 | 3 h | database stuff |
 | Total hours | =  | 25/90 h | Estimated total hours 90 h |
