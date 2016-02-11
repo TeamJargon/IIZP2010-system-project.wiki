@@ -11,7 +11,7 @@ Communication plan is meant to define used communication tools and channels what
 
 #	Generally used information channels
 
-Used communication tools on project x: Phone, E-mail, websites, trello, slack, whatsApp and scrum meettings.
+Used communication tools on project x: Phone, E-mail, websites, trello, slack, whatsApp and scrum meetings.
 
 #	Internal communication
 
@@ -23,6 +23,7 @@ Used tools to support Internal- and external communication:
 -	WhatsApp, which is used for internal communication
 
 #	Communication with guidance counselors
+Communication between project team and guidance counselor is ment to enable unobstructed and flawless project control and that way
 
 Projektiryhmän ja ohjaajien välisen viestinnän tehtävä on mahdollistaa ohjaajille esteetön ja täydellinen projektin seuranta ja sitä kautta antaa heille riittävät resurssit tukea projektin etenemistä. Keskeisin viestintäkanava tulee olemaan [LN dokumenttitietokanta] sekä [keskiviikkoiset] ohjaajapalaverit [hh]:n kanssa. Projektisihteeri valmistelee ohjaajapalaverien esityslistat ja kirjoittaa niistä muistiot. Edellä mainittujen viestintäkanavien lisäksi tärkein viestintätapa on [sähköposti], muita tapoja käytetään mahdollisuuksien mukaan ja tarvittaessa. Kaikista keskeisistä projektiin liittyvistä tapahtumista tiedotetaan ohjaajille ainakin yhdellä edellä mainituista kanavista.
 
