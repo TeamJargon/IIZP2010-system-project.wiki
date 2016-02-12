@@ -11,21 +11,20 @@ Communication plan is meant to define used communication tools and channels what
 
 #	Generally used information channels
 
-Used communication tools on project x: Phone, E-mail, websites, trello, slack, whatsApp and scrum meetings.
+Generally used communication tools on project x: Phone, E-mail, websites, trello, slack, whatsApp and scrum meetings.
 
 #	Internal communication
 
 Internal communication in this case mean all communication which happens inside project team. Internal communication primary objective is transmit information to team members and support team collaboration. Internal communication is base of all external information.
-Project x used internal communication tools are formal- and informal channels. Project team gather on monday mornigns scrum meettings, where discuss upcoming week tasks and go through the previous week's events. Team leader prepare scrum meeting agenda and make week schedule, which will be added to trello. All project documentation are stored on team personal cloud or trello, which team members will actively keep track. Secretary will inform and makes notes of essential events and report team members by email.
+Project team gather on monday morning scrum meetings, where discuss upcoming week tasks and go through the previous week's events. Team leader prepare scrum meeting agenda and make week schedule, which will be added to trello. All project documentation are stored on team personal cloud or trello, which team members will actively keep track. Secretary will inform and makes notes of essential events and report team members by email.
 Used tools to support Internal- and external communication:
 -	Trello, which is used for task management
 -	Slack, which is used for share notes
 -	WhatsApp, which is used for internal communication
 
 #	Communication with guidance counselors
-Communication between project team and guidance counselor is ment to enable unobstructed and flawless project control and that way
 
-Projektiryhmän ja ohjaajien välisen viestinnän tehtävä on mahdollistaa ohjaajille esteetön ja täydellinen projektin seuranta ja sitä kautta antaa heille riittävät resurssit tukea projektin etenemistä. Keskeisin viestintäkanava tulee olemaan [LN dokumenttitietokanta] sekä [keskiviikkoiset] ohjaajapalaverit [hh]:n kanssa. Projektisihteeri valmistelee ohjaajapalaverien esityslistat ja kirjoittaa niistä muistiot. Edellä mainittujen viestintäkanavien lisäksi tärkein viestintätapa on [sähköposti], muita tapoja käytetään mahdollisuuksien mukaan ja tarvittaessa. Kaikista keskeisistä projektiin liittyvistä tapahtumista tiedotetaan ohjaajille ainakin yhdellä edellä mainituista kanavista.
+Communication between project team and guidance counselor is ment to enable unobstructed and flawless project monitoring and that way guidance counselor can give enough resources to support the progress of the project. Essential communication channel will be wednesday guidance counselor meetings. Secretary prepares guidance counselor meetings agenda and make notes. Main communication channel between project parties is by email, other communication channels are used when needed. Every essential events which are related to this project will be reported to guidance counselor by above-mentioned channels.
 
 #	Communication with client
 
