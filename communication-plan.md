@@ -28,7 +28,9 @@ Communication between project team and guidance counselor is ment to enable unob
 
 #	Communication with client
 
-Projektiryhmän ja toimeksiantajan edustajien välisessä viestinnässä ovat keskeisessä asemassa [erilaiset kokoukset ja tapaamiset]. Näistä säännöllisiä ovat johtoryhmän kokoukset, joihin esityslistan valmistelee projektipäällikkö. Edellisten lisäksi käytetään ensisijaisena viestintäkanavana [sähköpostia] ja toissijaisena [puhelinta]. Kaikista projektia koskevista dokumenteistä lähettää projektisihteeri sähköpostitse kopiot toimeksiantajan edustajille. Juoksevissa asioissa toimeksiantajan puolesta vastaa [nn] ja projektin hallinnosta [yy].
+Meetings and appointments are crucial information sharing ways between team and client. Executive committee will regularly takes meetings, where team leader prepares the agenda. In addition to the above main communication channel is by emails and secondary communication channel is by phones. Every documents which are related to this project secretary will send copies to the client by email.
+
+Juoksevissa asioissa toimeksiantajan puolesta vastaa [nn] ja projektin hallinnosta [yy].
 
 # Communication with other parties
 
