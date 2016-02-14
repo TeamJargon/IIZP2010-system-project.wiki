@@ -36,6 +36,4 @@ Team decide best communication channel with other parties, which provide flawles
 
 #	Communication control and evaluation
 
-Communication will be assessed continuously during the project, particularly on 
-
-Viestinnän onnistumista arvioidaan projektin aikana jatkuvasti ja erityisesti viikko- ja ohjaajapalavereissä sekä viestintäopintojen yhteydessä.  Mahdollisiin epäkohtiin puututaan välittömästi ja viestintäsuunnitelmaa muutetaan tarpeen niin vaatiessa.
+Communication will be assessed continuously during the project, particularly on scrum- and guidance counselor meetings. Possible defects will be handled immediately and communication plan can be modified , if needed.
