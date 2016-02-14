@@ -32,11 +32,10 @@ Meetings and appointments are crucial information sharing ways between team and 
 
 # Communication with other parties
 
-Communication channels between other parties 
-
-Viestinnässä ulkopuolisten kanssa käytetään projektiryhmäläisten omaa harkintaa.  Osalle ulkopuolisista sidosryhmistä (muut projektit, osa laitoksen henkilökunnasta) on mahdollisuus viestiä [LN keskustelutietokannan] avulla. Lisäksi ulkopuolisille sidosryhmille on tarjolla informaatiota X projektin www sivustossa.
-
+Team decide best communication channel with other parties, which provide flawless information flow. Other stakeholders can get more information about the project X on team website.
 
 #	Communication control and evaluation
+
+Communication will be assessed continuously during the project, particularly on 
 
 Viestinnän onnistumista arvioidaan projektin aikana jatkuvasti ja erityisesti viikko- ja ohjaajapalavereissä sekä viestintäopintojen yhteydessä.  Mahdollisiin epäkohtiin puututaan välittömästi ja viestintäsuunnitelmaa muutetaan tarpeen niin vaatiessa.
