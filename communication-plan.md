@@ -28,11 +28,11 @@ Communication between project team and guidance counselor is ment to enable unob
 
 #	Communication with client
 
-Meetings and appointments are crucial information sharing ways between team and client. Executive committee will regularly takes meetings, where team leader prepares the agenda. In addition to the above main communication channel is by emails and secondary communication channel is by phones. Every documents which are related to this project secretary will send copies to the client by email.
-
-Juoksevissa asioissa toimeksiantajan puolesta vastaa [nn] ja projektin hallinnosta [yy].
+Meetings and appointments are crucial information sharing ways between team and client. Executive committee will regularly takes meetings, where team leader prepares the agenda. In addition to the above main communication channel is by emails and secondary communication channel is by phones. Every documents which are related to this project, secretary will send copies to the client by email.
 
 # Communication with other parties
+
+Communication channels between other parties 
 
 Viestinnässä ulkopuolisten kanssa käytetään projektiryhmäläisten omaa harkintaa.  Osalle ulkopuolisista sidosryhmistä (muut projektit, osa laitoksen henkilökunnasta) on mahdollisuus viestiä [LN keskustelutietokannan] avulla. Lisäksi ulkopuolisille sidosryhmille on tarjolla informaatiota X projektin www sivustossa.
 
