@@ -153,12 +153,12 @@ All the plans, contracts and specifications will be reviewed by the project grou
 The Project Contract will be reviewed by the executive committee before it is signed.
 
 
-## 4.6 Plans suplementing the project plan
+## 4.6 Plans supplementing the project plan
 
 * Communication plan
 * Risk Management Plan
 * Project Contract
-* Requirement Specification
+* [Requirement Specification](https://github.com/TeamJargon/IIZP2010-system-project/wiki/risk-management-plan)
 * Test Plan
 * Technical Specification
 * User guide
@@ -198,10 +198,6 @@ KURSSIN LOPPUMISEN PÄIVÄMÄÄRÄ TÄHÄN
 
 The ending seminar will be held at XXXXXXXXXXXXXXXXX
 
-## 6.5 Project endreport
+## 6.5 Project end report
 
 The endreport will be finished before the last meeting of the executive committee.
-
-
-Liitteet
-Projektisuunnitelmaa täydentävät suunnitelmat esitetään liitteenä.
