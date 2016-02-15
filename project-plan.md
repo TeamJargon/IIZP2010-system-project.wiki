@@ -155,13 +155,13 @@ The Project Contract will be reviewed by the executive committee before it is si
 
 ## 4.6 Plans supplementing the project plan
 
-* Communication plan
-* Risk Management Plan
-* Project Contract
-* [Requirement Specification](https://github.com/TeamJargon/IIZP2010-system-project/wiki/risk-management-plan)
+* [Communication plan](https://github.com/TeamJargon/IIZP2010-system-project/wiki/communication-plan)
+* [Risk Management Plan](https://github.com/TeamJargon/IIZP2010-system-project/wiki/risk-management-plan)
+* [Project Contract](https://github.com/TeamJargon/IIZP2010-system-project/wiki/project-contract)
+* [Requirement Specification](https://github.com/TeamJargon/IIZP2010-system-project/wiki/requirements-specification)
 * Test Plan
-* Technical Specification
-* User guide
+* [Technical Specification](https://github.com/TeamJargon/IIZP2010-system-project/wiki/technical-documentation)
+* [User guide](https://github.com/TeamJargon/IIZP2010-system-project/wiki/installation-guide)
 
 ##4.7 Review- and update dates for plans
 
