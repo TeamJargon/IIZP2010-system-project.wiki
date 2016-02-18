@@ -96,7 +96,7 @@ In the event of any conflict between the Agreement and its attachments, the pres
 
 18 SIGNATURES AND DATE
 
-This Agreement shall become effective upon signing by both Contracting Parties. Two identical copies of the Agreement have been made, one for each Contracting Party.
+This Agreement shall become effective upon signing by both Contracting Parties. Three identical copies of the Agreement have been made, one for each Contracting Party.
 
 Schoolf of Health and Social Studies
 
