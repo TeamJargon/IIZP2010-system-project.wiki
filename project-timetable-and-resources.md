@@ -7,4 +7,4 @@
 
 [Project GANTT-diagram](http://student.labranet.jamk.fi/~H8951/jarjestelmaprojekti/J%C3%A4rjestelm%C3%A4projektiGANT.png)
 
-Estimation of project cost: 50€ x 100h x5 = 25000€.
+Estimation of project cost: 50€ * 100h * 5 * 1.24 = 31000€.
