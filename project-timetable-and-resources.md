@@ -4,3 +4,5 @@
 * 18.2.2016 **Documents pre-review** :bangbang:
 * 15.2.2016 **Mockup demo** :bangbang:
 * 28.1.2016 **Interview with the client, prepare questions** :bangbang:
+
+[Project GANTT-diagram](http://student.labranet.jamk.fi/~H8951/jarjestelmaprojekti/J%C3%A4rjestelm%C3%A4projektiGANT.png)
