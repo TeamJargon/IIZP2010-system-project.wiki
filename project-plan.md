@@ -31,7 +31,7 @@ The idea of the project is to create a proof of concept about a game for learnin
 
 ## 1.1 Background and baselines
 
-The baseline of the project was to develop a proof of concept about a learning game, for the School of Health and Social Studies, for students to improve their medicine recognition skills. The project is being done at the course, System Project IIZP2010, held by JAMK university of applied sciences information technology institute.
+The baseline of the project was to develop a proof of concept about a learning game, for the School of Health and Social Studies, for students to improve their medicine recognition skills. The project is being done at the course, System Project IIZP2010, held by JAMK university of applied sciences.
 
 ## 1.2 Aims and tasks
 
@@ -63,7 +63,7 @@ A review is a procedure for checking out a supposedly completed part of the proj
 
 ## 2.1 Organization introduction
 
-The project organization includes five students from JAMK university of applied sciences information technology institute, course tutors and the representatives of the employer.
+The project organization includes five students from JAMK university of applied sciences, course tutors and the representatives of the employer.
 
 [Project organization info](https://github.com/TeamJargon/IIZP2010-system-project/wiki/Project-organization-info)
 
