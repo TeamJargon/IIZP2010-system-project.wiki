@@ -92,6 +92,7 @@ Produce a product.
 
 # 3. The timetable of the project
 
+[Timetable & resources](https://github.com/TeamJargon/IIZP2010-system-project/wiki/project-timetable-and-resources)
 The project is supposed to be finished during the IIZP2010 course.
 
 ## 3.1 Segmentation and phasing, sprints and stages
