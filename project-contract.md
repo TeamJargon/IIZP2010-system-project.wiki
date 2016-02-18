@@ -102,11 +102,13 @@ Schoolf of Health and Social Studies
 
 Jyväskylä _________________________
 
+
+
 Jyväskylä University of Applied Sciences
 
-JAMK
-
 Jyväskylä _________________________
+
+
 
 Project Team Jargon
 
