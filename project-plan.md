@@ -147,7 +147,7 @@ Documents will be archived in the project wiki.
 
 ## 4.4 Risk control
 
-The risk management will be specified in the risk specifications.
+The risk management will be specified in the [risk specifications](https://github.com/TeamJargon/IIZP2010-system-project/wiki/risk-management-plan).
 
 ## 4.5 Reviewing procedure
 
