@@ -133,9 +133,15 @@ Different sections of the software:
   * UI
   * Database
 
+## Technologies
+
+ * **Client front-end:** Native web browser technologies - HTML, CSS and JavaScript
+ * **Game programming:** Suggested framework [Phaser](http://phaser.io/)
+ * **Server back-end:** PHP
+ * **Database:** MySQL
+
 
 ## UI prototype
-
 
 [NinjaMock demo](http://student.labranet.jamk.fi/~H8346/projekti/)
 
