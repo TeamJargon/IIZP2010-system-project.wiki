@@ -5,25 +5,29 @@ AGREEMENT ON STUDY PROJECT COOPERATION
 
 1 CONTRACTING PARTIES
 
-The present project agreement (hereafter Agreement) has been made between the School of Information Technology of Jyväskylä University of Applied Sciences (hereafter JAMK) and the XX Project Group (hereafter the Group). Each member of the Group shall be responsible for compliance with the obligations of the Agreement for her/his part.
+The present project agreement (hereafter Agreement) has been made between the Jyväskylä University of Applied Sciences (hereafter JAMK) represented by Marko Rintamäki, the Jargon Project Group (hereafter the Group) represented by Janne Möttölä, Aleksi Tommila, Sami Autio and Aleksi Vuorela and the School of Health and Social Studies represented by Niilo Kuokkanen. Each member of the Group shall be responsible for compliance with the obligations of the Agreement for her/his part.
 
 2 SUBJECT OF AGREEMENT
 
-The Agreement shall concern the development project also called the cluster of despair and woe (hereafter Project).The project will aim to produce a proof of concept educational game in the field of medicine. More specifically, the project aims to provide entertaining, easy to learn, easy to use tool for learning and better remembering different kinds of medicine, with different affecting chemicals, different means of administration and different applications.  
+The Agreement shall concern the development project worked by team Jargon under the study module IIZP2010-System-project (hereafter Project).The project will aim to produce a proof of concept for an educational game in the field of medicine. More specifically, the project aims to provide an entertaining, easy to learn, easy to use tool for learning and better remembering different kinds of medicine, with different affecting chemicals, different means of administration and different applications.  
 
 3 CONTRACTUAL OBLIGATIONS OF THE PARTIES
 
-3.1 JAMK School of Information Technology
+3.1 JAMK
 
-JAMK be obliged to specify the details of the project plan together with the Group, to give the Group the materials and data it needs, and to provide the Group with guidance and training regarding content, in order to achieve project objectives. In addition, the School of Information Technology shall be obliged to provide the Project with work premises, existing hardware, software, and other tools and items reserved for the Project. JAMK shall also provide the Group with guidance and training, mainly in groups, supporting the implementation of the project process.
+JAMK be obliged to specify the details of the project plan together with the Group, to give the Group the materials and data it needs, and to provide the Group with guidance and training regarding content, in order to achieve project objectives. In addition, JAMK shall be obliged to provide the Group with work premises, existing hardware, software, and other tools and items reserved for the Project. JAMK shall also provide the Group with guidance and training, mainly in groups, supporting the implementation of the project process.Lastly, JAMK is obliged to review the whole project done by the Group and grade it.
 
-3.3 The Project Group
+3.2 The Project Group
 
 The Group shall be obliged to implement the Project in compliance with the project plan (Attachment 1), the specifications made to it later by the Project Management Team, and other amendments potentially agreed upon. The project work load of each Group member shall be about 90 working hours.
 
+3.3 School of Health and Social Studies
+
+As the client the School of Health and Social Studies have the obligation to inform the project group and the representative of JAMK of any changes concerning the aim of the project. They are also obliged to review the final proof of concept-product produced by the Group for evaluation and grading done by JAMK. 
+
 4 CONTRACTUAL RIGHTS OF THE PARTIES
 
-4.1 JAMK School of Information Technology
+4.1 JAMK
 
 JAMK shall have the right to use the Project as a proof of concept and as reference material for the project of designing and producing the actual final product. All documentation, art and possible innovations are owned by the project group and their use is by separate, unanimous permission from the project group only. JAMK however, is allowed to review all materials, documents, art and the final product in the process of student evaluation.
 
@@ -31,13 +35,17 @@ JAMK shall have the right to use the Project as a proof of concept and as refere
 
 The project group shall reserve full rights to their work, including the right to modify and forward, to the results specified in the project plan of the Project (Attachment 1). This also includes any and all documentation, materials and art produced during the project process.
 
+4.3 School of Health and Social Studies
+
+The School of Health and Social Studies will have no direct rights to the materials or products produced by the project. They will however have rights to the final product produced by JAMK. Definition of said rights are between JAMK and School of Health and Social Studies and do not directly involve the Group and this contract.
+
 5 INTANGIBLE RIGHTS
 
 Potential inventions, as well as works protected by copyrights and intangible rights protected by other intangible rights, produced in the Project, shall belong solely to the Project Group.
 
 6 RIGHT TO MATERIALS AND DATA
 
-After termination of the Project, the proprietary rights, copyrights and other rights to the materials and data of the Project shall remain the sole property of the Project Group, unless unanimously agreed upon separately by the project group with JAMK School of Information Technology. 
+After termination of the Project, the proprietary rights, copyrights and other rights to the materials and data of the Project shall remain the sole property of the Project Group, unless unanimously agreed upon separately by the project group with JAMK and or School of Health and Social Studies. 
 
 7 AMENDMENTS TO THE AGREEMENT
 
@@ -49,7 +57,7 @@ The Group shall report to JAMK on the progress of the Project in compliance with
 
 11 GUARANTEE AND MAINTENANCE
 
-Due to the educational nature of the Project and the licensing clauses of the software, accepted for educational use, which the School of Information Technology shall provide to the Project and the nature of the project as a study module producing a proof of concept result for student evaluation, the results of the Project does not warrant guarantee nor maintenance.
+Due to the educational nature of the Project and the licensing clauses of the software, accepted for educational use, which JAMK shall provide to the Project and the nature of the project as a study module producing a proof of concept result for student evaluation, the results of the Project does not warrant guarantee nor maintenance.
 
 12 COMPENSATION FOR DAMAGES, LIMITATION OF RISKS, RESOLUTION OF DISPUTES
 
@@ -68,7 +76,7 @@ The Contracting Parties shall be obliged to maintain secrecy in respect of confi
 14 GIVING STATEMENTS
 
 Because the subject of this Agreement is a course, the staff members of JAMK shall have no right to give statements to external parties, during or after the Project, regarding the work of an individual student or the Group in the Project,
-without a separate permission from the student. An exception to this shall be the individual grade of each student, entered in the record of credits in connection with the course assessment of the School of Information Technology.
+without a separate permission from the student. An exception to this shall be the individual grade of each student, entered in the record of credits in connection with the course assessment of JAMK.
 
 15 TRANSFER OF THE AGREEMENT
 
@@ -90,15 +98,19 @@ In the event of any conflict between the Agreement and its attachments, the pres
 
 This Agreement shall become effective upon signing by both Contracting Parties. Two identical copies of the Agreement have been made, one for each Contracting Party.
 
+Schoolf of Health and Social Studies
+
+Jyväskylä _________________________
+
 Jyväskylä University of Applied Sciences
 
 JAMK
 
-Jyväskylä _______________
+Jyväskylä _________________________
 
 Project Team Jargon
 
-Jyväskylä _______________
+Jyväskylä _________________________
 
 Aleksi Tommila, Janne Möttölä, Aleksi Vuorela,
 
