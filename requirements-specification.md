@@ -42,13 +42,7 @@ The supplier is JAMK Institute of Information Technology.
 
 ### Timetable
 
-
-| Leg | Starts | Ends |
-|:-----:|:-----:|:-----:|
-| Mockup demo | 15.2.2016 | 15.2.2016 |
-| Stakeholder meeting | 28.1.2016 | 28.1.2016 |
-| Pre-review | week 7? | week 7? |
-| Requirements specification handed over | week 8? | week 8? |
+[Timetable](https://github.com/TeamJargon/IIZP2010-system-project/wiki/project-timetables)
 
 ## Stakeholders and customers
 
