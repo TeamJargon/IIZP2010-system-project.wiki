@@ -42,7 +42,7 @@ The supplier is JAMK Institute of Information Technology.
 
 ### Timetable
 
-[Timetable](https://github.com/TeamJargon/IIZP2010-system-project/wiki/project-timetables)
+[Timetable](https://github.com/TeamJargon/IIZP2010-system-project/wiki/project-timetable-and-resources)
 
 ## Stakeholders and customers
 
