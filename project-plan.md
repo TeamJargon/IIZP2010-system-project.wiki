@@ -178,6 +178,7 @@ When the IIZP2010 course ends, the project will be terminated regardless of the 
 
 Information will be mediated through Trello, Slack, Whatsapp, and personal meetings in the project rooms.
 Used project rooms will be mainly D422, DPROJEKTIHUONENUMERO, D431, but others may also be used if need be.
+You can see the [communication plan](https://github.com/TeamJargon/IIZP2010-system-project/wiki/communication-plan) here.
 The project will be monitored while it is moving on.
 
 # 6. Ending the project
