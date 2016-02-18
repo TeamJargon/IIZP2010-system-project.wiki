@@ -1,9 +1,6 @@
 
-
-## Liitä GANT-kaavio osaksi projektisuunnitelmaa..
-
-
-https://fi.wikipedia.org/wiki/Gantt-kaavio
-
-
-[Mikä hä?](https://www.google.fi/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=gant%20chart)
+## Important dates
+* 22.2.2016 **Sign project contract** :bangbang:
+* 18.2.2016 **Documents pre-review** :bangbang:
+* 15.2.2016 **Mockup demo** :bangbang:
+* 28.1.2016 **Interview with the client, prepare questions** :bangbang:
