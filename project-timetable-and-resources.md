@@ -7,4 +7,7 @@
 
 [Project GANTT-diagram](http://student.labranet.jamk.fi/~H8951/jarjestelmaprojekti/J%C3%A4rjestelm%C3%A4projektiGANT.png)
 
+## Resources
+The project group has five members, each with a 50€/h salary. There is 100h time reserved for the project for each team member.
+
 Estimation of project cost: 50€ * 100h * 5 * 1.24 = 31000€.
