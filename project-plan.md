@@ -50,7 +50,7 @@ The spoken language will be English, so every student can access and use its mer
 
 ## 1.4 Rights
 
-The rights are defined in the project contract.
+The rights are defined in the [project contract](https://github.com/TeamJargon/IIZP2010-system-project/wiki/project-contract).
 
 ## 1.5 Terms and definitions
 
