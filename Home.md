@@ -13,11 +13,11 @@
 | [Project status](project-status) | Aleksi V | | | |
 | [Working hours](working-hours) | Aleksi V | | | |
 | [Team introduction](Project-organization-info) | Janne M | | | |
-| [Timetable & resources](project-timetable-and-resources) | Aleksi T | | | |
+| [Timetable & resources](project-timetable-and-resources) | Aleksi T | | Done | |
 | [Project plan](project-plan) | Janne M | | Done | |
-| [Communication plan](communication-plan) | Joonas L | | | |
+| [Communication plan](communication-plan) | Joonas L | | Done  | |
 | [Risk management plan](risk-management-plan) | Sami A | | Done | |
-| [Project contract](project-contract) | Aleksi T | | | |
+| [Project contract](project-contract) | Aleksi T | | Done  | |
 | [Requirements specification](requirements-specification) | Aleksi V | | Done | |
 | [Technical documentation](technical-documentation) | Sami A | | | |
 | [Instructions & documentation](installation-guide) | ? | | | |
