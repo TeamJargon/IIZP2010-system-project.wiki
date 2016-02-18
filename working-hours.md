@@ -13,7 +13,8 @@
 | Janne Möttölä | 8.2.2016 | 3 h | create and translate project plan |
 | Janne Möttölä | 11.2.2016 | 2 h | create Powerpoint presentation of the game |
 | Janne Möttölä | 15.2.2016 | 4 h | mockup demo and improving mockup based on the feedback |
-| Total hours | =  | 27/90 h | Estimated total hours 90 h |
+| Janne Möttölä | 18.2.2016 | 2 h | documents pre-review |
+| Total hours | =  | 29/90 h | Estimated total hours 90 h |
 
 ## Aleksi Tommila
 
@@ -29,7 +30,8 @@
 | Aleksi Tommila | 8.2.2016 | 3 h | create project contract |
 | Aleksi Tommila | 11.2.2016 | 2 h | continue project contract |
 | Aleksi Tommila | 15.2.2016 | 4 h | mockup demo and improving mockup based on the feedback |
-| Total hours | =  | 25/90 h | Estimated total hours 90 h |
+| Aleksi Tommila | 18.2.2016 | 2 h | documents pre-review |
+| Total hours | =  | 27/90 h | Estimated total hours 90 h |
 
 ## Aleksi Vuorela
 
@@ -46,7 +48,8 @@
 | Aleksi Vuorela | 8.2.2016 | 1 h | finish requirements specification |
 | Aleksi Vuorela | 11.2.2016 | 2 h | create letter of invitation |
 | Aleksi Vuorela | 15.2.2016 | 4 h | mockup demo and improving mockup based on the feedback |
-| Total hours | =  | 26/90 h | Estimated total hours 90 h |
+| Aleksi Vuorela | 18.2.2016 | 2 h | documents pre-review |
+| Total hours | =  | 28/90 h | Estimated total hours 90 h |
 
 ## Joonas Lähteinen
 
@@ -65,7 +68,8 @@
 | Joonas Lähteinen | 8.2.2016 | 3 h | create mockup |
 | Joonas Lähteinen | 11.2.2016 | 2 h | create communication plan |
 | Joonas Lähteinen | 15.2.2016 | 4 h | mockup demo and improving mockup based on the feedback |
-| Total hours | =  | 30.5/90 h | Estimated total hours 90 h |
+| Joonas Lähteinen | 18.2.2016 | 2 h | documents pre-review |
+| Total hours | =  | 32.5/90 h | Estimated total hours 90 h |
 
 ## Sami Autio
 
@@ -85,4 +89,5 @@
 | Sami Autio | 8.2.2016 | 3 h | database stuff |
 | Sami Autio | 11.2.2016 | 2 h | create risk management plan |
 | Sami Autio | 15.2.2016 | 4 h | mockup demo and improving mockup based on the feedback |
-| Total hours | =  | 33/90 h | Estimated total hours 90 h |
+| Sami Autio | 18.2.2016 | 2 h | documents pre-review |
+| Total hours | =  | 35/90 h | Estimated total hours 90 h |
