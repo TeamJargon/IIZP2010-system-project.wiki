@@ -1,3 +1,18 @@
+
+## 18.2.2016
+
+  * Done: new version of mockup planned based on the feedback we got at the demo event
+  * Now: documents pre-review
+  * Next: sign the contract and finaly start coding?
+  * Problems: none so far
+
+## 15.2.2016
+
+  * Done: all documents are ready for the pre-review
+  * Now: mockup demo and improving mockup based on the feedback
+  * Next: documents pre-review
+  * Problems: none so far
+
 ## 8.2.2016
 
   * Done: GANTT done, requirements specification and project plan started, mockup started
