@@ -12,7 +12,7 @@
 |:----:|:----:|:-----:|:-----:|:-----:|
 | [Project status](project-status) | Aleksi V | | | |
 | [Working hours](working-hours) | Aleksi V | | | |
-| [Team introduction](Project-organization-info) | Janne M | | | |
+| [Team introduction](Project-organization-info) | Janne M | | Done | |
 | [Timetable & resources](project-timetable-and-resources) | Aleksi T | | Done | |
 | [Project plan](project-plan) | Janne M | | Done | |
 | [Communication plan](communication-plan) | Joonas L | | Done  | |
