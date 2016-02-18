@@ -10,7 +10,6 @@
 
 | Item | In charge | Misc | Notes | 
 |:----:|:----:|:-----:|:-----:|:-----:|
-| [Timetables](project-timetables) | Aleksi V | | | |
 | [Project status](project-status) | Aleksi V | | | |
 | [Working hours](working-hours) | Aleksi V | | | |
 | [Team introduction](Project-organization-info) | Janne M | | | |
