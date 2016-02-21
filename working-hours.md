@@ -49,7 +49,8 @@
 | Aleksi Vuorela | 11.2.2016 | 2 h | create letter of invitation |
 | Aleksi Vuorela | 15.2.2016 | 4 h | mockup demo and improving mockup based on the feedback |
 | Aleksi Vuorela | 18.2.2016 | 2 h | documents pre-review |
-| Total hours | =  | 28/90 h | Estimated total hours 90 h |
+| Aleksi Vuorela | 21.2.2016 | 3 h | learning phaser |
+| Total hours | =  | 31/90 h | Estimated total hours 90 h |
 
 ## Joonas Lähteinen
 
