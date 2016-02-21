@@ -99,21 +99,33 @@ In the event of any conflict between the Agreement and its attachments, the pres
 This Agreement shall become effective upon signing by both Contracting Parties. Three identical copies of the Agreement have been made, one for each Contracting Party.
 
 Schoolf of Health and Social Studies
+Niilo Kuokkanen
 
 Jyväskylä _________________________
 
 
 
 Jyväskylä University of Applied Sciences
+Marko Rintamäki
 
 Jyväskylä _________________________
 
 
-
 Project Team Jargon
 
-Jyväskylä _____________________________________________________________________
+Jyväskylä 
+Joonas Lähteinen
 
-Aleksi Tommila, Janne Möttölä, Aleksi Vuorela,
+_________________________
+Sami Autio
 
-Sami Autio,  Joonas Lähteinen
+_________________________
+Aleksi Vuorela
+
+_________________________
+Janne Möttölä
+
+_________________________
+Aleksi Tommila
+
+_________________________
