@@ -116,15 +116,19 @@ Project Team Jargon
 Joonas Lähteinen
 
 Jyväskylä_________________________
+
 Sami Autio
 
 Jyväskylä_________________________
+
 Aleksi Vuorela
 
 Jyväskylä_________________________
+
 Janne Möttölä
 
 Jyväskylä_________________________
+
 Aleksi Tommila
 
 Jyväskylä_________________________
