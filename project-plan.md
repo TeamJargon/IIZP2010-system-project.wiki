@@ -195,11 +195,11 @@ All plans and specifications will be archived. The employer must clearly define 
 
 The project will end when the period of validity ends. The last deadline is when the IIZP2010 course ends, but the product may be finished before if the customer deems it finished.
 
-KURSSIN LOPPUMISEN PÄIVÄMÄÄRÄ TÄHÄN
+The course ends 27.4.2016 - 28.4.2016.
 
 ## 6.4 Ending seminar
 
-The ending seminar will be held at XXXXXXXXXXXXXXXXX
+The ending seminar will be held 20.4.2016 - 21.4.2016.
 
 ## 6.5 Project end report
 
