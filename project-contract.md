@@ -5,7 +5,7 @@ AGREEMENT ON STUDY PROJECT COOPERATION
 
 1 CONTRACTING PARTIES
 
-The present project agreement (hereafter Agreement) has been made between the Jyväskylä University of Applied Sciences (hereafter JAMK) represented by Marko Rintamäki, the Jargon Project Group (hereafter the Group) represented by Janne Möttölä, Aleksi Tommila, Sami Autio and Aleksi Vuorela and the School of Health and Social Studies represented by Niilo Kuokkanen. Each member of the Group shall be responsible for compliance with the obligations of the Agreement for her/his part.
+The present project agreement (hereafter Agreement) has been made between the Jyväskylä University of Applied Sciences (hereafter JAMK) represented by Marko Rintamäki, the Jargon Project Group (hereafter the Group) represented by Janne Möttölä, Aleksi Tommila, Sami Autio, Aleksi Vuorela and Joonas Lähteinen and the School of Health and Social Studies represented by Niilo Kuokkanen. Each member of the Group shall be responsible for compliance with the obligations of the Agreement for her/his part.
 
 2 SUBJECT OF AGREEMENT
 
