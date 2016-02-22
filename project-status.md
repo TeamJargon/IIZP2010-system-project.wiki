@@ -1,6 +1,6 @@
 ## 22.2.2016
 
-  * Done: documents reviewed and fixes identified
+  * Done: documents reviewed and faults identified
   * Now: fix documents, continue new version of mockup, learn phaser
   * Next: sign the contract and finaly start coding?
   * Problems: NO INTERNET... :exclamation: 
