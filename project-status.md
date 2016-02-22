@@ -3,7 +3,7 @@
   * Done: documents reviewed and fixes identified
   * Now: fix documents, continue new version of mockup
   * Next: sign the contract and finaly start coding?
-  * Problems: NO INTERNET...
+  * Problems: NO INTERNET... :exclamation: 
 
 ## 18.2.2016
 
