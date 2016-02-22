@@ -83,15 +83,18 @@ The supplier is JAMK Institute of Information Technology.
 ### Identify the active substance from the drug's name
   * There are several different commercial drug names that have the same active substance
   * **IMPORTANT**: identify the active substance from the drug's name :heavy_exclamation_mark:
-  * UI example?
 
 ### The amount of the active substance
 
   * **IMPORTANT**: identify the amount of the active substance in the drug :heavy_exclamation_mark:
 
+### Unit conversions
+
+  * minigame to learn to convert grams to milligrams etc.
+
 ### Number of drugs in the database
 
-  * 100-200 most important drugs
+  * ~30 most important drugs
 
 ### Drug administration
 
@@ -166,6 +169,7 @@ Features and order of implementation
   * **Database:** Database core (a couple of drugs only) - February 2016
   * **Game logic:** Identify the active substance from the drug's name - March 2016
   * **Game logic:** Identify the amount of the active substance in the drug - March 2016
+  * **Game logic:** Unit conversions - If there is time left
   * **Game logic:** Drug administration - If there is time left
   * **Database:** Increase the amount of drugs in the database - If there is time left
   * **Game logic:** Symptoms - If there is time left
