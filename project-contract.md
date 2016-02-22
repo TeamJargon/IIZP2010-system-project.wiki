@@ -55,11 +55,11 @@ The Agreement, excluding Attachment 1, may only be amended by a written agreemen
 
 The Group shall report to JAMK on the progress of the Project in compliance with the project plan (Attachment 1).
 
-11 GUARANTEE AND MAINTENANCE
+9 GUARANTEE AND MAINTENANCE
 
 Due to the educational nature of the Project and the licensing clauses of the software, accepted for educational use, which JAMK shall provide to the Project and the nature of the project as a study module producing a proof of concept result for student evaluation, the results of the Project does not warrant guarantee nor maintenance.
 
-12 COMPENSATION FOR DAMAGES, LIMITATION OF RISKS, RESOLUTION OF DISPUTES
+10 COMPENSATION FOR DAMAGES, LIMITATION OF RISKS, RESOLUTION OF DISPUTES
 
 JAMK shall be responsible for the use of the results of the Project.
 
@@ -69,24 +69,24 @@ The Contracting Parties shall be independently responsible for potential damages
 
 Disagreements over the interpretation of the Agreement shall be primarily resolved through negotiation. Should negotiation not resolve the dispute, the matter shall be handled in the District Court of Jyväskylä.
 
-13 CONFIDENTIALITY AND SECRECY
+11 CONFIDENTIALITY AND SECRECY
 
 The Contracting Parties shall be obliged to maintain secrecy in respect of confidential information.
 
-14 GIVING STATEMENTS
+12 GIVING STATEMENTS
 
 Because the subject of this Agreement is a course, the staff members of JAMK shall have no right to give statements to external parties, during or after the Project, regarding the work of an individual student or the Group in the Project,
 without a separate permission from the student. An exception to this shall be the individual grade of each student, entered in the record of credits in connection with the course assessment of JAMK.
 
-15 TRANSFER OF THE AGREEMENT
+13 TRANSFER OF THE AGREEMENT
 
 The Agreement may not be transferred without a prior written permission from the other Contracting Parties.
 
-16 TERMINATION OF THE AGREEMENT
+14 TERMINATION OF THE AGREEMENT
 
 The Agreement shall terminate when the project assignment, described in Attachment 1, has been stated as completed through the decision by the Project Management Team; or on 31 December 2016, at the latest. The Agreement may be dissolved earlier by the written agreement of the Contracting Parties, if continuing the Project proves to be inexpedient. In such a case, the Contracting Parties shall have no liability for damages to one another, and they shall have no repayment obligation for costs incurred. Rights and ownership to the project materials and result remain the sole property of the project group as determined prior in the section: "contractual rights and obligations", after the termination of the agreement.
 
-17 ATTACHMENTS TO THE AGREEMENT AND ORDER OF PRIORITY
+15 ATTACHMENTS TO THE AGREEMENT AND ORDER OF PRIORITY
 
 The Agreement includes the following attachments:
 
@@ -94,7 +94,7 @@ Attachment 1: Project Plan
 
 In the event of any conflict between the Agreement and its attachments, the present Agreement shall take precedence, followed by the attachments in numerical order, from smallest to largest number.
 
-18 SIGNATURES AND DATE
+16 SIGNATURES AND DATE
 
 This Agreement shall become effective upon signing by both Contracting Parties. Three identical copies of the Agreement have been made, one for each Contracting Party.
 
