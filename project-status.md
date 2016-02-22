@@ -1,3 +1,9 @@
+## 22.2.2016
+
+  * Done: documents reviewed and fixes identified
+  * Now: fix documents, continue new version of mockup
+  * Next: sign the contract and finaly start coding?
+  * Problems: NO INTERNET...
 
 ## 18.2.2016
 
