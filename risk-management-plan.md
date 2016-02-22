@@ -8,6 +8,7 @@
 | RIS04 | The inadequacy of skills | S3 | Everyone | Ask for help |
 | RIS05 | Delays in the necessary decisions | S3 | Project manager | Make delayed decisions |
 | RIS06 | Someone disappears from project organization | S1 | Project manager | Try to find solution |
+| RIS07 | Cannot access internet | S1 | Everyone | Try to find solution |
 
 | Stability class | Description | Other |
 |:----:|:----:|:----:|
