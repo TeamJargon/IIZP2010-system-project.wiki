@@ -53,7 +53,8 @@
 | Aleksi Vuorela | 18.2.2016 | 2 h | documents pre-review |
 | Aleksi Vuorela | 21.2.2016 | 4 h | learning phaser |
 | Aleksi Vuorela | 22.2.2016 | 6 h | learning phaser, planning, sign contract |
-| Total hours | =  | 38/90 h | Estimated total hours 90 h |
+| Aleksi Vuorela | 23.2.2016 | 2 h | planning code structure |
+| Total hours | =  | 40/90 h | Estimated total hours 90 h |
 
 ## Joonas Lähteinen
 
