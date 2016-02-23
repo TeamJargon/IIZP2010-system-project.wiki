@@ -6,7 +6,7 @@
 * [JargonApp](http://jargonapp.herokuapp.com/)
 * [UI Mockup](http://student.labranet.jamk.fi/~H8346/projekti/)
 
-![](http://ceblog.s3.amazonaws.com/wp-content/uploads/2015/05/jargon.jpg)
+![](http://i.imgur.com/fPqilYS.png)
 
 | Item | In charge | Misc | Notes | 
 |:----:|:----:|:-----:|:-----:|:-----:|
