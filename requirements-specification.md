@@ -1,4 +1,4 @@
-## "Drug identification game" requirements specification
+## "DrugGame" requirements specification
 
 Document version number 1.59
 
