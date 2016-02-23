@@ -157,7 +157,7 @@ Different sections of the software:
 ### Deployment diagram
 
 
-![](http://i.imgur.com/hwpJeyW.png)
+![](http://i.imgur.com/fPqilYS.png)
 
 
 ##  Release plan and prioritizing
