@@ -97,4 +97,5 @@
 | Sami Autio | 15.2.2016 | 4 h | mockup demo and improving mockup based on the feedback |
 | Sami Autio | 18.2.2016 | 2 h | documents pre-review |
 | Sami Autio | 22.2.2016 | 6 h | database stuff, planning, sign contract |
-| Total hours | =  | 41/90 h | Estimated total hours 90 h |
+| Sami Autio | 22.2.2016 | 4 h | creating database|
+| Total hours | =  | 45/90 h | Estimated total hours 90 h |
