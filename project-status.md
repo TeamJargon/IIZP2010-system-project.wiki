@@ -1,6 +1,6 @@
 ## 25.2.2016
 
-  * Done: contract signed and CODING STARTED :+1: :+1: :+1: 
+  * Done: contract signed and CODING HAS BEGAN! :+1:
   * Now: code, code, code...
   * Next: code, code, code...
   * Problems: none
