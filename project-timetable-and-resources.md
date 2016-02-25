@@ -10,6 +10,8 @@
 [Project GANTT-diagram](http://student.labranet.jamk.fi/~H8951/jarjestelmaprojekti/J%C3%A4rjestelm%C3%A4projekti%20GANT.png)
 
 ## Resources
+
+[Juttua lääkemuunnoksista](https://oppimateriaalit.jamk.fi/laakelaskenta/5-1-yksikot-muunnokset/)
 The project group has five members, each with a 50€/h salary. There is 100h time reserved for the project for each team member.
 
 Estimation of project cost: 50€ * 100h * 5 * 1.24 = 31000€.
