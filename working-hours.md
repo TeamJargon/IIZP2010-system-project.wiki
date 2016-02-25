@@ -15,7 +15,8 @@
 | Janne Möttölä | 15.2.2016 | 4 h | mockup demo and improving mockup based on the feedback |
 | Janne Möttölä | 18.2.2016 | 2 h | documents pre-review |
 | Janne Möttölä | 22.2.2016 | 6 h | planning, fix documents, sign contract |
-| Total hours | =  | 35/90 h | Estimated total hours 90 h |
+| Janne Möttölä | 25.2.2016 | 2 h | planning the general code structure, writing pseudocode |
+| Total hours | =  | 37/90 h | Estimated total hours 90 h |
 
 ## Aleksi Tommila
 
@@ -33,7 +34,8 @@
 | Aleksi Tommila | 15.2.2016 | 4 h | mockup demo and improving mockup based on the feedback |
 | Aleksi Tommila | 18.2.2016 | 2 h | documents pre-review |
 | Aleksi Tommila | 22.2.2016 | 6 h | planning, fix documents, sign contract |
-| Total hours | =  | 33/90 h | Estimated total hours 90 h |
+| Aleksi Tommila | 25.2.2016 | 2 h | fix GANTT |
+| Total hours | =  | 35/90 h | Estimated total hours 90 h |
 
 ## Aleksi Vuorela
 
@@ -54,7 +56,8 @@
 | Aleksi Vuorela | 21.2.2016 | 4 h | learning phaser |
 | Aleksi Vuorela | 22.2.2016 | 6 h | learning phaser, planning, sign contract |
 | Aleksi Vuorela | 23.2.2016 | 2 h | planning code structure |
-| Total hours | =  | 40/90 h | Estimated total hours 90 h |
+| Aleksi Vuorela | 25.2.2016 | 2 h | planning the general code structure, writing pseudocode |
+| Total hours | =  | 42/90 h | Estimated total hours 90 h |
 
 ## Joonas Lähteinen
 
@@ -75,7 +78,8 @@
 | Joonas Lähteinen | 15.2.2016 | 4 h | mockup demo and improving mockup based on the feedback |
 | Joonas Lähteinen | 18.2.2016 | 2 h | documents pre-review |
 | Joonas Lähteinen | 22.2.2016 | 6 h | create new mockup, planning, sign contract |
-| Total hours | =  | 38.5/90 h | Estimated total hours 90 h |
+| Joonas Lähteinen | 25.2.2016 | 2 h | planning the general code structure, writing pseudocode |
+| Total hours | =  | 40.5/90 h | Estimated total hours 90 h |
 
 ## Sami Autio
 
@@ -97,5 +101,6 @@
 | Sami Autio | 15.2.2016 | 4 h | mockup demo and improving mockup based on the feedback |
 | Sami Autio | 18.2.2016 | 2 h | documents pre-review |
 | Sami Autio | 22.2.2016 | 6 h | database stuff, planning, sign contract |
-| Sami Autio | 22.2.2016 | 4 h | creating database|
-| Total hours | =  | 45/90 h | Estimated total hours 90 h |
+| Sami Autio | 22.2.2016 | 4 h | creating database |
+| Sami Autio | 25.2.2016 | 2 h | planning the general code structure, writing pseudocode |
+| Total hours | =  | 47/90 h | Estimated total hours 90 h |
