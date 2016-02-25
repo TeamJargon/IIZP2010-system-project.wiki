@@ -1,8 +1,8 @@
 ## 25.2.2016
 
-  * Done: contract signed and CODING HAS BEGAN! :+1:
-  * Now: code, code, code...
-  * Next: code, code, code...
+  * Done: contract signed and CODING HAS STARTED! :+1:
+  * Now: planning the general code structure, writing pseudocode 
+  * Next: code!
   * Problems: none
 
 ## 22.2.2016
