@@ -1,6 +1,13 @@
+## 7.3.2016
+
+  * Done: coding started
+  * Now: code!
+  * Next: code more!
+  * Problems: **** JavaScript...
+
 ## 25.2.2016
 
-  * Done: contract signed and CODING HAS STARTED! :+1:
+  * Done: contract signed and CODING STARTED! :+1:
   * Now: planning the general code structure, writing pseudocode 
   * Next: code!
   * Problems: none
