@@ -3,6 +3,7 @@
 **Important links**
 * [Loistava HTML JavaScript peliopas](http://codeincomplete.com/posts/2013/12/1/javascript_game_foundations/)
 * [Canvas vs DOM](http://blog.sklambert.com/html5-game-tutorial-game-ui-canvas-vs-dom/)
+* [Data backend -> frontend](https://github.com/TeamJargon/IIZP2010-system-project/blob/master/code-data-structure)
 * [Trello](https://trello.com/b/MTkHQJlJ/clusterfuck)
 * [JargonApp](http://jargonapp.herokuapp.com/)
 * [UI Mockup](http://student.labranet.jamk.fi/~H8346/projekti/)
