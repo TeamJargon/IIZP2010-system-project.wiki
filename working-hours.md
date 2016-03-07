@@ -16,7 +16,8 @@
 | Janne Möttölä | 18.2.2016 | 2 h | documents pre-review |
 | Janne Möttölä | 22.2.2016 | 6 h | planning, fix documents, sign contract |
 | Janne Möttölä | 25.2.2016 | 2 h | planning the general code structure, writing pseudocode |
-| Total hours | =  | 37/90 h | Estimated total hours 90 h |
+| Janne Möttölä | 7.3.2016 | 7 h | coding |
+| Total hours | =  | 44/90 h | Estimated total hours 90 h |
 
 ## Aleksi Tommila
 
@@ -35,7 +36,8 @@
 | Aleksi Tommila | 18.2.2016 | 2 h | documents pre-review |
 | Aleksi Tommila | 22.2.2016 | 6 h | planning, fix documents, sign contract |
 | Aleksi Tommila | 25.2.2016 | 2 h | fix GANTT |
-| Total hours | =  | 35/90 h | Estimated total hours 90 h |
+| Aleksi Tommila | 7.3.2016 | 7 h | coding |
+| Total hours | =  | 42/90 h | Estimated total hours 90 h |
 
 ## Aleksi Vuorela
 
@@ -57,7 +59,8 @@
 | Aleksi Vuorela | 22.2.2016 | 6 h | learning phaser, planning, sign contract |
 | Aleksi Vuorela | 23.2.2016 | 2 h | planning code structure |
 | Aleksi Vuorela | 25.2.2016 | 2 h | planning the general code structure, writing pseudocode |
-| Total hours | =  | 42/90 h | Estimated total hours 90 h |
+| Aleksi Vuorela | 7.3.2016 | 7 h | coding |
+| Total hours | =  | 49/90 h | Estimated total hours 90 h |
 
 ## Joonas Lähteinen
 
@@ -79,7 +82,8 @@
 | Joonas Lähteinen | 18.2.2016 | 2 h | documents pre-review |
 | Joonas Lähteinen | 22.2.2016 | 6 h | create new mockup, planning, sign contract |
 | Joonas Lähteinen | 25.2.2016 | 2 h | planning the general code structure, writing pseudocode |
-| Total hours | =  | 40.5/90 h | Estimated total hours 90 h |
+| Joonas Lähteinen | 7.3.2016 | 3 h | planning |
+| Total hours | =  | 43.5/90 h | Estimated total hours 90 h |
 
 ## Sami Autio
 
@@ -103,4 +107,5 @@
 | Sami Autio | 22.2.2016 | 6 h | database stuff, planning, sign contract |
 | Sami Autio | 22.2.2016 | 4 h | creating database |
 | Sami Autio | 25.2.2016 | 2 h | planning the general code structure, writing pseudocode |
-| Total hours | =  | 47/90 h | Estimated total hours 90 h |
+| Sami Autio | 7.3.2016 | 7 h | coding |
+| Total hours | =  | 54/90 h | Estimated total hours 90 h |
