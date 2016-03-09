@@ -13,7 +13,7 @@ Luetellaan, mitä asioita dokumentissa kuvataan; varsinkin jos lukija ei ole tot
 Määritetään suunnittelun kattavuus suhteessa määrittelyyn. Mikäli suunnittelu ei kata koko määrittelyä tulee se mainita tässä (eli mitä muita suunnitteluvaiheen dokumentteja on olemassa, esim. jos käyttö-liittymän tai tietokannan suunnittelu on irrotettu omiksi dokumenteik-seen).
 ### 1.2		Product and environment
 <!-- Mainitaan tuotteen nimi, tarkoitus ja tavoitteet. Tuotteen toimintaym-päristö yleisesti: esimerkiksi PC, Windows98 ja lähiverkko. -->
-The main purpose of product is to help students to remember drugs and active substances in them. It also has elements to support learning in unit conversions.
+The main purpose of the product is to help students to remember drugs and active substances in them. It also has elements to support learning about unit conversions.
 
 Product will be browser based and support mainly Mozilla firefox and Google chrome.
 
