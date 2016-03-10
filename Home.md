@@ -6,7 +6,6 @@
 * [Data backend -> frontend](https://github.com/TeamJargon/IIZP2010-system-project/blob/master/code-data-structure)
 * [Trello](https://trello.com/b/MTkHQJlJ/clusterfuck)
 * [JargonApp](http://jargonapp.herokuapp.com/)
-* [UI Mockup](http://student.labranet.jamk.fi/~H8346/projekti/)
 
 ![](http://i.imgur.com/fPqilYS.png)
 
