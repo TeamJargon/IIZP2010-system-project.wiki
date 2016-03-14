@@ -1,10 +1,11 @@
 ## 14.3.2016
 
-  * just coding...
+  * Done/Now/Next: just coding...
 
 ## 10.3.2016
 
-  * just coding...
+  * Done/Now/Next: just coding...
+  * Problems: Phaser wasn't the right tool for the job so it was dumped
 
 ## 7.3.2016
 
