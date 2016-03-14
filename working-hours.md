@@ -66,7 +66,8 @@
 | 7.3.2016 | 7 h | coding |
 | 10.3.2016 | 2 h | coding |
 | 14.3.2016 | 6 h | coding |
-| Total hours | 57/90 h | Estimated total hours 90 h |
+| 14.3.2016 | 3 h | make canvas scalable, try to figure out button system |
+| Total hours | 60/90 h | Estimated total hours 90 h |
 
 ## Joonas Lähteinen
 
