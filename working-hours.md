@@ -1,23 +1,23 @@
 ## Janne Möttölä
 
-| Name | Date | Time | Tasks |
-|:----:|:----:|:----:|:----:|
-| Janne Möttölä | 14.1.2016 | 2 h | organize the team |
-| Janne Möttölä | 18.1.2016 | 2 h | start the project |
-| Janne Möttölä | 21.1.2016 | 2 h | set up Wiki-page and Focus-tools |
-| Janne Möttölä | 25.1.2016 | 3 h | translate documents, set up Wiki-page and Focus-tools |
-| Janne Möttölä | 25.1.2016 | 2 h | translate documents, set up Wiki-page and Focus-tools |
-| Janne Möttölä | 28.1.2016 | 2 h | interview with the client |
-| Janne Möttölä | 1.2.2016 | 3 h | create and translate project plan |
-| Janne Möttölä | 4.2.2016  | 2 h | create and translate project plan |
-| Janne Möttölä | 8.2.2016 | 3 h | create and translate project plan |
-| Janne Möttölä | 11.2.2016 | 2 h | create Powerpoint presentation of the game |
-| Janne Möttölä | 15.2.2016 | 4 h | mockup demo and improving mockup based on the feedback |
-| Janne Möttölä | 18.2.2016 | 2 h | documents pre-review |
-| Janne Möttölä | 22.2.2016 | 6 h | planning, fix documents, sign contract |
-| Janne Möttölä | 25.2.2016 | 2 h | planning the general code structure, writing pseudocode |
-| Janne Möttölä | 7.3.2016 | 7 h | coding |
-| Total hours | =  | 44/90 h | Estimated total hours 90 h |
+| Date | Time | Tasks |
+|:----:|:----:|:----:|
+| 14.1.2016 | 2 h | organize the team |
+| 18.1.2016 | 2 h | start the project |
+| 21.1.2016 | 2 h | set up Wiki-page and Focus-tools |
+| 25.1.2016 | 3 h | translate documents, set up Wiki-page and Focus-tools |
+| 25.1.2016 | 2 h | translate documents, set up Wiki-page and Focus-tools |
+| 28.1.2016 | 2 h | interview with the client |
+| 1.2.2016 | 3 h | create and translate project plan |
+| 4.2.2016  | 2 h | create and translate project plan |
+| 8.2.2016 | 3 h | create and translate project plan |
+| 11.2.2016 | 2 h | create Powerpoint presentation of the game |
+| 15.2.2016 | 4 h | mockup demo and improving mockup based on the feedback |
+| 18.2.2016 | 2 h | documents pre-review |
+| 22.2.2016 | 6 h | planning, fix documents, sign contract |
+| 25.2.2016 | 2 h | planning the general code structure, writing pseudocode |
+| 7.3.2016 | 7 h | coding |
+| Total hours | 44/90 h | Estimated total hours 90 h |
 
 ## Aleksi Tommila
 
