@@ -1,5 +1,6 @@
 
 ## Important dates
+* 24.3.2016 **Meeting** :bangbang:
 * 22.2.2016 **Sign project contract** :bangbang:
 * 18.2.2016 **Documents pre-review** :bangbang:
 * 15.2.2016 **Mockup demo** :bangbang:
