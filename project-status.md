@@ -1,3 +1,9 @@
+## 17.3.2016
+
+  * Done: prepared for the meeting
+  * Now: coding
+  * Next: meeting next week, more coding
+
 ## 14.3.2016
 
   * Done/Now/Next: just coding...
