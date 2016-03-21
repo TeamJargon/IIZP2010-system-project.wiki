@@ -1,3 +1,7 @@
+## 21.3.2016
+
+* Done/now/next: **INSANE **amount of coding! :+1: :+1: :+1:
+
 ## 17.3.2016
 
   * Done: prepared for the meeting
