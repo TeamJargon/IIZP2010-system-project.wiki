@@ -21,7 +21,8 @@
 | 14.3.2016 | 6 h | coding |
 | 17.3.2016 | 2 h | prepare for meeting, coding |
 | 17.3.2016 | 2 h | coding |
-| Total hours | 56/90 h | Estimated total hours 90 h |
+| 21.3.2016 | 10 h | coding |
+| Total hours | 66/90 h | Estimated total hours 90 h |
 
 ## Aleksi Tommila
 
@@ -44,7 +45,8 @@
 | 10.3.2016 | 2 h | coding |
 | 14.3.2016 | 6 h | coding |
 | 17.3.2016 | 2 h | coding |
-| Total hours | 52/90 h | Estimated total hours 90 h |
+| 21.3.2016 | 10 h | coding |
+| Total hours | 62/90 h | Estimated total hours 90 h |
 
 ## Aleksi Vuorela
 
@@ -72,7 +74,8 @@
 | 14.3.2016 | 3 h | make canvas scalable, try to figure out button system |
 | 17.3.2016 | 2 h | prepare for meeting, coding |
 | 17.3.2016 | 2 h | coding |
-| Total hours | 64/90 h | Estimated total hours 90 h |
+| 21.3.2016 | 10 h | coding |
+| Total hours | 74/90 h | Estimated total hours 90 h |
 
 ## Joonas Lähteinen
 
@@ -98,7 +101,8 @@
 | 10.3.2016 | 2 h | drawing |
 | 14.3.2016 | 6 h | drawing |
 | 17.3.2016 | 2 h | planning |
-| Total hours | 53.5/90 h | Estimated total hours 90 h |
+| 21.3.2016 | 10 h | coding |
+| Total hours | 63.5/90 h | Estimated total hours 90 h |
 
 ## Sami Autio
 
@@ -127,4 +131,5 @@
 | 14.3.2016 | 6 h | coding |
 | 17.3.2016 | 2 h | prepare for meeting, planning |
 | 17.3.2016 | 2 h | planning |
-| Total hours | 66/90 h | Estimated total hours 90 h |
+| 21.3.2016 | 10 h | coding |
+| Total hours | 76/90 h | Estimated total hours 90 h |
