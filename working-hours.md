@@ -14,6 +14,7 @@
 | 11.2.2016 | 2 h | create Powerpoint presentation of the game |
 | 15.2.2016 | 4 h | mockup demo and improving mockup based on the feedback |
 | 18.2.2016 | 2 h | documents pre-review |
+| 18.2.2016 | 2 h | planning |
 | 22.2.2016 | 6 h | planning, fix documents, sign contract |
 | 25.2.2016 | 2 h | planning the general code structure, writing pseudocode |
 | 7.3.2016 | 7 h | coding |
@@ -23,7 +24,7 @@
 | 17.3.2016 | 2 h | coding |
 | 21.3.2016 | 10 h | coding |
 | 22.3.2016 | 2h | preparing for JORY-meeting |
-| Total hours | 68/90 h | Estimated total hours 90 h |
+| Total hours | 70/90 h | Estimated total hours 90 h |
 
 ## Aleksi Tommila
 
