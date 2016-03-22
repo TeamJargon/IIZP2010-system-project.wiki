@@ -22,7 +22,8 @@
 | 17.3.2016 | 2 h | prepare for meeting, coding |
 | 17.3.2016 | 2 h | coding |
 | 21.3.2016 | 10 h | coding |
-| Total hours | 66/90 h | Estimated total hours 90 h |
+| 22.3.2016 | 2h | preparing for JORY-meeting |
+| Total hours | 68/90 h | Estimated total hours 90 h |
 
 ## Aleksi Tommila
 
