@@ -1,3 +1,11 @@
+## 31.3.2016
+
+* Done/now/next: just coding...
+
+## 24.3.2016
+
+* Done/now/next: Meeting! It went very well and our client Niilo liked our game! :+1:
+
 ## 21.3.2016
 
 * Done/now/next: **INSANE** amount of coding! :+1:
