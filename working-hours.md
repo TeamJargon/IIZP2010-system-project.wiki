@@ -24,7 +24,9 @@
 | 17.3.2016 | 2 h | coding |
 | 21.3.2016 | 10 h | coding |
 | 22.3.2016 | 2h | preparing for JORY-meeting |
-| Total hours | 70/90 h | Estimated total hours 90 h |
+| 24.3.2016 | 2h | meeting |
+| 31.3.2016 | 2h | coding |
+| Total hours | 74/90 h | Estimated total hours 90 h |
 
 ## Aleksi Tommila
 
@@ -48,7 +50,9 @@
 | 14.3.2016 | 6 h | coding |
 | 17.3.2016 | 2 h | coding |
 | 21.3.2016 | 10 h | coding |
-| Total hours | 62/90 h | Estimated total hours 90 h |
+| 24.3.2016 | 2h | meeting |
+| 31.3.2016 | 2h | coding |
+| Total hours | 66/90 h | Estimated total hours 90 h |
 
 ## Aleksi Vuorela
 
@@ -77,7 +81,9 @@
 | 17.3.2016 | 2 h | prepare for meeting, coding |
 | 17.3.2016 | 2 h | coding |
 | 21.3.2016 | 10 h | coding |
-| Total hours | 74/90 h | Estimated total hours 90 h |
+| 24.3.2016 | 2h | meeting |
+| 31.3.2016 | 2h | coding |
+| Total hours | 78/90 h | Estimated total hours 90 h |
 
 ## Joonas Lähteinen
 
@@ -104,7 +110,9 @@
 | 14.3.2016 | 6 h | drawing |
 | 17.3.2016 | 2 h | planning |
 | 21.3.2016 | 10 h | coding |
-| Total hours | 63.5/90 h | Estimated total hours 90 h |
+| 24.3.2016 | 2h | meeting |
+| 31.3.2016 | 2h | coding |
+| Total hours | 67.5/90 h | Estimated total hours 90 h |
 
 ## Sami Autio
 
@@ -134,4 +142,6 @@
 | 17.3.2016 | 2 h | prepare for meeting, planning |
 | 17.3.2016 | 2 h | planning |
 | 21.3.2016 | 10 h | coding |
-| Total hours | 76/90 h | Estimated total hours 90 h |
+| 24.3.2016 | 2h | meeting |
+| 31.3.2016 | 2h | coding |
+| Total hours | 80/90 h | Estimated total hours 90 h |
