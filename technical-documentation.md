@@ -111,16 +111,8 @@ Application uses MySQL database to storage data.
 
 ### 3.4	Error and exception procedures
 
-Virhe- ja poikkeusmenettelyt yleisellä (arkkitehtuuri) tasolla. Luvussa 4 kuvataan tarkemmin moduulitasolla. 
-Virheilmoitusten tekstit tulee kiinnittää viimeistään suunnittelussa (oli-si parempi miettiä ne jo määrittelyvaiheessa). Virheenkäsittelystä ote-taan huomioon seuraavanlaisia asioita:
-  * yleiset virhekäsittelysäännöt
-  * yleiset moduulit virheiden käsittelemiseksi
-  * virheilmoitusten tunnistaminen
-  * virheilmoitusten tallettaminen (muistiin, levylle)
-  * virheilmoitusten ryhmittely (vakavuus, käyttäjän vai jär-jestelmän)
-  * virheilmoitustekstit.
-Toiminta epänormaaleissa tilanteissa kuuluu määrittelydokumenttiin, mutta viimeistään suunnittelussa on asiaan otettava kantaa. Esimerkiksi miten järjestelmä käyttäytyy virtakatkoksissa: "nouseeko itse pystyyn" vai "jääkö jumiin".
-. 
+There is no error-handling outside of the ajax that is responsible for fetching data for the medicine crafting -part of the game.
+
 ## 4.		Module/class/Process description
 
 Tämän luvun lukurakenne suunnitellaan ohjelman arkkitehtuurin mukaiseksi: Jos yksitasoinen jaottelu riittää, käytetään tässä esitettyä tapaa (4.1 Moduuli X, 4.2 Moduuli Y…). Jos ohjelma jakaantuu esi-merkiksi pakkauksiin, joiden sisällä on useita luokkia, kannattaa kulle-kin pakkaukselle tehdä oma kohtansa, jonka alakohdissa kukin luokka kuvataan. Pakkauksen kaikille luokille yhteiset asiat kuvataan luvun alussa, ja jos pakkauksella on rajapinta, myös se kuvataan tässä. Laa-joissa hankkeissa kunkin pakkauksen tai osajärjestelmän sisäisestä ra-kenteesta kirjoitetaan erillinen suunnitteludokumentti.
@@ -134,6 +126,7 @@ Moduulin tyyppi: (luokka, funktio, prosessi, pakkaus, alijärjestelmä, kirjasto
 Yleiskuvaus: Lyhyt kuvaus moduulista – miksi se on olemassa, mitä se tekee.
 Asiakkaat: mitkä/minkä tyyppiset osat järjestelmästä tarvitsevat tämän osan palveluita (yleiskäyttöisen komponentin tapauksessa tämä kohta puuttuu).
 Riippuvuudet ja liittymät muihin moduuleihin: Kuvataan lyhyesti, mi-ten moduuli käyttää hyväkseen muita moduuleita ja palveluita ympä-ristössään (voi usein yhdistää yleiskuvaukseen).
+
 ### 4.1.2		The interface in general
 Kuvataan yleisesti moduulin tarjoamat palvelut ja rajapintafunktioiden yhteiset ominaisuudet (esimerkiksi virhetilanteiden käsittely). Joissain tapauksissa kannattaa antaa esimerkkejä moduulin käytöstä kuvaamalla asiakkaan ja moduulin välinen kommunikointi esimerkiksi tapahtuma-sekvenssikaaviona. Tässä mainitaan myös rajapinnasta mahdollisesti ulos näkyvät vakiot yms. määrittelyt, mahdolliset kapasiteettirajoituk-set ja niiden muuttaminen, moduulin tallettamat tilatiedot jne.
 
@@ -147,49 +140,22 @@ Tässä kuvataan erikseen omassa alakohdassaan jokainen rajapintafunk-tio:
   * Jälkiehdot: kuvataan, mikä ohjelman tila on funktion kutsun jäl-keen (mm. sivuvaikutukset).
   * Virhetilanteet: poikkeukset ja muut virhetilanteet, toiminta kun esiehdot eivät kutsuttaessa pidä paikkaansa
 
-### 4.1.4	 	implementation of module
 
-Tarvittaessa voidaan antaa ohjeita toteutusta varten, esimerkiksi:
-  * Ajatuksia moduulin sisäisten tietorakenteiden toteutuksesta.
-  * Ajatuksia käytettävistä algoritmeista. 
-  * Tiedossa olevat mahdollisesti uudelleenkäytettävät komponen-tit.
-  * Mikäli moduuli on monimutkainen, voidaan käyttää pseudokoodia, ak-tiviteettikaavioita yms. Tarvittaessa voidaan tehdä erillinen moduuli-suunnitteludokumentti.
+### 4.1.4	 	Error handling
 
-### 4.1.5	 	Error handling
-
-Kuvataan virheiden ja poikkeusten käsittely moduulitasolla. -->
-
-## 4.		Ready for parts and spesific technical solution
-
-Mikäli on valmisosia eli ulkopuolisia komponentteja, niin sellaisista se-lostetaan:
-  * mistä ne saadaan 
-  * mihin ne sijoitetaan 
-  * käyttö 
-  * muuta olennaista (jotta joku toinen osaisi koota sovelluksen tai lisätä ne mukaan). 
-Mikäli jotkin asiat poikkeavat projektin tavanomaisista työtavoista. "Alan tavanomaisista käytännöistä poikkeavat ratkaisut", joita alan työntekijä ei ehkä heti arvaisi. 
-Esimerkiksi seuraavia asioita, mikäli tarpeellista:
-  * suojaukset, turvallisuus
-  * varmistukset
-  * toipumiset
-  * ylläpidettävyys
-  * joustavuus
-  * siirrettävyys tai kannettavuus.
-Varsinkin jos on jokin erityinen tai poikkeava tapa tehdä jotakin. 
-Myös toteutusvälineet voidaan mainita tässä, mikäli se on todellakin oleellista kertoa jo tässä (suunnittelu) vaiheessa (harvinaista eikä suosi-teltavaa, esimerkiksi B-kääntäjän versio 2.77 joka tukee D-kirjastoa 4.56). Projektisuunnitelmassahan on tarkat tiedot toteutusvälineistä. 
-Esimerkiksi pystyykö ohjelma toipumaan automaattisesti sähkökatkois-ta tai käyttöjärjestelmän "kaatumisista"?
 
 	
 ## 5.	Rejected solution options
 
-Mietityt, mutta hylätyt, ratkaisuvaihtoehdot kannattaa kirjata peruste-luineen johonkin sopivaan lukuun tai kohtaan päivämäärineen. Siten seuraava dokumentin lukija näkee, että tuotakin asiaa on mietitty. Sa-moin jos itse lukee suunnitteludokumenttia puolen vuoden päästä, voi olla vaikea muistaa, mitä asioita on mietitty järjestelmää tehtäessä.
+Phaser was considered in the earlier stages of development, but it was rejected. As it turned out, Phaser was more suited for different types of games.
 
-Projektin lopussa hylätyt ratkaisuvaihtoehdot kerätään projektisuunni-telman loppuun.
+Projektin lopussa hylätyt ratkaisuvaihtoehdot kerätään projektisuunnitelman loppuun.
 
 ## 6.	Ideas for further development
 
-Kerätään matkan varrella mieleen tulleita hyödyllisiä ajatuksia, joita ei tämän projektin puitteissa kuitenkaan suunnitella tarkemmin tai toteu-teta; esimerkiksi ajan puutteen, rahan puutteen, resurssien puutteen tai taitojen ja osaamisen takia.
-Jatkokehitysajatukset kannattaa esimerkiksi numeroida, jotta niihin viittaaminen olisi helpompaa myöhemmin. Päiväys ja ehdottajan ni-mi(kirjaimet) auttavat jälkitarkastelussa, varsinkin jos lähde on projek-tin ulkopuolinen, jos vuoden kuluttua projekti saa yllättäen rahoitusta jatkokehitystä varten.
-Projektin lopussa tämä luku kerätään projektisuunnitelman loppuun. Jatkokehitysajatukset voi esittää myös omana liitteenään, joka voi tar-vittaessa kulkea muidenkin projektin dokumenttien liitteenä. 
+* The amount of different medicines could be increased.
+* The difficulty could be altered by the user. 
+* There could be an inventory to list all the made medicines, which would need to be filled. Earned points, which could be money, could be used to hire helpers to build already known mundane medicines, so the player might concentrate on new and not so well known medicines.
 
 ## 7.	Still outstading issues
 
