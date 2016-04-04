@@ -6,13 +6,11 @@ Kiitokset alkuperäisen tekijöille! -->
 
 
 ## 1. Introduction
-Luku antaa yleiskuvan suunnittelusta.
+This is a techical document of the product.
 ### 1.1		Purpose and coverage
-Esitetään dokumentin tarkoitus, miksi se on tehty ja mihin tarkoituk-seen ja kenelle se on tarkoitettu (oman firman toteutusporukka vai ali-hankkija vai kuka).
-Luetellaan, mitä asioita dokumentissa kuvataan; varsinkin jos lukija ei ole tottunut lukemaan suunnitteludokumentteja.
-Määritetään suunnittelun kattavuus suhteessa määrittelyyn. Mikäli suunnittelu ei kata koko määrittelyä tulee se mainita tässä (eli mitä muita suunnitteluvaiheen dokumentteja on olemassa, esim. jos käyttö-liittymän tai tietokannan suunnittelu on irrotettu omiksi dokumenteik-seen).
+This document is made for anyone who is interested in the technologies and structure of the product and the document contains technical facts.
 ### 1.2		Product and environment
-<!-- Mainitaan tuotteen nimi, tarkoitus ja tavoitteet. Tuotteen toimintaym-päristö yleisesti: esimerkiksi PC, Windows98 ja lähiverkko. -->
+The name of the game is PharmaJargon (subject to change).
 The main purpose of the product is to help students to remember drugs and active substances in them. It also has elements to support learning about unit conversions.
 
 Product will be browser based and support mainly Mozilla firefox and Google chrome.
@@ -48,13 +46,9 @@ Määritetään, mitä järjestelmä tässä ympäristössä tekee, ja käyttä�
 
 ### 2.3		Hardware environment
 
-<!-- Kuvataan laitteistoympäristö, jossa järjestelmä toimii. Esimerkiksi mitä oheislaitteita tarvitaan, mitä keskusyksiköltä odotetaan, mitä laitteiden ominaisuuksia ohjelma hyödyntää, mitkä laitteiston ominaisuudet ra-joittavat teknisiä ratkaisuja ja millaiset ovat liittymät muihin tietoko-neisiin. -->
-
 Game is browser based so to play it user needs computer which is connected to internet. Browser must support javascript.
 
 ### 2.4		Software environment
-
-<!-- Esitetään järjestelmän ohjelmistoympäristö tarkkoine versioineen: käyt-töjärjestelmä, kääntäjä, muut apuvälineet, tietokantaohjelmisto, tieto-liikenneohjelmisto, www-selain, liittymät muihin ohjelmistoihin ja so-velluksiin sekä muut laitteistossa yhtä aikaa ajettavat ohjelmat. Tarvit-taessa voidaan selittää myös kehitys- ja testausympäristö. -->
 
 Application runs on Heroku's cloud service, which can be accessed with any browser with javascript support (Application supports mainly Google Chrome and Mozilla Firefox). Application uses MySQL-database to store data which runs on Digital Ocean's cloud service.
 
