@@ -133,7 +133,7 @@ Toiminta epänormaaleissa tilanteissa kuuluu määrittelydokumenttiin, mutta vii
 Tämän luvun lukurakenne suunnitellaan ohjelman arkkitehtuurin mukaiseksi: Jos yksitasoinen jaottelu riittää, käytetään tässä esitettyä tapaa (4.1 Moduuli X, 4.2 Moduuli Y…). Jos ohjelma jakaantuu esi-merkiksi pakkauksiin, joiden sisällä on useita luokkia, kannattaa kulle-kin pakkaukselle tehdä oma kohtansa, jonka alakohdissa kukin luokka kuvataan. Pakkauksen kaikille luokille yhteiset asiat kuvataan luvun alussa, ja jos pakkauksella on rajapinta, myös se kuvataan tässä. Laa-joissa hankkeissa kunkin pakkauksen tai osajärjestelmän sisäisestä ra-kenteesta kirjoitetaan erillinen suunnitteludokumentti.
 Jokaisesta moduulista kuvataan sen tehtävä, liittymät muihin osiin, ra-japinta sekä toteutusnäkökohdat. Tekniset yksityiskohdat täytyy selit-tää niin tarkasti, että kuvauksen perusteella pystytään suorittamaan moduulin testaus mustalaatikkotestauksena.
 
-### 4.1		Moduuli X (kustakin moduulista oma alakohtansa 4.i)
+<!-- ### 4.1		Moduuli X (kustakin moduulista oma alakohtansa 4.i)
 
 ### 4.1.1		Overview
 Moduulin nimi:
@@ -164,9 +164,9 @@ Tarvittaessa voidaan antaa ohjeita toteutusta varten, esimerkiksi:
 
 ### 4.1.5	 	Error handling
 
-Kuvataan virheiden ja poikkeusten käsittely moduulitasolla.
+Kuvataan virheiden ja poikkeusten käsittely moduulitasolla. -->
 
-## 5.		Ready for parts and spesific technical solution
+## 4.		Ready for parts and spesific technical solution
 
 Mikäli on valmisosia eli ulkopuolisia komponentteja, niin sellaisista se-lostetaan:
   * mistä ne saadaan 
@@ -186,18 +186,18 @@ Myös toteutusvälineet voidaan mainita tässä, mikäli se on todellakin oleell
 Esimerkiksi pystyykö ohjelma toipumaan automaattisesti sähkökatkois-ta tai käyttöjärjestelmän "kaatumisista"?
 
 	
-## 6.	Rejected solution options
+## 5.	Rejected solution options
 
 Mietityt, mutta hylätyt, ratkaisuvaihtoehdot kannattaa kirjata peruste-luineen johonkin sopivaan lukuun tai kohtaan päivämäärineen. Siten seuraava dokumentin lukija näkee, että tuotakin asiaa on mietitty. Sa-moin jos itse lukee suunnitteludokumenttia puolen vuoden päästä, voi olla vaikea muistaa, mitä asioita on mietitty järjestelmää tehtäessä.
 
 Projektin lopussa hylätyt ratkaisuvaihtoehdot kerätään projektisuunni-telman loppuun.
 
-## 7.	Ideas for further development
+## 6.	Ideas for further development
 
 Kerätään matkan varrella mieleen tulleita hyödyllisiä ajatuksia, joita ei tämän projektin puitteissa kuitenkaan suunnitella tarkemmin tai toteu-teta; esimerkiksi ajan puutteen, rahan puutteen, resurssien puutteen tai taitojen ja osaamisen takia.
 Jatkokehitysajatukset kannattaa esimerkiksi numeroida, jotta niihin viittaaminen olisi helpompaa myöhemmin. Päiväys ja ehdottajan ni-mi(kirjaimet) auttavat jälkitarkastelussa, varsinkin jos lähde on projek-tin ulkopuolinen, jos vuoden kuluttua projekti saa yllättäen rahoitusta jatkokehitystä varten.
 Projektin lopussa tämä luku kerätään projektisuunnitelman loppuun. Jatkokehitysajatukset voi esittää myös omana liitteenään, joka voi tar-vittaessa kulkea muidenkin projektin dokumenttien liitteenä. 
 
-## 8.	Still outstading issues
+## 7.	Still outstading issues
 
 Luku on epävirallinen ja sitä ei pitäisi olla enää projektin lopussa. Tä-hän voidaan merkitä dokumentin elinkaaren aikana avoinna olevia eli ratkaisua vaativia asioita, jotta ne muistettaisiin selvittää ennen doku-mentin lopullista valmistumista.
