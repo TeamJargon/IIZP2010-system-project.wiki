@@ -113,10 +113,9 @@ Tietokantaratkaisusta ja tiedostoista kuvataan:
 
 Application uses MySQL database to storage data.
 
-<ol>
-<li>[Database diagram](http://student.labranet.jamk.fi/~H8543/Projekti/kantasketch.class.violet.html)</li>
-<li>[Create table commands](http://student.labranet.jamk.fi/~H8543/Projekti/kantaloitsut_tauluille.sql)</li>
-</ol>
+[Database diagram](http://student.labranet.jamk.fi/~H8543/Projekti/kantasketch.class.violet.html)
+[Create table commands](http://student.labranet.jamk.fi/~H8543/Projekti/kantaloitsut_tauluille.sql)
+
 ### 3.4	Error and exception procedures
 
 Virhe- ja poikkeusmenettelyt yleisellä (arkkitehtuuri) tasolla. Luvussa 4 kuvataan tarkemmin moduulitasolla. 
