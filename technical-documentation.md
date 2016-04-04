@@ -110,7 +110,8 @@ Tietokantaratkaisusta ja tiedostoista kuvataan:
   * ylläpitonäkökohdat
   * varmistusnäkökohdat
   * suojausnäkökohdat.
-	
+
+[Database diagram](http://student.labranet.jamk.fi/~H8543/Projekti/kantasketch.class.violet.html)
 ### 3.4	Error and exception procedures
 
 Virhe- ja poikkeusmenettelyt yleisellä (arkkitehtuuri) tasolla. Luvussa 4 kuvataan tarkemmin moduulitasolla. 
