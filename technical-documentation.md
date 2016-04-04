@@ -71,7 +71,7 @@ Otetaan kantaa myös projektin aineiston luottamuksellisuuteen mikäli siitä on
 
 ## 3.		Description of architecture
 
-[Luokkakaavio](http://student.labranet.jamk.fi/~H8244/jako/J%C3%A4rjestelm%C3%A4projekti/Luokkakaavio.class.violet.html)
+[Luokkakaavio](http://student.labranet.jamk.fi/~H8244/jako/jarjestelmaprojekti/Luokkakaavio.class.violet.html)
 
 <!-- Tämä on suunnitteludokumentin tärkein kohta. Luku sisältää asiat, jot-ka kaikkien järjestelmän toteutusta tekevien täytyy tietää ja ymmärtää. Luvussa kuvataan (perusteluineen) mm. suunnittelu¬periaatteet, tekno-logiavalinnat ja ohjelmiston arkkitehtuuri yleisesti.  Jaottelua alilukui-hin ei välttämättä kannata tehdä tässä esitetyllä tavalla, vaan kannattaa miettiä, mikä on kulloisessakin tapauksessa järkevin esitysjärjestys lu-vun asioille. Esimerkiksi kohdat 3.1 ja 3.2 kannattaa joskus yhdistää. -->
 ### 3.1		Design Principles
