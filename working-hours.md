@@ -27,7 +27,8 @@
 | 24.3.2016 | 2h | meeting |
 | 31.3.2016 | 2h | coding |
 | 4.4.2016 | 5h | coding and final documents |
-| Total hours | 79/90 h | Estimated total hours 90 h |
+| 7.4.2016 | 2h | coding |
+| Total hours | 81/90 h | Estimated total hours 90 h |
 
 ## Aleksi Tommila
 
@@ -54,7 +55,8 @@
 | 24.3.2016 | 2h | meeting |
 | 31.3.2016 | 2h | coding |
 | 4.4.2016 | 5h | coding and final documents |
-| Total hours | 71/90 h | Estimated total hours 90 h |
+| 7.4.2016 | 2h | coding |
+| Total hours | 73/90 h | Estimated total hours 90 h |
 
 ## Aleksi Vuorela
 
@@ -86,7 +88,8 @@
 | 24.3.2016 | 2h | meeting |
 | 31.3.2016 | 2h | coding |
 | 4.4.2016 | 5h | coding and final documents |
-| Total hours | 83/90 h | Estimated total hours 90 h |
+| 7.4.2016 | 2h | coding |
+| Total hours | 85/90 h | Estimated total hours 90 h |
 
 ## Joonas Lähteinen
 
@@ -116,7 +119,8 @@
 | 24.3.2016 | 2h | meeting |
 | 31.3.2016 | 2h | coding |
 | 4.4.2016 | 5h | coding and final documents |
-| Total hours | 72.5/90 h | Estimated total hours 90 h |
+| 7.4.2016 | 2h | coding |
+| Total hours | 74.5/90 h | Estimated total hours 90 h |
 
 ## Sami Autio
 
@@ -149,4 +153,5 @@
 | 24.3.2016 | 2h | meeting |
 | 31.3.2016 | 2h | coding |
 | 4.4.2016 | 5h | coding and final documents |
-| Total hours | 85/90 h | Estimated total hours 90 h |
+| 7.4.2016 | 2h | coding |
+| Total hours | 87/90 h | Estimated total hours 90 h |
