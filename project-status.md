@@ -1,3 +1,7 @@
+## 7.4.2016
+
+* Done/now/next: coding, final documents
+
 ## 4.4.2016
 
 * Done/now/next: coding, final documents
