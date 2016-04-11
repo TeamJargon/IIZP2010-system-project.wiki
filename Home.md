@@ -4,7 +4,7 @@
 * [JargonApp](http://jargonapp.herokuapp.com/)
 * [Trello](https://trello.com/b/MTkHQJlJ/clusterfuck)
 
-![](http://i.imgur.com/fPqilYS.png)
+![](https://raw.githubusercontent.com/TeamJargon/IIZP2010-system-project/master/images/project-milestones/drugger.png)
 
 | Item | In charge | Misc | Notes | 
 |:----:|:----:|:-----:|:-----:|:-----:|
