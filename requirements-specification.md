@@ -1,6 +1,6 @@
 ## "DrugGame" requirements specification
 
-Document version number 1.59
+Document version number 1.62
 
 ### Material classification
 
@@ -157,7 +157,7 @@ Different sections of the software:
 ### Deployment diagram
 
 
-![](http://i.imgur.com/fPqilYS.png)
+![](https://raw.githubusercontent.com/TeamJargon/IIZP2010-system-project/master/images/project-milestones/drugger.png)
 
 
 ##  Release plan and prioritizing
