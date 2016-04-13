@@ -1,6 +1,6 @@
 
 ## Important dates
-* 13.4.2016 **Test event** :bangbang:
+* 14.4.2016 **Test event** :bangbang:
 * 24.3.2016 **Meeting** :bangbang:
 * 22.2.2016 **Sign project contract** :bangbang:
 * 18.2.2016 **Documents pre-review** :bangbang:
