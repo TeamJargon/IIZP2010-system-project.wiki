@@ -10,7 +10,7 @@ This is a techical document of the product.
 ### 1.1		Purpose and coverage
 This document is made for anyone who is interested in the technologies and structure of the product and the document contains technical facts.
 ### 1.2		Product and environment
-The name of the game is PharmaJargon (subject to change).
+The name of the game is Drugger (subject to change).
 The main purpose of the product is to help students to remember drugs and active substances in them. It also has elements to support learning about unit conversions.
 
 Product will be browser based and support mainly Mozilla firefox and Google chrome.
