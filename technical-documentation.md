@@ -176,6 +176,3 @@ Projektin lopussa hylätyt ratkaisuvaihtoehdot kerätään projektisuunnitelman 
 - There should be lot more substances and medicines in general
 - "Your drugs" in cheat sheet shoud be "Brands"
 - Pressing twice "Try your luck" gives wrong answer (Game generates new patient on first click)
-
-
-- auli.bister@jao.fi - Kansanterveys kurssidiat
