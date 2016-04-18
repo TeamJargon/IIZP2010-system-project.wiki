@@ -223,6 +223,4 @@ Phaser was considered in the earlier stages of development, but it was rejected.
 - English can be problem for finnish students
 - There can be different injections
 - Categories would be nice (by fields in hospital?)
-- Same disease should not come again too soon
 - There should be lot more substances and medicines in general
-- Pressing twice "Try your luck" gives wrong answer (Game generates new patient on first click)
