@@ -159,20 +159,11 @@ Projektin lopussa hylätyt ratkaisuvaihtoehdot kerätään projektisuunnitelman 
 
 ## 7.	Still outstading issues
 
-- "Back" button could be more visible
-- "Show Hint" button -||-
-- "Try your luck" button -||-
-- Make easier to know which room is which (Labels on rooms)
-- Buttons to rooms should not be numbers (Gives the idea that game is played with keyboard)
 - Nurse can be distracting too much from actual game loop
-- Roman numbers should not be up to 1000
-- Hintbox should be more visible
 - Scorebox -||-
 - English can be problem for finnish students
 - There can be different injections
 - Categories would be nice (by fields in hospital?)
-- Different hints (for brand and disease)
 - Same disease should not come again too soon
 - There should be lot more substances and medicines in general
-- "Your drugs" in cheat sheet shoud be "Brands"
 - Pressing twice "Try your luck" gives wrong answer (Game generates new patient on first click)
