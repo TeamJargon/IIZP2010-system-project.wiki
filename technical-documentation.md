@@ -143,15 +143,61 @@ Riippuvuudet ja liittymät muihin moduuleihin: Kuvataan lyhyesti, mi-ten moduuli
 Kuvataan yleisesti moduulin tarjoamat palvelut ja rajapintafunktioiden yhteiset ominaisuudet (esimerkiksi virhetilanteiden käsittely). Joissain tapauksissa kannattaa antaa esimerkkejä moduulin käytöstä kuvaamalla asiakkaan ja moduulin välinen kommunikointi esimerkiksi tapahtuma-sekvenssikaaviona. Tässä mainitaan myös rajapinnasta mahdollisesti ulos näkyvät vakiot yms. määrittelyt, mahdolliset kapasiteettirajoituk-set ja niiden muuttaminen, moduulin tallettamat tilatiedot jne.
 
 ### 4.1.3	 	Interface functions
-
+<!--
 Tässä kuvataan erikseen omassa alakohdassaan jokainen rajapintafunk-tio:
   * Funktion nimi
   * Funktion parametrit ja paluuarvo
   * Toiminta: mitä funktio tekee
   * Esiehdot: kuvataan, mikä ohjelman tilan pitää olla ennen funk-tion kutsua.
   * Jälkiehdot: kuvataan, mikä ohjelman tila on funktion kutsun jäl-keen (mm. sivuvaikutukset).
-  * Virhetilanteet: poikkeukset ja muut virhetilanteet, toiminta kun esiehdot eivät kutsuttaessa pidä paikkaansa
+  * Virhetilanteet: poikkeukset ja muut virhetilanteet, toiminta kun esiehdot eivät kutsuttaessa pidä paikkaansa -->
 
+Backend interface PHP-scripts
+
+- countbrands.php
+    - parameters: none
+    - returns: number
+    - function: returns count of brands in database
+- countsubstances.php
+    - parameters: none
+    - returns: number
+    - function: returns count of substances in database
+- getbrand.php
+    - parameters: substance's name
+    - returns: brand name(s)
+    - function: returns brands for given substance
+- getcategory.php
+    - parameters: brand's name
+    - returns: category
+    - function: returns category for given brand
+- getform.php
+    - parameters: brand's name
+    - returns: form
+    - function: returns form for given brand
+- getindication.php
+    - parameters: brand's name
+    - returns: indication
+    - function: returns indication for given brand
+- getsubstance.php
+    - parameters: brand's name
+    - returns: substance(s)
+    - function: returns subtances for given brand
+- selectbrands.php
+    - parameters: none
+    - returns: brand names
+    - function: returns all brand names from db
+- selectcategories.php
+    - parameters: none
+    - returns: categories
+    - function: returns all categories from db
+- selectforms.php
+    - parameters: none
+    - returns: forms
+    - function: returns all forms from db
+- selectsubstances.php
+    - parameters: none
+    - returns: substances
+    - function: returns all substances from db
 
 ### 4.1.4	 	Error handling
 
@@ -161,7 +207,7 @@ Tässä kuvataan erikseen omassa alakohdassaan jokainen rajapintafunk-tio:
 
 Phaser was considered in the earlier stages of development, but it was rejected. As it turned out, Phaser was more suited for different types of games.
 
-Projektin lopussa hylätyt ratkaisuvaihtoehdot kerätään projektisuunnitelman loppuun.
+<!-- Projektin lopussa hylätyt ratkaisuvaihtoehdot kerätään projektisuunnitelman loppuun. -->
 
 ## 6.	Ideas for further development
 
