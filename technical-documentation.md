@@ -33,7 +33,8 @@ Kunkin luvun sisältöä kuvataan enemmän kuin mitä pelkkä sisällysluet-telo
 Myös mahdolliset liitteet kuvaillaan tässä, esim. liitteet 1-4 sisältävät järjestelmän pääosien luokkakaaviot.
 
 ## 2.		System overview
-Luvussa esitetään toteutettavan järjestelmän yleiskuvaus, johdatus asi-akkaan ympäristöön ja sovellusalueeseen.
+<!-- Luvussa esitetään toteutettavan järjestelmän yleiskuvaus, johdatus asi-akkaan ympäristöön ja sovellusalueeseen. -->
+Application is memory game for nursing students for learning and remembering medicine brands and active substances for them. In game there is also possibility to practise unit conversions.
 
 ### 2.1		Application field description
 Kuvataan ympäristö, johon tuote tai järjestelmä liittyy. Esimerkiksi TUT:n opintotoimiston salivarausjärjestelmä.
