@@ -34,10 +34,12 @@ Myös mahdolliset liitteet kuvaillaan tässä, esim. liitteet 1-4 sisältävät 
 
 ## 2.		System overview
 <!-- Luvussa esitetään toteutettavan järjestelmän yleiskuvaus, johdatus asi-akkaan ympäristöön ja sovellusalueeseen. -->
+
 Application is memory game for nursing students for learning and remembering medicine brands and active substances for them. In game there is also possibility to practise unit conversions.
 
+<!--
 ### 2.1		Application field description
-Kuvataan ympäristö, johon tuote tai järjestelmä liittyy. Esimerkiksi TUT:n opintotoimiston salivarausjärjestelmä.
+Kuvataan ympäristö, johon tuote tai järjestelmä liittyy. Esimerkiksi TUT:n opintotoimiston salivarausjärjestelmä. -->
 
 
 <!-- 
@@ -45,15 +47,15 @@ Kuvataan ympäristö, johon tuote tai järjestelmä liittyy. Esimerkiksi TUT:n o
 
 Määritetään, mitä järjestelmä tässä ympäristössä tekee, ja käyttääkö kuvattu järjestelmä muita ohjelmia tai järjestelmiä, eli onko se jonkin suuremman järjestelmän osa. -->
 
-### 2.2		Hardware environment
+### 2.1		Hardware environment
 
 Game is browser based so to play it user needs computer which is connected to internet. Browser must support javascript.
 
-### 2.3		Software environment
+### 2.2		Software environment
 
 Application runs on Heroku's cloud service, which can be accessed with any browser with javascript support (Application supports mainly Google Chrome and Mozilla Firefox). Application uses MySQL-database to store data which runs on Digital Ocean's cloud service.
 
-### 2.4	The main boundary conditions of implementation
+### 2.3	The main boundary conditions of implementation
 
 Main boundary for hardware enviroment were that game must be playable by browser.
 
@@ -109,8 +111,8 @@ Tietokantaratkaisusta ja tiedostoista kuvataan:
 
 Application uses MySQL database to storage data.
 
-[Database diagram](http://student.labranet.jamk.fi/~H8543/Projekti/kantasketch.class.violet.html)
-[Create table commands](http://student.labranet.jamk.fi/~H8543/Projekti/kantaloitsut_tauluille.sql)
+- [Database diagram](http://student.labranet.jamk.fi/~H8543/Projekti/kantasketch.class.violet.html)
+- [Create table commands](http://student.labranet.jamk.fi/~H8543/Projekti/kantaloitsut_tauluille.sql)
 
 ### 3.4	Error and exception procedures
 
