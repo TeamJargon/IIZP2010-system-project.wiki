@@ -219,7 +219,7 @@ Phaser was considered in the earlier stages of development, but it was rejected.
 ## 6.	Still outstading issues
 
 - Nurse can be distracting too much from actual game loop
-- Scorebox -||-
+- Scorebox should be more visible
 - English can be problem for finnish students
 - There can be different injections
 - Categories would be nice (by fields in hospital?)
