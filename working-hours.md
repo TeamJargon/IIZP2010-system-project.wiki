@@ -29,8 +29,9 @@
 | 4.4.2016 | 5h | coding and final documents |
 | 7.4.2016 | 2h | coding |
 | 11.4.2016 | 4h | coding |
+| 14.4.2016 | 2h | test event |
 | 18.4.2016 | 4h | coding |
-| Total hours | 89/90 h | Estimated total hours 90 h |
+| Total hours | 91/90 h | Estimated total hours 90 h |
 
 ## Aleksi Tommila
 
@@ -59,8 +60,9 @@
 | 4.4.2016 | 5h | coding and final documents |
 | 7.4.2016 | 2h | coding |
 | 11.4.2016 | 4h | coding |
+| 14.4.2016 | 2h | test event |
 | 18.4.2016 | 4h | coding |
-| Total hours | 81/90 h | Estimated total hours 90 h |
+| Total hours | 83/90 h | Estimated total hours 90 h |
 
 ## Aleksi Vuorela
 
@@ -94,8 +96,9 @@
 | 4.4.2016 | 5h | coding and final documents |
 | 7.4.2016 | 2h | coding |
 | 11.4.2016 | 4h | coding |
+| 14.4.2016 | 2h | test event |
 | 18.4.2016 | 4h | coding |
-| Total hours | 93/90 h | Estimated total hours 90 h |
+| Total hours | 95/90 h | Estimated total hours 90 h |
 
 ## Joonas Lähteinen
 
@@ -127,8 +130,9 @@
 | 4.4.2016 | 5h | coding and final documents |
 | 7.4.2016 | 2h | coding |
 | 11.4.2016 | 4h | coding |
+| 14.4.2016 | 2h | test event |
 | 18.4.2016 | 4h | coding |
-| Total hours | 82.5/90 h | Estimated total hours 90 h |
+| Total hours | 84.5/90 h | Estimated total hours 90 h |
 
 ## Sami Autio
 
@@ -163,5 +167,6 @@
 | 4.4.2016 | 5h | coding and final documents |
 | 7.4.2016 | 2h | coding |
 | 11.4.2016 | 4h | coding |
+| 14.4.2016 | 2h | test event |
 | 18.4.2016 | 4h | coding |
-| Total hours | 95/90 h | Estimated total hours 90 h |
+| Total hours | 97/90 h | Estimated total hours 90 h |
