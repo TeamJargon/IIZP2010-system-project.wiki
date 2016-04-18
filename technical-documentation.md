@@ -14,7 +14,7 @@ The name of the game is Drugger (subject to change).
 The main purpose of the product is to help students to remember drugs and active substances in them. It also has elements to support learning about unit conversions.
 
 Product will be browser based and support mainly Mozilla firefox and Google chrome.
-
+<!-- 
 ### 1.3		References
 Luetellaan viittaukset muihin lähteisiin (dokumentit, standardit, käsi-kirjat, tyyliohjeet, jne.) viitteen mukaan aakkosjärjestyksessä. Viitteistä ilmoitetaan nimi, versio, päiväys ja mistä ne ovat löydettävis-sä. Viitteiksi voidaan laittaa esimerkiksi:
 
@@ -23,9 +23,9 @@ Luetellaan viittaukset muihin lähteisiin (dokumentit, standardit, käsi-kirjat,
   * lisätiedot
   * (koodaus)tyyliohjeet. 
   * Mikäli suunnittelu ei kata koko määrittelyä, se mainitaan tässä. Samalla selvitetään, mitä muita suunnitteluvaiheen dokumentteja on olemassa. 
-  * Esimerkiksi tietokannan tai käyttöliittymän suunnittelu on voitu irrot-taa omaksi dokumentikseen).
+  * Esimerkiksi tietokannan tai käyttöliittymän suunnittelu on voitu irrot-taa omaksi dokumentikseen). -->
 
-### 1.4		Overview to document
+### 1.3		Overview to document
 
 Kohdassa kuvataan dokumentin rakenne, sisältö ja organisointi; mitä missäkin luvussa käsitellään. Tämä on tärkeää varsinkin jos lukija ei ole tottunut lukemaan suunnitteludokumentteja.
 Mikäli ensimmäinen luku on kokonaisuudessaan samalla sivulla kuin tämä kohta (1.5 yleiskatsaus) tai se on kovin lyhyt, ei sitä tarvitse tässä kohdassa mainita, vaan voidaan aloittaa luvun 2 asioista.
@@ -38,28 +38,30 @@ Luvussa esitetään toteutettavan järjestelmän yleiskuvaus, johdatus asi-akkaa
 ### 2.1		Application field description
 Kuvataan ympäristö, johon tuote tai järjestelmä liittyy. Esimerkiksi TUT:n opintotoimiston salivarausjärjestelmä.
 
+
+<!-- 
 ### 2.2		System association to environment
 
-Määritetään, mitä järjestelmä tässä ympäristössä tekee, ja käyttääkö kuvattu järjestelmä muita ohjelmia tai järjestelmiä, eli onko se jonkin suuremman järjestelmän osa.
+Määritetään, mitä järjestelmä tässä ympäristössä tekee, ja käyttääkö kuvattu järjestelmä muita ohjelmia tai järjestelmiä, eli onko se jonkin suuremman järjestelmän osa. -->
 
-### 2.3		Hardware environment
+### 2.2		Hardware environment
 
 Game is browser based so to play it user needs computer which is connected to internet. Browser must support javascript.
 
-### 2.4		Software environment
+### 2.3		Software environment
 
 Application runs on Heroku's cloud service, which can be accessed with any browser with javascript support (Application supports mainly Google Chrome and Mozilla Firefox). Application uses MySQL-database to store data which runs on Digital Ocean's cloud service.
 
-### 2.5		The main boundary conditions of implementation
+### 2.4	The main boundary conditions of implementation
 
-Mainitaan tärkeät reunaehdot. Ne ovat usein asiakkaalta vaatimuksia.  Niitä voivat olla esimerkiksi toteutuslaitteisto, ohjelmisto, lait tai ase-tukset, vasteajat, kriittisyys, oikeellisuus, turvallisuus ja ohjelmointikie-li.
-Tässä voidaan mainita myös ohje dokumentin sekä koodin komment-tien, muuttujien ja funktioiden yms. kielisyydestä.
+Main boundary for hardware enviroment were that game must be playable by browser.
 
+<!-- 
 ### 2.6		The agreements and standards
 
 Jos käytetään standardien ja/tai eri sopimusten mukaisia suunnittelu-menetelmiä, kuvaustapoja, dokumentointimalleja tms., niin ne maini-taan. Kuvataan myös mahdollisesti valmisosien käyttö ja niiden ni-meämissäännöt (tarvittaessa viittaus liitteeseen tai omaan dokument-tiinsa).
 Myös erilaiset direktiivit, viranomaismääräykset ja ohjeistot mainitaan, mikäli ne vaikuttavat suunnitteluun. Tässä ne voi mainita nimeltä ja kohdassa 1.5 esitetään koko lähde tarkasti.
-Otetaan kantaa myös projektin aineiston luottamuksellisuuteen mikäli siitä on aiheellista mainita. Luottamuksellisuuteen liittyviä asioita ovat esimerkiksi: jakelu, säilytys, vanhojen versioiden hävittäminen jne.
+Otetaan kantaa myös projektin aineiston luottamuksellisuuteen mikäli siitä on aiheellista mainita. Luottamuksellisuuteen liittyviä asioita ovat esimerkiksi: jakelu, säilytys, vanhojen versioiden hävittäminen jne. -->
 
 ## 3.		Description of architecture
 
@@ -118,7 +120,7 @@ There is no error-handling outside of the ajax that is responsible for fetching 
 Tämän luvun lukurakenne suunnitellaan ohjelman arkkitehtuurin mukaiseksi: Jos yksitasoinen jaottelu riittää, käytetään tässä esitettyä tapaa (4.1 Moduuli X, 4.2 Moduuli Y…). Jos ohjelma jakaantuu esi-merkiksi pakkauksiin, joiden sisällä on useita luokkia, kannattaa kulle-kin pakkaukselle tehdä oma kohtansa, jonka alakohdissa kukin luokka kuvataan. Pakkauksen kaikille luokille yhteiset asiat kuvataan luvun alussa, ja jos pakkauksella on rajapinta, myös se kuvataan tässä. Laa-joissa hankkeissa kunkin pakkauksen tai osajärjestelmän sisäisestä ra-kenteesta kirjoitetaan erillinen suunnitteludokumentti.
 Jokaisesta moduulista kuvataan sen tehtävä, liittymät muihin osiin, ra-japinta sekä toteutusnäkökohdat. Tekniset yksityiskohdat täytyy selit-tää niin tarkasti, että kuvauksen perusteella pystytään suorittamaan moduulin testaus mustalaatikkotestauksena.
 
-<!-- ### 4.1		Moduuli X (kustakin moduulista oma alakohtansa 4.i)
+### 4.1		Moduuli X (kustakin moduulista oma alakohtansa 4.i)
 
 ### 4.1.1		Overview
 Moduulin nimi:
