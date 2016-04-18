@@ -125,6 +125,7 @@ Application uses MySQL database to storage data.
 
 There is no error-handling outside of the ajax that is responsible for fetching data for the medicine crafting -part of the game.
 
+<!-- 
 ## 4.		Module/class/Process description
 
 Tämän luvun lukurakenne suunnitellaan ohjelman arkkitehtuurin mukaiseksi: Jos yksitasoinen jaottelu riittää, käytetään tässä esitettyä tapaa (4.1 Moduuli X, 4.2 Moduuli Y…). Jos ohjelma jakaantuu esi-merkiksi pakkauksiin, joiden sisällä on useita luokkia, kannattaa kulle-kin pakkaukselle tehdä oma kohtansa, jonka alakohdissa kukin luokka kuvataan. Pakkauksen kaikille luokille yhteiset asiat kuvataan luvun alussa, ja jos pakkauksella on rajapinta, myös se kuvataan tässä. Laa-joissa hankkeissa kunkin pakkauksen tai osajärjestelmän sisäisestä ra-kenteesta kirjoitetaan erillinen suunnitteludokumentti.
@@ -143,14 +144,14 @@ Riippuvuudet ja liittymät muihin moduuleihin: Kuvataan lyhyesti, mi-ten moduuli
 Kuvataan yleisesti moduulin tarjoamat palvelut ja rajapintafunktioiden yhteiset ominaisuudet (esimerkiksi virhetilanteiden käsittely). Joissain tapauksissa kannattaa antaa esimerkkejä moduulin käytöstä kuvaamalla asiakkaan ja moduulin välinen kommunikointi esimerkiksi tapahtuma-sekvenssikaaviona. Tässä mainitaan myös rajapinnasta mahdollisesti ulos näkyvät vakiot yms. määrittelyt, mahdolliset kapasiteettirajoituk-set ja niiden muuttaminen, moduulin tallettamat tilatiedot jne.
 
 ### 4.1.3	 	Interface functions
-<!--
+
 Tässä kuvataan erikseen omassa alakohdassaan jokainen rajapintafunk-tio:
   * Funktion nimi
   * Funktion parametrit ja paluuarvo
   * Toiminta: mitä funktio tekee
   * Esiehdot: kuvataan, mikä ohjelman tilan pitää olla ennen funk-tion kutsua.
   * Jälkiehdot: kuvataan, mikä ohjelman tila on funktion kutsun jäl-keen (mm. sivuvaikutukset).
-  * Virhetilanteet: poikkeukset ja muut virhetilanteet, toiminta kun esiehdot eivät kutsuttaessa pidä paikkaansa -->
+  * Virhetilanteet: poikkeukset ja muut virhetilanteet, toiminta kun esiehdot eivät kutsuttaessa pidä paikkaansa
 
 Backend interface PHP-scripts
 
@@ -201,21 +202,21 @@ Backend interface PHP-scripts
 
 ### 4.1.4	 	Error handling
 
+-->
 
-	
-## 5.	Rejected solution options
+## 4.	Rejected solution options
 
 Phaser was considered in the earlier stages of development, but it was rejected. As it turned out, Phaser was more suited for different types of games.
 
 <!-- Projektin lopussa hylätyt ratkaisuvaihtoehdot kerätään projektisuunnitelman loppuun. -->
 
-## 6.	Ideas for further development
+## 5.	Ideas for further development
 
 * The amount of different medicines could be increased.
 * The difficulty could be altered by the user. 
 * There could be an inventory to list all the made medicines, which would need to be filled. Earned points, which could be money, could be used to hire helpers to build already known mundane medicines, so the player might concentrate on new and not so well known medicines.
 
-## 7.	Still outstading issues
+## 6.	Still outstading issues
 
 - Nurse can be distracting too much from actual game loop
 - Scorebox -||-
