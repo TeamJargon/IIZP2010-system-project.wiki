@@ -13,8 +13,6 @@
 
 ## Resources
 
-[Juttua lääkemuunnoksista](https://oppimateriaalit.jamk.fi/laakelaskenta/5-1-yksikot-muunnokset/)
-
 The project group has five members, each with a 50€/h salary. There is 90h time reserved/estimated for the project for each team member.
 
 Estimation of project cost: 50€ * 90h * 5 * 1.24 = 27900€.
