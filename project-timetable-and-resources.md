@@ -9,7 +9,7 @@
 
 ## Timetable
 
-[Project GANTT-diagram](http://student.labranet.jamk.fi/~H8951/jarjestelmaprojekti/J%C3%A4rjestelm%C3%A4projekti%20GANT.png)
+[Project GANTT-diagram](http://student.labranet.jamk.fi/~H8951/jarjestelmaprojekti/J%C3%A4rjestelm%C3%A4projekti%20%20lopullisempi%20lopullinen%20GANT.png)
 
 ## Resources
 
