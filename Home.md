@@ -18,7 +18,7 @@
 | [Project contract](project-contract) | Aleksi T | | Done  | |
 | [Requirements specification](requirements-specification) | Aleksi V | | Done | |
 | [Technical documentation](technical-documentation) | Sami A | | | |
-| [Instructions & documentation](installation-guide) | ? | | | |
+| [Instructions](instructions) | ? | | | |
 | [Project checklist](project-checklist) | Aleksi V | | Done | |
 
 
