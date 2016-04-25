@@ -70,6 +70,8 @@ Otetaan kantaa myös projektin aineiston luottamuksellisuuteen mikäli siitä on
 
 ## 3.		Description of architecture
 
+<img src="https://raw.githubusercontent.com/TeamJargon/IIZP2010-system-project/master/images/project-milestones/drugger.png" width="600">
+
 <!-- Tämä on suunnitteludokumentin tärkein kohta. Luku sisältää asiat, jot-ka kaikkien järjestelmän toteutusta tekevien täytyy tietää ja ymmärtää. Luvussa kuvataan (perusteluineen) mm. suunnittelu¬periaatteet, tekno-logiavalinnat ja ohjelmiston arkkitehtuuri yleisesti.  Jaottelua alilukui-hin ei välttämättä kannata tehdä tässä esitetyllä tavalla, vaan kannattaa miettiä, mikä on kulloisessakin tapauksessa järkevin esitysjärjestys lu-vun asioille. Esimerkiksi kohdat 3.1 ja 3.2 kannattaa joskus yhdistää. -->
 
 <!--
@@ -92,7 +94,7 @@ Tässä voidaan myös esittää nimeämiskäytäntöjä, viittauksia tyylioppai-
 
 Backend of the application which communicates with database is coded with php. Actual game is made with html and javascript which gets data from php interface by using ajax.
 
-<img src="https://raw.githubusercontent.com/TeamJargon/IIZP2010-system-project/master/images/project-milestones/drugger.png" width="600">
+
 
 ### 3.2		Database architecture
 <!-- Tässä kohdassa kuvataan tiedostot ja tietokannat, mm. jako tiedostoi-hin ja/tai tietokantoihin, tiedostojen ja tietokantojen väliset liittymät, tiedostojen ja tietokantojen organisointi, käytettävät tietokantaohjel-mistot (jos on), suojaukset, toipuminen, varmistukset, huolto, ylläpito. 
