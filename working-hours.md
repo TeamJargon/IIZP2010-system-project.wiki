@@ -45,12 +45,14 @@
 | 25.1.2016 | 2 h | translate documents, set up Wiki-page and Focus-tools |
 | 28.1.2016 | 2 h | interview with the client |
 | 1.2.2016 | 3 h | create GANTT |
+| 4.2.2016 | 2 h | create GANTT |
 | 8.2.2016 | 3 h | create project contract |
 | 11.2.2016 | 2 h | continue project contract |
 | 15.2.2016 | 4 h | mockup demo and improving mockup based on the feedback |
 | 18.2.2016 | 2 h | documents pre-review |
 | 22.2.2016 | 6 h | planning, fix documents, sign contract |
 | 25.2.2016 | 2 h | fix GANTT |
+| 28.2.2016 | 4 h | create sprites |
 | 7.3.2016 | 7 h | coding |
 | 10.3.2016 | 2 h | coding |
 | 14.3.2016 | 6 h | coding |
@@ -63,7 +65,9 @@
 | 11.4.2016 | 4h | coding |
 | 14.4.2016 | 2h | test event |
 | 18.4.2016 | 4h | coding |
-| Total hours | 83/90 h | Estimated total hours 90 h |
+| 21.4.2016 | 2h | PR |
+| 25.4.2016 | 4h | Finishing documentation & presentation |
+| Total hours | 95/90 h | Estimated total hours 90 h |
 
 ## Aleksi Vuorela
 
