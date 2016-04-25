@@ -218,7 +218,7 @@ Phaser was considered in the earlier stages of development, but it was rejected.
 * The difficulty could be altered by the user. 
 * There could be an inventory to list all the made medicines, which would need to be filled. Earned points, which could be money, could be used to hire helpers to build already known mundane medicines, so the player might concentrate on new and not so well known medicines.
 
-## 6.	Still outstading issues
+## 6.	Still outstading issues and missing features
 
 - Nurse can be distracting too much from actual game loop
 - Scorebox should be more visible
