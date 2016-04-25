@@ -1,3 +1,7 @@
+## 25.4.2016
+
+* Done/now/next: final documents, product release
+
 ## 18.4.2016
 
 * Done/now/next: coding, final documents
