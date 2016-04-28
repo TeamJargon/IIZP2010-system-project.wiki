@@ -198,7 +198,7 @@ The course ends 27.4.2016 - 28.4.2016.
 
 ## 6.4 Ending seminar
 
-The ending seminar will be held 20.4.2016 - 21.4.2016.
+The ending seminar will be held 25.4.2016.
 
 ## 6.5 Project end report
 
