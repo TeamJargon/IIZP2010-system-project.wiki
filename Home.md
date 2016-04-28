@@ -8,8 +8,8 @@
 
 | Item | In charge | Misc | Notes | 
 |:----:|:----:|:-----:|:-----:|:-----:|
-| [Project status](project-status) | Aleksi V | | | |
-| [Working hours](working-hours) | Aleksi V | | | |
+| [Project status](project-status) | Aleksi V | | Done  | |
+| [Working hours](working-hours) | Aleksi V | | Done  | |
 | [Team introduction](Project-organization-info) | Janne M | | Done | |
 | [Timetable & resources](project-timetable-and-resources) | Aleksi T | | Done | |
 | [Project plan](project-plan) | Janne M | | Done | |
@@ -17,7 +17,7 @@
 | [Risk management plan](risk-management-plan) | Sami A | | Done | |
 | [Project contract](project-contract) | Aleksi T | | Done  | |
 | [Requirements specification](requirements-specification) | Aleksi V | | Done | |
-| [Technical documentation](technical-documentation) | Sami A | | | |
+| [Technical documentation](technical-documentation) | Sami A | | Done  | |
 | [Instructions](instructions) | Sami A | | Done | |
 | [Project checklist](project-checklist) | Aleksi V | | Done | |
 
