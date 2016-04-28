@@ -161,7 +161,6 @@ The Project Contract will be reviewed by the executive committee before it is si
 * [Risk Management Plan](https://github.com/TeamJargon/IIZP2010-system-project/wiki/risk-management-plan)
 * [Project Contract](https://github.com/TeamJargon/IIZP2010-system-project/wiki/project-contract)
 * [Requirement Specification](https://github.com/TeamJargon/IIZP2010-system-project/wiki/requirements-specification)
-* Test Plan
 * [Technical Specification](https://github.com/TeamJargon/IIZP2010-system-project/wiki/technical-documentation)
 * [User guide](https://github.com/TeamJargon/IIZP2010-system-project/wiki/installation-guide)
 
